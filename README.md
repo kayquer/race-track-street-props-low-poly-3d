@@ -1,33 +1,33 @@
-# Scitizia: 156 low-poly props in glTF/GLB with a retro 64-bit look
+# Scitizia: 166 low-poly props in glTF/GLB with a retro 64-bit look
 
 🇬🇧 English · 🇧🇷 [Português](README.pt-BR.md) · 🇪🇸 [Español](README.es.md)
 
-![Mosaic of the 156 low-poly props: cones, hay bales, tires, chevron signs, fences, crates, pallets, saplings, rocks, tools, chairs, shop furniture, benches, lamp posts and hydrants](docs/props-low-poly-64-bits.jpg)
+![Mosaic of the 166 low-poly props: cones, hay bales, tires, chevron signs, fences, crates, pallets, saplings, rocks, a jump ramp, a podium, tools, chairs, shop furniture, benches, lamp posts, hydrants, a popcorn cart and an ox cart](docs/props-low-poly-64-bits.jpg)
 
 https://github.com/user-attachments/assets/b5d738ac-eb3c-40ea-8ed1-9341df787d7e
 
-▶️ **[Watch the video on YouTube](https://www.youtube.com/watch?v=5mKvgGSDqMs)** · **[Download on itch.io](https://kkyqr.itch.io/scitizia-props-64)** (free, optional donation)
+▶️ **[Watch the video on YouTube](https://www.youtube.com/watch?v=5mKvgGSDqMs)** · ⬇️ **[Download the zip from the pack page](https://kkyqr.itch.io/scitizia-props-64)** (free, optional donation)
 
-**Scitizia: 64-bit props** is a free collection of 156 low-poly scenery objects with the retro look of 64-bit consoles, ready for real-time games: rally roadside, team service park, car dealership and town. Each prop is a binary glTF 2.0 file (`.glb`) of 6.0 to 144.7 KB, with 20 to 1,408 triangles (214 on average), vertex color and one small 64×64 px texture per material, with bilinear filtering. 81 of them break: the same file holds the whole object and the pre-fractured pieces, and the catalog gives the mass, impact resistance, collider and pieces of each one, so your game's physics can knock over, throw and break the objects. The props were made for the game **Scitizia Rally Championship**; everything is generic, with no real company brand, logo or text.
+**Scitizia: 64-bit props** is a free collection of 166 low-poly scenery objects with the retro look of 64-bit consoles, ready for real-time games: rally roadside, start and finish, team service park, car dealership, town and country village. Each prop is a binary glTF 2.0 file (`.glb`) of 6.0 to 144.7 KB, with 20 to 1,408 triangles (234 on average), vertex color and one small 64×64 px texture per material, with bilinear filtering. 85 of them break: the same file holds the whole object and the pre-fractured pieces, and the catalog gives the mass, impact resistance, collider and pieces of each one, so your game's physics can knock over, throw and break the objects. 156 props come from the game **Kaltror Rally** and 10 were made just for this pack; everything is generic, with no real company brand, logo or text.
 
 ## Summary
 
 | | |
 |---|---|
-| Props | 156: racing and roadside 89, service park 26, dealership 17, town 24 |
+| Props | 166: racing and roadside 95, service park 26, dealership 17, town and village 28 |
 | Format | binary glTF 2.0 (`.glb`), textures also as PNG |
-| Triangles per prop | 20 to 1,408 (average 214) |
-| Breakable | 81, with 2 to 7 pre-fractured pieces |
-| Materials | metal 50, wood 31, plastic 23, plant 14, fabric 9, rubber 7, concrete 7, straw 4, stone 4, glass 4, cardboard 3 |
+| Triangles per prop | 20 to 1,408 (average 234) |
+| Breakable | 85, with 2 to 7 pre-fractured pieces |
+| Materials | metal 51, wood 34, plastic 25, plant 14, fabric 12, rubber 7, concrete 7, stone 5, straw 4, glass 4, cardboard 3 |
 | Textures | one per material, 64×64 px, in grayscale (the color comes from the vertex color) |
 | Scale and axes | meters, Y up, front toward +Z, origin on the ground, at the center |
 | Objects | `Inteiro` (the assembled prop) and, on breakable props, `Peca_00`, `Peca_01`... |
-| Machine-readable catalog | [`catalogo.json`](catalogo.json) |
+| Machine-readable catalog | [`catalogo.json`](catalogo.json), with the Portuguese and English names |
 | License | public domain, [CC0 1.0](LICENSE) |
 
 ## Racing and roadside
 
-Cones, hay bales, tires, marker posts, chevron and warning signs, kilometer markers, fences, hedges, steel guard rails, roadworks and level crossing signs, telegraph poles, barriers, drums, boxes, pallets, saplings, bushes, ferns, tumbleweeds, logs and rocks: what sits at the side of a rally stage and can be run over. 89 props.
+Cones, hay bales, tires, marker posts, chevron and warning signs, kilometer markers, fences, hedges, steel guard rails, roadworks and level crossing signs, telegraph poles, barriers, drums, boxes, pallets, saplings, bushes, ferns, tumbleweeds, logs and rocks: what sits at the side of a rally stage and can be run over. And what sets up the start and the finish: a jump ramp, a podium, an inflatable arch, a timing table, a windsock and a PA speaker. 95 props.
 
 | Preview | Prop | Material | Mass | Breaks | Flies | Triangles | Used in |
 |---|---|---|---|---|---|---|---|
@@ -120,6 +120,12 @@ Cones, hay bales, tires, marker posts, chevron and warning signs, kilometer mark
 | ![Broad-leaf clump, low-poly plant prop](previas/touceira_tropical.jpg) | **Broad-leaf clump**<br>`touceira_tropical` | plant | 8.0 kg | yes, 4 pieces (24 N·s) | yes | 182 | racing, town, dealership |
 | ![Trimmed hedge, low-poly plant prop](previas/cerca_viva.jpg) | **Trimmed hedge**<br>`cerca_viva` | plant | 60 kg | yes, 3 pieces (150 N·s) | no | 244 | racing, town |
 | ![Telegraph pole, low-poly wood prop](previas/poste_telegrafo.jpg) | **Telegraph pole**<br>`poste_telegrafo` | wood | 400 kg | no | no | 448 | racing |
+| ![Jump ramp, low-poly wood prop](previas/rampa_salto.jpg) | **Jump ramp**<br>`rampa_salto` | wood | 260 kg | yes, 7 pieces (1,300 N·s) | no | 372 | racing |
+| ![Three-step podium, low-poly wood prop](previas/podio.jpg) | **Three-step podium**<br>`podio` | wood | 220 kg | no | no | 440 | racing, service park, town |
+| ![Inflatable start arch, low-poly fabric prop](previas/arco_inflavel.jpg) | **Inflatable start arch**<br>`arco_inflavel` | fabric | 70 kg | no | no | 472 | racing, service park |
+| ![Timing table with parasol, low-poly plastic prop](previas/mesa_cronometragem.jpg) | **Timing table with parasol**<br>`mesa_cronometragem` | plastic | 30 kg | yes, 4 pieces (180 N·s) | yes | 416 | racing, service park |
+| ![Windsock on a mast, low-poly fabric prop](previas/biruta.jpg) | **Windsock on a mast**<br>`biruta` | fabric | 60 kg | no | no | 256 | racing, service park |
+| ![PA speaker on a tripod, low-poly plastic prop](previas/caixa_som_tripe.jpg) | **PA speaker on a tripod**<br>`caixa_som_tripe` | plastic | 19 kg | no | yes | 296 | racing, service park, town |
 
 ## Service park
 
@@ -178,9 +184,9 @@ Pots, sofas, armchairs, desks, totems, wheel and tire displays, turntable and of
 | ![Turntable, low-poly metal prop](previas/plataforma_giratoria.jpg) | **Turntable**<br>`plataforma_giratoria` | metal | 400 kg | no | no | 336 | dealership |
 | ![Rope stanchion, low-poly metal prop](previas/pedestal_corda.jpg) | **Rope stanchion**<br>`pedestal_corda` | metal | 9.0 kg | yes, 3 pieces (36 N·s) | yes | 328 | dealership |
 
-## Town
+## Town and village
 
-Benches, lamp posts, trash bins, hydrants, newsstands, traffic signs without text, bus stop, traffic light and whatever else decorates the street of a village. 24 props.
+Benches, lamp posts, trash bins, hydrants, newsstands, traffic signs without text, bus stop, traffic light and whatever else decorates a town street, plus the country village: a popcorn cart, a well with a windlass, an ox cart and a clothesline. 28 props.
 
 | Preview | Prop | Material | Mass | Breaks | Flies | Triangles | Used in |
 |---|---|---|---|---|---|---|---|
@@ -208,14 +214,18 @@ Benches, lamp posts, trash bins, hydrants, newsstands, traffic signs without tex
 | ![Bottle crate, low-poly glass prop](previas/engradado_garrafas.jpg) | **Bottle crate**<br>`engradado_garrafas` | glass | 14 kg | yes, 4 pieces (42 N·s) | yes | 620 | town, service park |
 | ![Glass panel on a stand, low-poly glass prop](previas/painel_vidro.jpg) | **Glass panel on a stand**<br>`painel_vidro` | glass | 22 kg | yes, 4 pieces (44 N·s) | yes | 88 | town, service park |
 | ![Ceramic pot, low-poly concrete prop](previas/vaso_ceramica.jpg) | **Ceramic pot**<br>`vaso_ceramica` | concrete | 18 kg | yes, 4 pieces (54 N·s) | yes | 120 | town, dealership |
+| ![Popcorn cart, low-poly metal prop](previas/carrinho_pipoca.jpg) | **Popcorn cart**<br>`carrinho_pipoca` | metal | 85 kg | no | no | 1,076 | town, service park |
+| ![Village well with windlass, low-poly stone prop](previas/poco_sarilho.jpg) | **Village well with windlass**<br>`poco_sarilho` | stone | 950 kg | no | no | 700 | town |
+| ![Ox cart, low-poly wood prop](previas/carro_de_boi.jpg) | **Ox cart**<br>`carro_de_boi` | wood | 450 kg | yes, 4 pieces (2,250 N·s) | no | 864 | town, racing |
+| ![Clothesline with laundry, low-poly fabric prop](previas/varal_roupas.jpg) | **Clothesline with laundry**<br>`varal_roupas` | fabric | 14 kg | yes, 6 pieces (42 N·s) | yes | 464 | town |
 
 ## Folders
 
 - `modelos/<id>.glb`: the prop ready for real-time use, with the `Inteiro` object and, on breakable props, the `Peca_NN` pieces.
 - `texturas/prop_<material>.png`: the 64×64 px textures of each material (the same ones embedded in the `.glb` files).
 - `previas/<id>.jpg`: a three-quarter view of each prop.
-- `catalogo.json`: all props with category, material, mass, resistance, pieces, collider, dimensions, triangles and file paths.
-- `docs/`: cover image.
+- `catalogo.json`: all props with name (Portuguese and English), category, material, mass, resistance, pieces, collider, dimensions, triangles and file paths.
+- `docs/`: the mosaic with all the props.
 
 ## How to use the models
 
@@ -241,7 +251,7 @@ cena.add(glb.scene);
 The catalog gives what the physics needs for each prop:
 
 - `massa` (kg) and `voa` (light enough to go flying when a car hits it); `fixo` (only on those planted in the ground, like the telegraph pole): a fixed body, which stops the car and does not move;
-- `colisor`: a simple shape in the prop's space, `caixa` (`centro`, `meia` = half-extents), `cilindro` (`centro`, `raio`, `meiaAltura`) or `esfera` (`centro`, `raio`);
+- `colisor`: a simple shape in the prop's space, `caixa` (`centro`, `meia` = half-extents), `cilindro` (`centro`, `raio`, `meiaAltura`) or `esfera` (`centro`, `raio`). On the jump ramp and the start arch the box is only the outline: to let a car drive up the ramp or under the arch, use the mesh as the collider;
 - `quebra` and `resistencia`: the impulse, in N·s (kg·m/s), that breaks the prop. A simple rule that works well: at each physics step, if `mass × the prop's velocity change in the step` exceeds the `resistencia`, the prop breaks;
 - `pedacos`: for each piece, the `centro` in the prop's space, the half-extents of the box (`meia`) and the `massa`. When it breaks, remove the whole prop's body and create one body per piece at the rotated position of the prop (prop position + rotation × `centro`), with the prop's velocity (plus its spin) and a small push away from the center. Light pieces can disappear after a few seconds.
 
@@ -264,7 +274,7 @@ Yes, into any engine, web library or 3D editor that reads glTF 2.0. There are no
 Yes. The props are in the public domain (CC0 1.0): use, modify and redistribute without asking for permission or giving credit. Credit is welcome (see [`CITATION.cff`](CITATION.cff)).
 
 **Do the props carry brands or company text?**
-No. Signs, totems, newsstands and packaging are generic, with no real company logo, brand or text.
+No. Signs, totems, newsstands, the podium and packaging are generic, with no real company logo, brand, number or text.
 
 **How do I know which ones break and into how many pieces?**
 In [`catalogo.json`](catalogo.json): `quebra`, `resistencia`, `pecas` and the `pedacos` list of each prop. In the tables above, the Breaks column shows the number of pieces and the resistance.

@@ -4,13 +4,13 @@
 
 **[Descarga gratuita](https://kkyqr.itch.io/scitizia-props-64)** (donación opcional)
 
-**Scitizia Props 64** (Scitizia: props 64 bits) es una colección gratuita de **156 objetos de escenario low poly**, con el aspecto retro de las consolas de 64 bits: borde de carretera de rally, parque de asistencia, concesionario y ciudad. **81 se rompen**: el mismo archivo trae el objeto entero y las piezas prefracturadas. Se hicieron para el juego Kaltror Rally; todo es genérico, sin marcas reales.
+**Scitizia Props 64** (Scitizia: props 64 bits) es una colección gratuita de **166 objetos de escenario low poly**, con el aspecto retro de las consolas de 64 bits: borde de carretera de rally, salida y llegada, parque de asistencia, concesionario, ciudad y pueblo del interior. **85 se rompen**: el mismo archivo trae el objeto entero y las piezas prefracturadas. 156 vienen del juego Kaltror Rally y 10 se hicieron solo para este paquete; todo es genérico, sin marcas reales.
 
 ## Qué incluye
 
-- **Carrera y borde de carretera (75):** conos, fardos de heno, pilas de neumáticos, señales de curva, vallas, barreras, bidones, banderas, torre de iluminación.
+- **Carrera y borde de carretera (95):** conos, fardos de heno, pilas de neumáticos, señales de curva, vallas, guardarraíles, barreras, bidones, banderas, torre de iluminación, postes de telégrafo; y para la salida y la llegada: rampa de salto, podio de tres escalones, arco inflable, mesa de cronometraje con sombrilla, manga de viento y altavoz en trípode.
 - **Parque de asistencia (26):** caja y carro de herramientas, gato hidráulico, compresor, generador, carpa plegable, extintor, banco de trabajo.
-- **Concesionario (17)** y **ciudad (24):** sofá, mostrador, expositores de ruedas; banco, farola, papelera, hidrante, semáforo, parada de autobús.
+- **Concesionario (17)** y **ciudad y pueblo (28):** sofá, mostrador, expositores de ruedas; banco, farola, papelera, hidrante, semáforo, parada de autobús, carrito de palomitas, pozo con torno, carreta de bueyes y tendedero con ropa.
 
 ## Datos técnicos
 

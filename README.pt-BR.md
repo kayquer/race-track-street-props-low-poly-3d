@@ -1,35 +1,33 @@
-# Scitizia: 156 props low poly em glTF/GLB com visual retrô de 64 bits
+# Scitizia: 166 props low poly em glTF/GLB com visual retrô de 64 bits
 
 🇬🇧 [English](README.md) · 🇧🇷 Português · 🇪🇸 [Español](README.es.md)
 
-![Mosaico com os 156 props low poly: cones, fardos de feno, pneus, placas de curva, cercas, caixas, paletes, arvoretas, pedras, ferramentas, cadeiras, móveis de loja, bancos, postes e hidrantes](docs/props-low-poly-64-bits.jpg)
+![Mosaico com os 166 props low poly: cones, fardos de feno, pneus, placas de curva, cercas, caixas, paletes, arvoretas, pedras, rampa de salto, pódio, ferramentas, cadeiras, móveis de loja, bancos, postes, hidrantes, carrinho de pipoca e carro de boi](docs/props-low-poly-64-bits.jpg)
 
 https://github.com/user-attachments/assets/b5d738ac-eb3c-40ea-8ed1-9341df787d7e
 
-▶️ **[Assista ao vídeo no YouTube](https://www.youtube.com/watch?v=5mKvgGSDqMs)** · **[Baixe no itch.io](https://kkyqr.itch.io/scitizia-props-64)** (grátis, doação opcional)
+▶️ **[Assista ao vídeo no YouTube](https://www.youtube.com/watch?v=5mKvgGSDqMs)** · ⬇️ **[Baixe o zip na página do pacote](https://kkyqr.itch.io/scitizia-props-64)** (grátis, doação opcional)
 
-**Scitizia: props 64 bits** é uma coleção gratuita de 156 objetos de cenário em baixo polígono (low poly), com o visual retrô dos consoles de 64 bits, prontos para jogos em tempo real: beira de estrada de rali, parque de apoio da equipe, concessionária e cidade. Cada prop é um arquivo glTF 2.0 binário (`.glb`) de 6,0 a 144,7 KB, com 20 a 1.408 triângulos (214 em média), cor por vértice e uma textura pequena de 64×64 px por material, com filtro bilinear. 81 deles quebram: o mesmo arquivo traz o objeto inteiro e os pedaços pré-fraturados, e o catálogo traz massa, resistência ao impacto, colisor e os pedaços de cada um, para a física do seu jogo derrubar, arremessar e quebrar os objetos. Os props foram feitos para o jogo **Scitizia Rally Championship**; tudo é genérico, sem marca, logotipo ou texto de empresa real.
-
-**English summary:** Scitizia 64-bit props is a free collection of 156 low-poly scenery objects with a retro 64-bit console look: rally roadside (cones, hay bales, tyre stacks, wooden marker posts, chevron and warning signs, fences, hedges, steel guard rails, roadworks and level crossing signs, telegraph poles, barriers, crates, saplings, ferns, tumbleweeds, logs, rocks), service park, car dealership and town props. Every prop is a binary glTF 2.0 (`.glb`) file with 20 to 1408 triangles, vertex colors and one small 64×64 texture per material. 81 props are breakable: each file holds the whole object (`Inteiro`) and pre-fractured pieces (`Peca_00`, `Peca_01`...), and [`catalogo.json`](catalogo.json) lists mass, break impulse, a simple collider and the pieces of every prop, ready for a physics engine. Units are meters, Y is up, the front faces +Z and the origin sits on the ground. Public domain (CC0 1.0).
+**Scitizia: props 64 bits** é uma coleção gratuita de 166 objetos de cenário em baixo polígono (low poly), com o visual retrô dos consoles de 64 bits, prontos para jogos em tempo real: beira de estrada de rali, largada e chegada, parque de apoio da equipe, concessionária, cidade e vila do interior. Cada prop é um arquivo glTF 2.0 binário (`.glb`) de 6,0 a 144,7 KB, com 20 a 1.408 triângulos (234 em média), cor por vértice e uma textura pequena de 64×64 px por material, com filtro bilinear. 85 deles quebram: o mesmo arquivo traz o objeto inteiro e os pedaços pré-fraturados, e o catálogo traz massa, resistência ao impacto, colisor e os pedaços de cada um, para a física do seu jogo derrubar, arremessar e quebrar os objetos. 156 props vêm do jogo **Kaltror Rally** e 10 foram feitos só para este pacote; tudo é genérico, sem marca, logotipo ou texto de empresa real.
 
 ## Resumo
 
 | | |
 |---|---|
-| Props | 156: corrida e beira de estrada 89, parque de apoio 26, concessionária 17, cidade 24 |
+| Props | 166: corrida e beira de estrada 95, parque de apoio 26, concessionária 17, cidade e vila 28 |
 | Formato | glTF 2.0 binário (`.glb`), texturas também em PNG |
-| Triângulos por prop | 20 a 1.408 (média 214) |
-| Quebráveis | 81, com 2 a 7 pedaços pré-fraturados |
-| Materiais | metal 50, madeira 31, plástico 23, vegetal 14, tecido 9, borracha 7, concreto 7, palha 4, pedra 4, vidro 4, papelão 3 |
+| Triângulos por prop | 20 a 1.408 (média 234) |
+| Quebráveis | 85, com 2 a 7 pedaços pré-fraturados |
+| Materiais | metal 51, madeira 34, plástico 25, vegetal 14, tecido 12, borracha 7, concreto 7, pedra 5, palha 4, vidro 4, papelão 3 |
 | Texturas | uma por material, 64×64 px, em tons de cinza (a cor vem da cor por vértice) |
 | Escala e eixos | metros, Y para cima, frente em +Z, origem no chão, no centro |
 | Objetos | `Inteiro` (o prop montado) e, nos quebráveis, `Peca_00`, `Peca_01`... |
-| Catálogo legível por máquina | [`catalogo.json`](catalogo.json) |
+| Catálogo legível por máquina | [`catalogo.json`](catalogo.json), com o nome em português e em inglês |
 | Licença | domínio público, [CC0 1.0](LICENSE) |
 
 ## Corrida e beira de estrada
 
-Cones, fardos de feno, pneus, madeiras-guia, placas de curva e de advertência, balizas de quilometragem, cercas, cercas vivas, defensas metálicas, sinalização de obra e de passagem de nível, postes de telégrafo, barreiras, tambores, caixas, paletes, arvoretas, arbustos, samambaias, rolos de capim seco, toras e pedras: o que fica na beira de um estágio de rali e pode ser atropelado. 89 props.
+Cones, fardos de feno, pneus, madeiras-guia, placas de curva e de advertência, balizas de quilometragem, cercas, cercas vivas, defensas metálicas, sinalização de obra e de passagem de nível, postes de telégrafo, barreiras, tambores, caixas, paletes, arvoretas, arbustos, samambaias, rolos de capim seco, toras e pedras: o que fica na beira de um estágio de rali e pode ser atropelado. E o que monta a largada e a chegada: rampa de salto, pódio, arco inflável, mesa de cronometragem, biruta e caixa de som. 95 props.
 
 | Prévia | Prop | Material | Massa | Quebra | Voa | Triângulos | Onde serve |
 |---|---|---|---|---|---|---|---|
@@ -122,6 +120,12 @@ Cones, fardos de feno, pneus, madeiras-guia, placas de curva e de advertência, 
 | ![Touceira de folhas largas, prop low poly de vegetal](previas/touceira_tropical.jpg) | **Touceira de folhas largas**<br>`touceira_tropical` | vegetal | 8,0 kg | sim, 4 pedaços (24 N·s) | sim | 182 | corrida, cidade, concessionária |
 | ![Cerca viva aparada, prop low poly de vegetal](previas/cerca_viva.jpg) | **Cerca viva aparada**<br>`cerca_viva` | vegetal | 60 kg | sim, 3 pedaços (150 N·s) | não | 244 | corrida, cidade |
 | ![Poste de telégrafo, prop low poly de madeira](previas/poste_telegrafo.jpg) | **Poste de telégrafo**<br>`poste_telegrafo` | madeira | 400 kg | não | não | 448 | corrida |
+| ![Rampa de salto, prop low poly de madeira](previas/rampa_salto.jpg) | **Rampa de salto**<br>`rampa_salto` | madeira | 260 kg | sim, 7 pedaços (1.300 N·s) | não | 372 | corrida |
+| ![Pódio de três degraus, prop low poly de madeira](previas/podio.jpg) | **Pódio de três degraus**<br>`podio` | madeira | 220 kg | não | não | 440 | corrida, parque de apoio, cidade |
+| ![Arco inflável de largada, prop low poly de tecido](previas/arco_inflavel.jpg) | **Arco inflável de largada**<br>`arco_inflavel` | tecido | 70 kg | não | não | 472 | corrida, parque de apoio |
+| ![Mesa de cronometragem com guarda-sol, prop low poly de plástico](previas/mesa_cronometragem.jpg) | **Mesa de cronometragem com guarda-sol**<br>`mesa_cronometragem` | plástico | 30 kg | sim, 4 pedaços (180 N·s) | sim | 416 | corrida, parque de apoio |
+| ![Biruta no mastro, prop low poly de tecido](previas/biruta.jpg) | **Biruta no mastro**<br>`biruta` | tecido | 60 kg | não | não | 256 | corrida, parque de apoio |
+| ![Caixa de som no tripé, prop low poly de plástico](previas/caixa_som_tripe.jpg) | **Caixa de som no tripé**<br>`caixa_som_tripe` | plástico | 19 kg | não | sim | 296 | corrida, parque de apoio, cidade |
 
 ## Parque de apoio
 
@@ -180,9 +184,9 @@ Vasos, sofás, poltronas, balcões, totens, expositores de rodas e pneus, plataf
 | ![Plataforma giratória, prop low poly de metal](previas/plataforma_giratoria.jpg) | **Plataforma giratória**<br>`plataforma_giratoria` | metal | 400 kg | não | não | 336 | concessionária |
 | ![Pedestal com cordão, prop low poly de metal](previas/pedestal_corda.jpg) | **Pedestal com cordão**<br>`pedestal_corda` | metal | 9,0 kg | sim, 3 pedaços (36 N·s) | sim | 328 | concessionária |
 
-## Cidade
+## Cidade e vila
 
-Bancos, postes, lixeiras, hidrantes, bancas, placas de trânsito sem texto, ponto de ônibus, semáforo e o que mais enfeita a rua de uma vila. 24 props.
+Bancos, postes, lixeiras, hidrantes, bancas, placas de trânsito sem texto, ponto de ônibus, semáforo e o que mais enfeita a rua de uma cidade, mais a vila do interior: carrinho de pipoca, poço com sarilho, carro de boi e varal de roupas. 28 props.
 
 | Prévia | Prop | Material | Massa | Quebra | Voa | Triângulos | Onde serve |
 |---|---|---|---|---|---|---|---|
@@ -210,14 +214,18 @@ Bancos, postes, lixeiras, hidrantes, bancas, placas de trânsito sem texto, pont
 | ![Engradado de garrafas, prop low poly de vidro](previas/engradado_garrafas.jpg) | **Engradado de garrafas**<br>`engradado_garrafas` | vidro | 14 kg | sim, 4 pedaços (42 N·s) | sim | 620 | cidade, parque de apoio |
 | ![Painel de vidro no cavalete, prop low poly de vidro](previas/painel_vidro.jpg) | **Painel de vidro no cavalete**<br>`painel_vidro` | vidro | 22 kg | sim, 4 pedaços (44 N·s) | sim | 88 | cidade, parque de apoio |
 | ![Vaso de cerâmica, prop low poly de concreto](previas/vaso_ceramica.jpg) | **Vaso de cerâmica**<br>`vaso_ceramica` | concreto | 18 kg | sim, 4 pedaços (54 N·s) | sim | 120 | cidade, concessionária |
+| ![Carrinho de pipoca, prop low poly de metal](previas/carrinho_pipoca.jpg) | **Carrinho de pipoca**<br>`carrinho_pipoca` | metal | 85 kg | não | não | 1.076 | cidade, parque de apoio |
+| ![Poço com sarilho, prop low poly de pedra](previas/poco_sarilho.jpg) | **Poço com sarilho**<br>`poco_sarilho` | pedra | 950 kg | não | não | 700 | cidade |
+| ![Carro de boi, prop low poly de madeira](previas/carro_de_boi.jpg) | **Carro de boi**<br>`carro_de_boi` | madeira | 450 kg | sim, 4 pedaços (2.250 N·s) | não | 864 | cidade, corrida |
+| ![Varal de roupas, prop low poly de tecido](previas/varal_roupas.jpg) | **Varal de roupas**<br>`varal_roupas` | tecido | 14 kg | sim, 6 pedaços (42 N·s) | sim | 464 | cidade |
 
 ## Pastas
 
 - `modelos/<id>.glb`: o prop pronto para uso em tempo real, com o objeto `Inteiro` e, nos quebráveis, os pedaços `Peca_NN`.
 - `texturas/prop_<material>.png`: as texturas de 64×64 px de cada material (as mesmas que vão dentro dos `.glb`).
 - `previas/<id>.jpg`: uma vista três-quartos de cada prop.
-- `catalogo.json`: todos os props com categoria, material, massa, resistência, pedaços, colisor, dimensões, triângulos e os caminhos dos arquivos.
-- `docs/`: imagem de capa.
+- `catalogo.json`: todos os props com nome (português e inglês), categoria, material, massa, resistência, pedaços, colisor, dimensões, triângulos e os caminhos dos arquivos.
+- `docs/`: o mosaico com todos os props.
 
 ## Como usar os modelos
 
@@ -243,7 +251,7 @@ cena.add(glb.scene);
 O catálogo traz o que a física precisa de cada prop:
 
 - `massa` (kg) e `voa` (leve o bastante para sair voando quando um carro bate); `fixo` (só nos fincados no chão, como o poste de telégrafo): corpo fixo, que segura o carro e não se mexe;
-- `colisor`: uma forma simples no espaço do prop, `caixa` (`centro`, `meia` = meias medidas), `cilindro` (`centro`, `raio`, `meiaAltura`) ou `esfera` (`centro`, `raio`);
+- `colisor`: uma forma simples no espaço do prop, `caixa` (`centro`, `meia` = meias medidas), `cilindro` (`centro`, `raio`, `meiaAltura`) ou `esfera` (`centro`, `raio`). Na rampa de salto e no arco de largada a caixa é só o contorno: para o carro subir a rampa ou passar por baixo do arco, use a malha como colisor;
 - `quebra` e `resistencia`: o impulso, em N·s (kg·m/s), que quebra o prop. Uma regra simples que funciona bem: a cada passo da física, se `massa × variação de velocidade do prop no passo` passar da `resistencia`, o prop quebra;
 - `pedacos`: para cada pedaço, o `centro` no espaço do prop, as meias medidas da caixa (`meia`) e a `massa`. Ao quebrar, remova o corpo do prop inteiro e crie um corpo por pedaço na posição do prop girada (posição do prop + rotação × `centro`), com a velocidade do prop (somada à rotação dele) e um pequeno empurrão para fora do centro. Pedaços leves podem sumir depois de alguns segundos.
 
@@ -266,7 +274,7 @@ Sim, em qualquer motor, biblioteca web ou editor 3D que leia glTF 2.0. Não há 
 Sim. Os props estão em domínio público (CC0 1.0): use, modifique e redistribua sem pedir licença nem dar crédito. O crédito é bem-vindo (veja [`CITATION.cff`](CITATION.cff)).
 
 **Os props trazem marcas ou textos de empresas?**
-Não. Placas, totens, bancas e embalagens são genéricos, sem logotipo, marca ou texto de empresa real.
+Não. Placas, totens, bancas, pódio e embalagens são genéricos, sem logotipo, marca, número ou texto de empresa real.
 
 **Como sei quais quebram e em quantos pedaços?**
 No [`catalogo.json`](catalogo.json): `quebra`, `resistencia`, `pecas` e a lista `pedacos` de cada prop. Nas tabelas acima, a coluna Quebra mostra o número de pedaços e a resistência.

@@ -3,6 +3,7 @@
  "versao": 1,
  "unidades": "metros; Y para cima; a frente do prop aponta para +Z; origem no chão, no centro",
  "campos": {
+  "nome_en": "nome em inglês",
   "massa": "kg",
   "resistencia": "impulso (N·s = kg·m/s) que quebra o prop; null = não quebra",
   "pecas": "quantos pedaços pré-fraturados o .glb traz (nós Peca_00, Peca_01...)",
@@ -46,6 +47,7 @@
     "meiaAltura": 0.35
    },
    "pedacos": [],
+   "nome_en": "Traffic cone",
    "previa": "previas/cone_transito.jpg",
    "textura": "texturas/prop_plastico.png"
   },
@@ -81,6 +83,7 @@
     "meiaAltura": 0.225
    },
    "pedacos": [],
+   "nome_en": "Small cone",
    "previa": "previas/cone_pequeno.jpg",
    "textura": "texturas/prop_plastico.png"
   },
@@ -116,6 +119,7 @@
     "meiaAltura": 0.525
    },
    "pedacos": [],
+   "nome_en": "Tubular delineator",
    "previa": "previas/delineador.jpg",
    "textura": "texturas/prop_plastico.png"
   },
@@ -197,6 +201,7 @@
      "massa": 6.625
     }
    ],
+   "nome_en": "Small hay bale",
    "previa": "previas/fardo_feno.jpg",
    "textura": "texturas/prop_palha.png"
   },
@@ -291,6 +296,7 @@
      "massa": 86.657
     }
    ],
+   "nome_en": "Large hay bale",
    "previa": "previas/fardo_feno_grande.jpg",
    "textura": "texturas/prop_palha.png"
   },
@@ -385,6 +391,7 @@
      "massa": 85.084
     }
    ],
+   "nome_en": "Hay roll",
    "previa": "previas/fardo_redondo.jpg",
    "textura": "texturas/prop_palha.png"
   },
@@ -466,6 +473,7 @@
      "massa": 22
     }
    ],
+   "nome_en": "Stack of bales",
    "previa": "previas/fardos_pilha.jpg",
    "textura": "texturas/prop_palha.png"
   },
@@ -544,6 +552,7 @@
      "massa": 9
     }
    ],
+   "nome_en": "Stack of 3 tires",
    "previa": "previas/pneus_pilha_3.jpg",
    "textura": "texturas/prop_borracha.png"
   },
@@ -649,6 +658,7 @@
      "massa": 9
     }
    ],
+   "nome_en": "Stack of 5 painted tires",
    "previa": "previas/pneus_pilha_5.jpg",
    "textura": "texturas/prop_borracha.png"
   },
@@ -685,6 +695,7 @@
     "meiaAltura": 0.1
    },
    "pedacos": [],
+   "nome_en": "Old tire",
    "previa": "previas/pneu_velho.jpg",
    "textura": "texturas/prop_borracha.png"
   },
@@ -821,6 +832,7 @@
      "massa": 3.103
     }
    ],
+   "nome_en": "Tire barrier",
    "previa": "previas/barreira_pneus.jpg",
    "textura": "texturas/prop_borracha.png"
   },
@@ -901,6 +913,7 @@
      "massa": 3.001
     }
    ],
+   "nome_en": "Wooden marker post",
    "previa": "previas/estaca_guia.jpg",
    "textura": "texturas/prop_madeira.png"
   },
@@ -968,6 +981,7 @@
      "massa": 3.058
     }
    ],
+   "nome_en": "Painted marker post",
    "previa": "previas/estaca_guia_branca.jpg",
    "textura": "texturas/prop_madeira.png"
   },
@@ -1031,6 +1045,7 @@
      "massa": 1.014
     }
    ],
+   "nome_en": "Snow stake",
    "previa": "previas/estaca_neve.jpg",
    "textura": "texturas/prop_plastico.png"
   },
@@ -1097,6 +1112,7 @@
      "massa": 2.058
     }
    ],
+   "nome_en": "Red marker post",
    "previa": "previas/baliza_vermelha.jpg",
    "textura": "texturas/prop_madeira.png"
   },
@@ -1163,6 +1179,7 @@
      "massa": 1.784
     }
    ],
+   "nome_en": "White marker post",
    "previa": "previas/baliza_branca.jpg",
    "textura": "texturas/prop_madeira.png"
   },
@@ -1257,6 +1274,7 @@
      "massa": 6.125
     }
    ],
+   "nome_en": "Left-turn chevron sign",
    "previa": "previas/placa_chevron_esq.jpg",
    "textura": "texturas/prop_madeira.png"
   },
@@ -1351,6 +1369,7 @@
      "massa": 6.125
     }
    ],
+   "nome_en": "Right-turn chevron sign",
    "previa": "previas/placa_chevron_dir.jpg",
    "textura": "texturas/prop_madeira.png"
   },
@@ -1459,6 +1478,7 @@
      "massa": 12.896
     }
    ],
+   "nome_en": "Wide chevron sign",
    "previa": "previas/placa_chevron_tripla.jpg",
    "textura": "texturas/prop_madeira.png"
   },
@@ -1497,6 +1517,7 @@
     ]
    },
    "pedacos": [],
+   "nome_en": "Kilometer marker",
    "previa": "previas/baliza_km.jpg",
    "textura": "texturas/prop_concreto.png"
   },
@@ -1563,6 +1584,7 @@
      "massa": 9.362
     }
    ],
+   "nome_en": "Wooden marker",
    "previa": "previas/baliza_km_madeira.jpg",
    "textura": "texturas/prop_madeira.png"
   },
@@ -1630,6 +1652,7 @@
      "massa": 7.623
     }
    ],
+   "nome_en": "Warning sign",
    "previa": "previas/placa_atencao.jpg",
    "textura": "texturas/prop_metal.png"
   },
@@ -1696,6 +1719,7 @@
      "massa": 7.813
     }
    ],
+   "nome_en": "Jump sign",
    "previa": "previas/placa_pulo.jpg",
    "textura": "texturas/prop_metal.png"
   },
@@ -1763,6 +1787,7 @@
      "massa": 6.453
     }
    ],
+   "nome_en": "Dangerous curve sign",
    "previa": "previas/placa_curva_perigosa.jpg",
    "textura": "texturas/prop_metal.png"
   },
@@ -1871,6 +1896,7 @@
      "massa": 9.941
     }
    ],
+   "nome_en": "Rustic wooden fence",
    "previa": "previas/cerca_madeira.jpg",
    "textura": "texturas/prop_madeira.png"
   },
@@ -2008,6 +2034,7 @@
      "massa": 2.999
     }
    ],
+   "nome_en": "White picket fence",
    "previa": "previas/cerca_branca.jpg",
    "textura": "texturas/prop_madeira.png"
   },
@@ -2104,6 +2131,7 @@
      "massa": 0.274
     }
    ],
+   "nome_en": "Hazard tape fence",
    "previa": "previas/cerca_fita.jpg",
    "textura": "texturas/prop_plastico.png"
   },
@@ -2171,6 +2199,7 @@
      "massa": 2.204
     }
    ],
+   "nome_en": "Plastic mesh fence",
    "previa": "previas/cerca_tela.jpg",
    "textura": "texturas/prop_plastico.png"
   },
@@ -2210,6 +2239,7 @@
     ]
    },
    "pedacos": [],
+   "nome_en": "Red plastic barrier",
    "previa": "previas/barreira_plastico.jpg",
    "textura": "texturas/prop_plastico.png"
   },
@@ -2249,6 +2279,7 @@
     ]
    },
    "pedacos": [],
+   "nome_en": "White plastic barrier",
    "previa": "previas/barreira_plastico_branca.jpg",
    "textura": "texturas/prop_plastico.png"
   },
@@ -2288,6 +2319,7 @@
     ]
    },
    "pedacos": [],
+   "nome_en": "Concrete barrier",
    "previa": "previas/barreira_concreto.jpg",
    "textura": "texturas/prop_concreto.png"
   },
@@ -2324,6 +2356,7 @@
     "meiaAltura": 0.44
    },
    "pedacos": [],
+   "nome_en": "Blue metal drum",
    "previa": "previas/tambor_metal.jpg",
    "textura": "texturas/prop_metal.png"
   },
@@ -2359,6 +2392,7 @@
     "meiaAltura": 0.44
    },
    "pedacos": [],
+   "nome_en": "Rusty drum",
    "previa": "previas/tambor_enferrujado.jpg",
    "textura": "texturas/prop_metal.png"
   },
@@ -2394,6 +2428,7 @@
     "meiaAltura": 0.5
    },
    "pedacos": [],
+   "nome_en": "Signal drum",
    "previa": "previas/tambor_listrado.jpg",
    "textura": "texturas/prop_plastico.png"
   },
@@ -2429,6 +2464,7 @@
     "meiaAltura": 0.46
    },
    "pedacos": [],
+   "nome_en": "Plastic drum",
    "previa": "previas/tambor_plastico.jpg",
    "textura": "texturas/prop_plastico.png"
   },
@@ -2553,6 +2589,7 @@
      "massa": 1.681
     }
    ],
+   "nome_en": "Wooden box",
    "previa": "previas/caixa_madeira.jpg",
    "textura": "texturas/prop_madeira.png"
   },
@@ -2676,6 +2713,7 @@
      "massa": 4.798
     }
    ],
+   "nome_en": "Large wooden crate",
    "previa": "previas/caixa_madeira_grande.jpg",
    "textura": "texturas/prop_madeira.png"
   },
@@ -2772,6 +2810,7 @@
      "massa": 0.533
     }
    ],
+   "nome_en": "Cardboard box",
    "previa": "previas/caixa_papelao.jpg",
    "textura": "texturas/prop_papelao.png"
   },
@@ -2868,6 +2907,7 @@
      "massa": 1.236
     }
    ],
+   "nome_en": "Large cardboard box",
    "previa": "previas/caixa_papelao_grande.jpg",
    "textura": "texturas/prop_papelao.png"
   },
@@ -2950,6 +2990,7 @@
      "massa": 2.426
     }
    ],
+   "nome_en": "Stack of cardboard boxes",
    "previa": "previas/caixas_papelao_pilha.jpg",
    "textura": "texturas/prop_papelao.png"
   },
@@ -3074,6 +3115,7 @@
      "massa": 3.211
     }
    ],
+   "nome_en": "Wooden pallet",
    "previa": "previas/palete.jpg",
    "textura": "texturas/prop_madeira.png"
   },
@@ -3169,6 +3211,7 @@
      "massa": 22
     }
    ],
+   "nome_en": "Stack of pallets",
    "previa": "previas/paletes_pilha.jpg",
    "textura": "texturas/prop_madeira.png"
   },
@@ -3261,6 +3304,7 @@
      "massa": 1.957
     }
    ],
+   "nome_en": "Bush",
    "previa": "previas/arbusto.jpg",
    "textura": "texturas/prop_vegetal.png"
   },
@@ -3353,6 +3397,7 @@
      "massa": 1.545
     }
    ],
+   "nome_en": "Flowering bush",
    "previa": "previas/arbusto_florido.jpg",
    "textura": "texturas/prop_vegetal.png"
   },
@@ -3443,6 +3488,7 @@
      "massa": 0.501
     }
    ],
+   "nome_en": "Dry bush",
    "previa": "previas/arbusto_seco.jpg",
    "textura": "texturas/prop_vegetal.png"
   },
@@ -3536,6 +3582,7 @@
      "massa": 5.668
     }
    ],
+   "nome_en": "Leafy sapling",
    "previa": "previas/arvoreta_folhosa.jpg",
    "textura": "texturas/prop_vegetal.png"
   },
@@ -3627,6 +3674,7 @@
      "massa": 4.299
     }
    ],
+   "nome_en": "Pine sapling",
    "previa": "previas/arvoreta_pinheiro.jpg",
    "textura": "texturas/prop_vegetal.png"
   },
@@ -3718,6 +3766,7 @@
      "massa": 8.847
     }
    ],
+   "nome_en": "Dry sapling",
    "previa": "previas/arvoreta_seca.jpg",
    "textura": "texturas/prop_vegetal.png"
   },
@@ -3783,6 +3832,7 @@
      "massa": 4.93
     }
    ],
+   "nome_en": "Staked seedling",
    "previa": "previas/muda_estacada.jpg",
    "textura": "texturas/prop_vegetal.png"
   },
@@ -3890,6 +3940,7 @@
      "massa": 2.735
     }
    ],
+   "nome_en": "Small palm tree",
    "previa": "previas/palmeira_pequena.jpg",
    "textura": "texturas/prop_vegetal.png"
   },
@@ -3967,6 +4018,7 @@
      "massa": 4.385
     }
    ],
+   "nome_en": "Cactus",
    "previa": "previas/cacto.jpg",
    "textura": "texturas/prop_vegetal.png"
   },
@@ -4004,6 +4056,7 @@
     ]
    },
    "pedacos": [],
+   "nome_en": "Small log",
    "previa": "previas/tora_pequena.jpg",
    "textura": "texturas/prop_madeira.png"
   },
@@ -4041,6 +4094,7 @@
     ]
    },
    "pedacos": [],
+   "nome_en": "Large log",
    "previa": "previas/tora_grande.jpg",
    "textura": "texturas/prop_madeira.png"
   },
@@ -4163,6 +4217,7 @@
      "massa": 57.72
     }
    ],
+   "nome_en": "Log pile",
    "previa": "previas/toras_pilha.jpg",
    "textura": "texturas/prop_madeira.png"
   },
@@ -4197,6 +4252,7 @@
     "meiaAltura": 0.25
    },
    "pedacos": [],
+   "nome_en": "Tree stump",
    "previa": "previas/toco.jpg",
    "textura": "texturas/prop_madeira.png"
   },
@@ -4231,6 +4287,7 @@
     "raio": 0.28
    },
    "pedacos": [],
+   "nome_en": "Small rock",
    "previa": "previas/pedra_pequena.jpg",
    "textura": "texturas/prop_pedra.png"
   },
@@ -4264,6 +4321,7 @@
     "raio": 0.55
    },
    "pedacos": [],
+   "nome_en": "Medium rock",
    "previa": "previas/pedra_media.jpg",
    "textura": "texturas/prop_pedra.png"
   },
@@ -4302,6 +4360,7 @@
     ]
    },
    "pedacos": [],
+   "nome_en": "Stone slab",
    "previa": "previas/pedra_achatada.jpg",
    "textura": "texturas/prop_pedra.png"
   },
@@ -4396,6 +4455,7 @@
      "massa": 17.852
     }
    ],
+   "nome_en": "Rock pile",
    "previa": "previas/pedras_monte.jpg",
    "textura": "texturas/prop_pedra.png"
   },
@@ -4431,6 +4491,7 @@
     "meiaAltura": 0.35
    },
    "pedacos": [],
+   "nome_en": "Milk churn",
    "previa": "previas/latao_leite.jpg",
    "textura": "texturas/prop_metal.png"
   },
@@ -4494,6 +4555,7 @@
      "massa": 0.951
     }
    ],
+   "nome_en": "Marker flag",
    "previa": "previas/bandeira_marcacao.jpg",
    "textura": "texturas/prop_plastico.png"
   },
@@ -4558,6 +4620,7 @@
      "massa": 1.069
     }
    ],
+   "nome_en": "Checkered flag",
    "previa": "previas/bandeira_xadrez.jpg",
    "textura": "texturas/prop_tecido.png"
   },
@@ -4668,6 +4731,7 @@
      "massa": 0.304
     }
    ],
+   "nome_en": "String of pennants",
    "previa": "previas/bandeirolas.jpg",
    "textura": "texturas/prop_tecido.png"
   },
@@ -4734,6 +4798,7 @@
      "massa": 5.169
     }
    ],
+   "nome_en": "Countdown sign (3 bars)",
    "previa": "previas/placa_contagem_3.jpg",
    "textura": "texturas/prop_madeira.png"
   },
@@ -4800,6 +4865,7 @@
      "massa": 5.169
     }
    ],
+   "nome_en": "Countdown sign (2 bars)",
    "previa": "previas/placa_contagem_2.jpg",
    "textura": "texturas/prop_madeira.png"
   },
@@ -4866,6 +4932,7 @@
      "massa": 5.169
     }
    ],
+   "nome_en": "Countdown sign (1 bar)",
    "previa": "previas/placa_contagem_1.jpg",
    "textura": "texturas/prop_madeira.png"
   },
@@ -4943,6 +5010,7 @@
      "massa": 4.667
     }
    ],
+   "nome_en": "Scarecrow",
    "previa": "previas/espantalho.jpg",
    "textura": "texturas/prop_tecido.png"
   },
@@ -4982,6 +5050,7 @@
     ]
    },
    "pedacos": [],
+   "nome_en": "Wheelbarrow",
    "previa": "previas/carrinho_de_mao.jpg",
    "textura": "texturas/prop_metal.png"
   },
@@ -5064,6 +5133,7 @@
      "massa": 4.216
     }
    ],
+   "nome_en": "Striped sawhorse",
    "previa": "previas/cavalete_listrado.jpg",
    "textura": "texturas/prop_madeira.png"
   },
@@ -5159,6 +5229,7 @@
      "massa": 3.012
     }
    ],
+   "nome_en": "Roadworks sawhorse",
    "previa": "previas/cavalete_obra.jpg",
    "textura": "texturas/prop_plastico.png"
   },
@@ -5197,6 +5268,7 @@
     ]
    },
    "pedacos": [],
+   "nome_en": "Sandbag",
    "previa": "previas/saco_areia.jpg",
    "textura": "texturas/prop_tecido.png"
   },
@@ -5320,6 +5392,7 @@
      "massa": 25
     }
    ],
+   "nome_en": "Sandbag wall",
    "previa": "previas/sacos_areia_pilha.jpg",
    "textura": "texturas/prop_tecido.png"
   },
@@ -5358,6 +5431,7 @@
     ]
    },
    "pedacos": [],
+   "nome_en": "Light tower",
    "previa": "previas/torre_iluminacao.jpg",
    "textura": "texturas/prop_metal.png"
   },
@@ -5425,6 +5499,7 @@
      "massa": 3.663
     }
    ],
+   "nome_en": "Timing totem",
    "previa": "previas/totem_cronometro.jpg",
    "textura": "texturas/prop_metal.png"
   },
@@ -5506,8 +5581,1376 @@
      "massa": 9.651
     }
    ],
+   "nome_en": "Checkpoint sign",
    "previa": "previas/placa_ponto_controle.jpg",
    "textura": "texturas/prop_madeira.png"
+  },
+  {
+   "id": "guard_rail",
+   "nome": "Defensa metálica",
+   "categoria": "corrida",
+   "material": "metal",
+   "massa": 600,
+   "quebra": true,
+   "resistencia": 4200,
+   "pecas": 3,
+   "voa": false,
+   "usos": [
+    "corrida",
+    "cidade"
+   ],
+   "dimensoes": [
+    4,
+    1.28,
+    0.26
+   ],
+   "triangulos": 140,
+   "arquivo": "modelos/guard_rail.glb",
+   "colisor": {
+    "forma": "caixa",
+    "centro": [
+     0,
+     0.39,
+     -0.045
+    ],
+    "meia": [
+     2,
+     0.39,
+     0.13
+    ]
+   },
+   "pedacos": [
+    {
+     "centro": [
+      0,
+      0.55,
+      0.0465
+     ],
+     "meia": [
+      2,
+      0.155,
+      0.0385
+     ],
+     "triangulos": 68,
+     "massa": 358.642
+    },
+    {
+     "centro": [
+      -1,
+      0.14,
+      -0.0495
+     ],
+     "meia": [
+      0.05,
+      0.64,
+      0.1255
+     ],
+     "triangulos": 36,
+     "massa": 120.679
+    },
+    {
+     "centro": [
+      1,
+      0.14,
+      -0.0495
+     ],
+     "meia": [
+      0.05,
+      0.64,
+      0.1255
+     ],
+     "triangulos": 36,
+     "massa": 120.679
+    }
+   ],
+   "nome_en": "Steel guard rail",
+   "previa": "previas/guard_rail.jpg",
+   "textura": "texturas/prop_metal.png"
+  },
+  {
+   "id": "guard_rail_ponta",
+   "nome": "Ponta de defensa metálica",
+   "categoria": "corrida",
+   "material": "metal",
+   "massa": 200,
+   "quebra": true,
+   "resistencia": 1400,
+   "pecas": 3,
+   "voa": false,
+   "usos": [
+    "corrida",
+    "cidade"
+   ],
+   "dimensoes": [
+    1.65,
+    1.28,
+    0.335
+   ],
+   "triangulos": 220,
+   "arquivo": "modelos/guard_rail_ponta.glb",
+   "colisor": {
+    "forma": "caixa",
+    "centro": [
+     0.025,
+     0.39,
+     -0.0075
+    ],
+    "meia": [
+     0.825,
+     0.39,
+     0.1675
+    ]
+   },
+   "pedacos": [
+    {
+     "centro": [
+      -0.06,
+      0.37,
+      0.0465
+     ],
+     "meia": [
+      0.74,
+      0.335,
+      0.0385
+     ],
+     "triangulos": 140,
+     "massa": 122.047
+    },
+    {
+     "centro": [
+      -0.45,
+      0.14,
+      -0.0495
+     ],
+     "meia": [
+      0.05,
+      0.64,
+      0.1255
+     ],
+     "triangulos": 36,
+     "massa": 51.355
+    },
+    {
+     "centro": [
+      0.72,
+      0.1,
+      0
+     ],
+     "meia": [
+      0.13,
+      0.1,
+      0.16
+     ],
+     "triangulos": 44,
+     "massa": 26.598
+    }
+   ],
+   "nome_en": "Steel guard rail end",
+   "previa": "previas/guard_rail_ponta.jpg",
+   "textura": "texturas/prop_metal.png"
+  },
+  {
+   "id": "painel_seta_luminosa",
+   "nome": "Carreta com painel de seta luminosa",
+   "categoria": "corrida",
+   "material": "metal",
+   "massa": 350,
+   "quebra": true,
+   "resistencia": 2800,
+   "pecas": 2,
+   "voa": false,
+   "usos": [
+    "corrida",
+    "cidade",
+    "apoio"
+   ],
+   "dimensoes": [
+    1.8,
+    3.074,
+    1.81
+   ],
+   "triangulos": 350,
+   "arquivo": "modelos/painel_seta_luminosa.glb",
+   "colisor": {
+    "forma": "caixa",
+    "centro": [
+     0,
+     1.5369,
+     -0.505
+    ],
+    "meia": [
+     0.9,
+     1.5369,
+     0.905
+    ]
+   },
+   "pedacos": [
+    {
+     "centro": [
+      0.035,
+      0.34,
+      -0.505
+     ],
+     "meia": [
+      0.825,
+      0.34,
+      0.905
+     ],
+     "triangulos": 240,
+     "massa": 169.256
+    },
+    {
+     "centro": [
+      0,
+      1.8369,
+      -0.1715
+     ],
+     "meia": [
+      0.9,
+      1.2369,
+      0.2435
+     ],
+     "triangulos": 110,
+     "massa": 180.744
+    }
+   ],
+   "nome_en": "Trailer with arrow board",
+   "previa": "previas/painel_seta_luminosa.jpg",
+   "textura": "texturas/prop_metal.png"
+  },
+  {
+   "id": "placa_obra_desvio",
+   "nome": "Placa de desvio de obra",
+   "categoria": "corrida",
+   "material": "metal",
+   "massa": 14,
+   "quebra": true,
+   "resistencia": 140,
+   "pecas": 2,
+   "voa": true,
+   "usos": [
+    "corrida",
+    "cidade"
+   ],
+   "dimensoes": [
+    1,
+    1.75,
+    0.096
+   ],
+   "triangulos": 128,
+   "arquivo": "modelos/placa_obra_desvio.glb",
+   "colisor": {
+    "forma": "caixa",
+    "centro": [
+     0,
+     0.875,
+     -0.012
+    ],
+    "meia": [
+     0.5,
+     0.875,
+     0.048
+    ]
+   },
+   "pedacos": [
+    {
+     "centro": [
+      0,
+      0.875,
+      -0.03
+     ],
+     "meia": [
+      0.406,
+      0.875,
+      0.03
+     ],
+     "triangulos": 48,
+     "massa": 10.945
+    },
+    {
+     "centro": [
+      0,
+      1.4,
+      0.019
+     ],
+     "meia": [
+      0.5,
+      0.35,
+      0.017
+     ],
+     "triangulos": 80,
+     "massa": 3.055
+    }
+   ],
+   "nome_en": "Roadworks detour sign",
+   "previa": "previas/placa_obra_desvio.jpg",
+   "textura": "texturas/prop_metal.png"
+  },
+  {
+   "id": "placa_ferrovia",
+   "nome": "Cruz de passagem de nível",
+   "categoria": "corrida",
+   "material": "metal",
+   "massa": 15,
+   "quebra": true,
+   "resistencia": 150,
+   "pecas": 2,
+   "voa": true,
+   "usos": [
+    "corrida",
+    "cidade"
+   ],
+   "dimensoes": [
+    1.112,
+    2.844,
+    0.133
+   ],
+   "triangulos": 72,
+   "arquivo": "modelos/placa_ferrovia.glb",
+   "colisor": {
+    "forma": "caixa",
+    "centro": [
+     0,
+     1.4218,
+     -0.0035
+    ],
+    "meia": [
+     0.5559,
+     1.4218,
+     0.0665
+    ]
+   },
+   "pedacos": [
+    {
+     "centro": [
+      0,
+      1.375,
+      -0.03
+     ],
+     "meia": [
+      0.0346,
+      1.375,
+      0.04
+     ],
+     "triangulos": 24,
+     "massa": 3.938
+    },
+    {
+     "centro": [
+      0,
+      2.35,
+      0.0435
+     ],
+     "meia": [
+      0.5559,
+      0.4937,
+      0.0195
+     ],
+     "triangulos": 48,
+     "massa": 11.062
+    }
+   ],
+   "nome_en": "Level crossing cross",
+   "previa": "previas/placa_ferrovia.jpg",
+   "textura": "texturas/prop_metal.png"
+  },
+  {
+   "id": "placa_cruzamento_trem",
+   "nome": "Placa de cruzamento com trem",
+   "categoria": "corrida",
+   "material": "metal",
+   "massa": 12,
+   "quebra": true,
+   "resistencia": 120,
+   "pecas": 2,
+   "voa": true,
+   "usos": [
+    "corrida",
+    "cidade"
+   ],
+   "dimensoes": [
+    0.76,
+    2.23,
+    0.099
+   ],
+   "triangulos": 172,
+   "arquivo": "modelos/placa_cruzamento_trem.glb",
+   "colisor": {
+    "forma": "caixa",
+    "centro": [
+     0,
+     1.115,
+     -0.0155
+    ],
+    "meia": [
+     0.38,
+     1.115,
+     0.0495
+    ]
+   },
+   "pedacos": [
+    {
+     "centro": [
+      0,
+      1.05,
+      -0.03
+     ],
+     "meia": [
+      0.0303,
+      1.05,
+      0.035
+     ],
+     "triangulos": 24,
+     "massa": 4.696
+    },
+    {
+     "centro": [
+      0,
+      1.85,
+      0.022
+     ],
+     "meia": [
+      0.38,
+      0.38,
+      0.012
+     ],
+     "triangulos": 148,
+     "massa": 7.304
+    }
+   ],
+   "nome_en": "Train crossing sign",
+   "previa": "previas/placa_cruzamento_trem.jpg",
+   "textura": "texturas/prop_metal.png"
+  },
+  {
+   "id": "placa_declive",
+   "nome": "Placa de descida íngreme",
+   "categoria": "corrida",
+   "material": "metal",
+   "massa": 12,
+   "quebra": true,
+   "resistencia": 120,
+   "pecas": 2,
+   "voa": true,
+   "usos": [
+    "corrida",
+    "cidade"
+   ],
+   "dimensoes": [
+    0.8,
+    2.312,
+    0.105
+   ],
+   "triangulos": 60,
+   "arquivo": "modelos/placa_declive.glb",
+   "colisor": {
+    "forma": "caixa",
+    "centro": [
+     0,
+     1.1559,
+     -0.0125
+    ],
+    "meia": [
+     0.4,
+     1.1559,
+     0.0525
+    ]
+   },
+   "pedacos": [
+    {
+     "centro": [
+      0,
+      1.05,
+      -0.03
+     ],
+     "meia": [
+      0.0303,
+      1.05,
+      0.035
+     ],
+     "triangulos": 24,
+     "massa": 4.187
+    },
+    {
+     "centro": [
+      0,
+      1.9655,
+      0.025
+     ],
+     "meia": [
+      0.4,
+      0.3464,
+      0.015
+     ],
+     "triangulos": 36,
+     "massa": 7.813
+    }
+   ],
+   "nome_en": "Steep descent sign",
+   "previa": "previas/placa_declive.jpg",
+   "textura": "texturas/prop_metal.png"
+  },
+  {
+   "id": "placa_estreitamento",
+   "nome": "Placa de pista estreita",
+   "categoria": "corrida",
+   "material": "metal",
+   "massa": 12,
+   "quebra": true,
+   "resistencia": 120,
+   "pecas": 2,
+   "voa": true,
+   "usos": [
+    "corrida",
+    "cidade"
+   ],
+   "dimensoes": [
+    0.8,
+    2.312,
+    0.105
+   ],
+   "triangulos": 96,
+   "arquivo": "modelos/placa_estreitamento.glb",
+   "colisor": {
+    "forma": "caixa",
+    "centro": [
+     0,
+     1.1559,
+     -0.0125
+    ],
+    "meia": [
+     0.4,
+     1.1559,
+     0.0525
+    ]
+   },
+   "pedacos": [
+    {
+     "centro": [
+      0,
+      1.05,
+      -0.03
+     ],
+     "meia": [
+      0.0303,
+      1.05,
+      0.035
+     ],
+     "triangulos": 24,
+     "massa": 4.187
+    },
+    {
+     "centro": [
+      0,
+      1.9655,
+      0.025
+     ],
+     "meia": [
+      0.4,
+      0.3464,
+      0.015
+     ],
+     "triangulos": 72,
+     "massa": 7.813
+    }
+   ],
+   "nome_en": "Narrow road sign",
+   "previa": "previas/placa_estreitamento.jpg",
+   "textura": "texturas/prop_metal.png"
+  },
+  {
+   "id": "placa_agua_pista",
+   "nome": "Placa de pista escorregadia",
+   "categoria": "corrida",
+   "material": "metal",
+   "massa": 12,
+   "quebra": true,
+   "resistencia": 120,
+   "pecas": 2,
+   "voa": true,
+   "usos": [
+    "corrida",
+    "cidade"
+   ],
+   "dimensoes": [
+    0.72,
+    2.21,
+    0.095
+   ],
+   "triangulos": 136,
+   "arquivo": "modelos/placa_agua_pista.glb",
+   "colisor": {
+    "forma": "caixa",
+    "centro": [
+     0,
+     1.105,
+     -0.0175
+    ],
+    "meia": [
+     0.36,
+     1.105,
+     0.0475
+    ]
+   },
+   "pedacos": [
+    {
+     "centro": [
+      0,
+      1.05,
+      -0.03
+     ],
+     "meia": [
+      0.0303,
+      1.05,
+      0.035
+     ],
+     "triangulos": 24,
+     "massa": 5.547
+    },
+    {
+     "centro": [
+      0,
+      1.85,
+      0.02
+     ],
+     "meia": [
+      0.36,
+      0.36,
+      0.01
+     ],
+     "triangulos": 112,
+     "massa": 6.453
+    }
+   ],
+   "nome_en": "Slippery road sign",
+   "previa": "previas/placa_agua_pista.jpg",
+   "textura": "texturas/prop_metal.png"
+  },
+  {
+   "id": "rolo_capim_seco",
+   "nome": "Rolo de capim seco",
+   "categoria": "corrida",
+   "material": "vegetal",
+   "massa": 1.5,
+   "quebra": false,
+   "resistencia": null,
+   "pecas": 0,
+   "voa": true,
+   "usos": [
+    "corrida"
+   ],
+   "dimensoes": [
+    0.684,
+    0.634,
+    0.664
+   ],
+   "triangulos": 356,
+   "arquivo": "modelos/rolo_capim_seco.glb",
+   "colisor": {
+    "forma": "esfera",
+    "centro": [
+     0,
+     0.38,
+     0
+    ],
+    "raio": 0.36
+   },
+   "pedacos": [],
+   "nome_en": "Tumbleweed",
+   "previa": "previas/rolo_capim_seco.jpg",
+   "textura": "texturas/prop_vegetal.png"
+  },
+  {
+   "id": "samambaia",
+   "nome": "Samambaia grande",
+   "categoria": "corrida",
+   "material": "vegetal",
+   "massa": 5,
+   "quebra": true,
+   "resistencia": 15,
+   "pecas": 4,
+   "voa": true,
+   "usos": [
+    "corrida",
+    "cidade",
+    "concessionaria"
+   ],
+   "dimensoes": [
+    1.947,
+    0.841,
+    1.825
+   ],
+   "triangulos": 178,
+   "arquivo": "modelos/samambaia.glb",
+   "colisor": {
+    "forma": "esfera",
+    "centro": [
+     0,
+     0.45,
+     0
+    ],
+    "raio": 0.55
+   },
+   "pedacos": [
+    {
+     "centro": [
+      -0.3751,
+      0.5041,
+      0.5486
+     ],
+     "meia": [
+      0.3638,
+      0.3227,
+      0.5001
+     ],
+     "triangulos": 46,
+     "massa": 1.008
+    },
+    {
+     "centro": [
+      -0.494,
+      0.4073,
+      -0.3323
+     ],
+     "meia": [
+      0.5343,
+      0.4073,
+      0.4438
+     ],
+     "triangulos": 94,
+     "massa": 1.658
+    },
+    {
+     "centro": [
+      0.3148,
+      0.5171,
+      0.463
+     ],
+     "meia": [
+      0.352,
+      0.3238,
+      0.3957
+     ],
+     "triangulos": 48,
+     "massa": 0.775
+    },
+    {
+     "centro": [
+      0.4317,
+      0.4205,
+      -0.3231
+     ],
+     "meia": [
+      0.4874,
+      0.4205,
+      0.4431
+     ],
+     "triangulos": 118,
+     "massa": 1.559
+    }
+   ],
+   "nome_en": "Large fern",
+   "previa": "previas/samambaia.jpg",
+   "textura": "texturas/prop_vegetal.png"
+  },
+  {
+   "id": "touceira_tropical",
+   "nome": "Touceira de folhas largas",
+   "categoria": "corrida",
+   "material": "vegetal",
+   "massa": 8,
+   "quebra": true,
+   "resistencia": 24,
+   "pecas": 4,
+   "voa": true,
+   "usos": [
+    "corrida",
+    "cidade",
+    "concessionaria"
+   ],
+   "dimensoes": [
+    1.869,
+    0.904,
+    1.88
+   ],
+   "triangulos": 182,
+   "arquivo": "modelos/touceira_tropical.glb",
+   "colisor": {
+    "forma": "esfera",
+    "centro": [
+     0,
+     0.6,
+     0
+    ],
+    "raio": 0.6
+   },
+   "pedacos": [
+    {
+     "centro": [
+      -0.5013,
+      0.4726,
+      0.2386
+     ],
+     "meia": [
+      0.4275,
+      0.4246,
+      0.5014
+     ],
+     "triangulos": 58,
+     "massa": 2.234
+    },
+    {
+     "centro": [
+      -0.3691,
+      0.6736,
+      -0.5463
+     ],
+     "meia": [
+      0.3822,
+      0.2236,
+      0.3936
+     ],
+     "triangulos": 22,
+     "massa": 0.826
+    },
+    {
+     "centro": [
+      0.3264,
+      0.4201,
+      0.4202
+     ],
+     "meia": [
+      0.4973,
+      0.4271,
+      0.5197
+     ],
+     "triangulos": 144,
+     "massa": 2.709
+    },
+    {
+     "centro": [
+      0.4397,
+      0.447,
+      -0.4141
+     ],
+     "meia": [
+      0.5003,
+      0.3502,
+      0.5191
+     ],
+     "triangulos": 66,
+     "massa": 2.232
+    }
+   ],
+   "nome_en": "Broad-leaf clump",
+   "previa": "previas/touceira_tropical.jpg",
+   "textura": "texturas/prop_vegetal.png"
+  },
+  {
+   "id": "cerca_viva",
+   "nome": "Cerca viva aparada",
+   "categoria": "corrida",
+   "material": "vegetal",
+   "massa": 60,
+   "quebra": true,
+   "resistencia": 150,
+   "pecas": 3,
+   "voa": false,
+   "usos": [
+    "corrida",
+    "cidade"
+   ],
+   "dimensoes": [
+    3.017,
+    1.225,
+    0.764
+   ],
+   "triangulos": 244,
+   "arquivo": "modelos/cerca_viva.glb",
+   "colisor": {
+    "forma": "caixa",
+    "centro": [
+     0.0087,
+     0.6127,
+     0.0319
+    ],
+    "meia": [
+     1.5087,
+     0.6127,
+     0.3819
+    ]
+   },
+   "pedacos": [
+    {
+     "centro": [
+      -0.9828,
+      0.6127,
+      0.0288
+     ],
+     "meia": [
+      0.5172,
+      0.6127,
+      0.3788
+     ],
+     "triangulos": 132,
+     "massa": 18.256
+    },
+    {
+     "centro": [
+      0.0254,
+      0.6007,
+      0.0318
+     ],
+     "meia": [
+      0.5753,
+      0.6007,
+      0.3818
+     ],
+     "triangulos": 156,
+     "massa": 20.062
+    },
+    {
+     "centro": [
+      0.8982,
+      0.6029,
+      0.0319
+     ],
+     "meia": [
+      0.6192,
+      0.6029,
+      0.3819
+     ],
+     "triangulos": 148,
+     "massa": 21.682
+    }
+   ],
+   "nome_en": "Trimmed hedge",
+   "previa": "previas/cerca_viva.jpg",
+   "textura": "texturas/prop_vegetal.png"
+  },
+  {
+   "id": "poste_telegrafo",
+   "nome": "Poste de telégrafo",
+   "categoria": "corrida",
+   "material": "madeira",
+   "massa": 400,
+   "quebra": false,
+   "resistencia": null,
+   "pecas": 0,
+   "voa": false,
+   "usos": [
+    "corrida"
+   ],
+   "dimensoes": [
+    1.7,
+    7.06,
+    0.31
+   ],
+   "triangulos": 448,
+   "arquivo": "modelos/poste_telegrafo.glb",
+   "colisor": {
+    "forma": "cilindro",
+    "centro": [
+     0,
+     3.5,
+     0
+    ],
+    "raio": 0.13,
+    "meiaAltura": 3.5
+   },
+   "pedacos": [],
+   "fixo": true,
+   "nome_en": "Telegraph pole",
+   "previa": "previas/poste_telegrafo.jpg",
+   "textura": "texturas/prop_madeira.png"
+  },
+  {
+   "id": "rampa_salto",
+   "nome": "Rampa de salto",
+   "categoria": "corrida",
+   "material": "madeira",
+   "massa": 260,
+   "quebra": true,
+   "resistencia": 1300,
+   "pecas": 7,
+   "voa": false,
+   "usos": [
+    "corrida"
+   ],
+   "dimensoes": [
+    2.84,
+    0.673,
+    3.085
+   ],
+   "triangulos": 372,
+   "arquivo": "modelos/rampa_salto.glb",
+   "colisor": {
+    "forma": "caixa",
+    "centro": [
+     0,
+     0.3366,
+     0.0385
+    ],
+    "meia": [
+     1.42,
+     0.3366,
+     1.5423
+    ]
+   },
+   "pedacos": [
+    {
+     "centro": [
+      -1.0833,
+      0.34,
+      0
+     ],
+     "meia": [
+      0.2067,
+      0.3333,
+      1.5038
+     ],
+     "triangulos": 44,
+     "massa": 20.723
+    },
+    {
+     "centro": [
+      -0.65,
+      0.34,
+      0
+     ],
+     "meia": [
+      0.2067,
+      0.3333,
+      1.5038
+     ],
+     "triangulos": 44,
+     "massa": 20.723
+    },
+    {
+     "centro": [
+      -0.2167,
+      0.34,
+      0
+     ],
+     "meia": [
+      0.2067,
+      0.3333,
+      1.5038
+     ],
+     "triangulos": 44,
+     "massa": 20.723
+    },
+    {
+     "centro": [
+      0.2167,
+      0.34,
+      0
+     ],
+     "meia": [
+      0.2067,
+      0.3333,
+      1.5038
+     ],
+     "triangulos": 44,
+     "massa": 20.723
+    },
+    {
+     "centro": [
+      0.65,
+      0.34,
+      0
+     ],
+     "meia": [
+      0.2067,
+      0.3333,
+      1.5038
+     ],
+     "triangulos": 44,
+     "massa": 20.723
+    },
+    {
+     "centro": [
+      1.0833,
+      0.34,
+      0
+     ],
+     "meia": [
+      0.2067,
+      0.3333,
+      1.5038
+     ],
+     "triangulos": 44,
+     "massa": 20.723
+    },
+    {
+     "centro": [
+      0,
+      0.31,
+      0.0404
+     ],
+     "meia": [
+      1.42,
+      0.31,
+      1.5404
+     ],
+     "triangulos": 108,
+     "massa": 135.664
+    }
+   ],
+   "nome_en": "Jump ramp",
+   "previa": "previas/rampa_salto.jpg",
+   "textura": "texturas/prop_madeira.png"
+  },
+  {
+   "id": "podio",
+   "nome": "Pódio de três degraus",
+   "categoria": "corrida",
+   "material": "madeira",
+   "massa": 220,
+   "quebra": false,
+   "resistencia": null,
+   "pecas": 0,
+   "voa": false,
+   "usos": [
+    "corrida",
+    "apoio",
+    "cidade"
+   ],
+   "dimensoes": [
+    3.18,
+    2.4,
+    2.24
+   ],
+   "triangulos": 440,
+   "arquivo": "modelos/podio.glb",
+   "colisor": {
+    "forma": "caixa",
+    "centro": [
+     0,
+     1.2,
+     0.33
+    ],
+    "meia": [
+     1.59,
+     1.2,
+     1.12
+    ]
+   },
+   "pedacos": [],
+   "nome_en": "Three-step podium",
+   "previa": "previas/podio.jpg",
+   "textura": "texturas/prop_madeira.png"
+  },
+  {
+   "id": "arco_inflavel",
+   "nome": "Arco inflável de largada",
+   "categoria": "corrida",
+   "material": "tecido",
+   "massa": 70,
+   "quebra": false,
+   "resistencia": null,
+   "pecas": 0,
+   "voa": false,
+   "usos": [
+    "corrida",
+    "apoio"
+   ],
+   "dimensoes": [
+    7.2,
+    4.875,
+    1.619
+   ],
+   "triangulos": 472,
+   "arquivo": "modelos/arco_inflavel.glb",
+   "colisor": {
+    "forma": "caixa",
+    "centro": [
+     0,
+     2.4302,
+     0
+    ],
+    "meia": [
+     3.6,
+     2.4375,
+     0.8095
+    ]
+   },
+   "pedacos": [],
+   "nome_en": "Inflatable start arch",
+   "previa": "previas/arco_inflavel.jpg",
+   "textura": "texturas/prop_tecido.png"
+  },
+  {
+   "id": "mesa_cronometragem",
+   "nome": "Mesa de cronometragem com guarda-sol",
+   "categoria": "corrida",
+   "material": "plastico",
+   "massa": 30,
+   "quebra": true,
+   "resistencia": 180,
+   "pecas": 4,
+   "voa": true,
+   "usos": [
+    "corrida",
+    "apoio"
+   ],
+   "dimensoes": [
+    2.37,
+    2.38,
+    2.3
+   ],
+   "triangulos": 416,
+   "arquivo": "modelos/mesa_cronometragem.glb",
+   "colisor": {
+    "forma": "caixa",
+    "centro": [
+     0.585,
+     1.19,
+     -0.3
+    ],
+    "meia": [
+     1.185,
+     1.19,
+     1.15
+    ]
+   },
+   "pedacos": [
+    {
+     "centro": [
+      0,
+      0.38,
+      0
+     ],
+     "meia": [
+      0.6,
+      0.38,
+      0.31
+     ],
+     "triangulos": 124,
+     "massa": 1.266
+    },
+    {
+     "centro": [
+      0,
+      0.8895,
+      0.0525
+     ],
+     "meia": [
+      0.37,
+      0.1305,
+      0.1625
+     ],
+     "triangulos": 104,
+     "massa": 0.141
+    },
+    {
+     "centro": [
+      0,
+      0.4504,
+      -0.6488
+     ],
+     "meia": [
+      0.22,
+      0.4504,
+      0.2288
+     ],
+     "triangulos": 88,
+     "massa": 0.406
+    },
+    {
+     "centro": [
+      0.62,
+      1.19,
+      -0.3
+     ],
+     "meia": [
+      1.15,
+      1.19,
+      1.15
+     ],
+     "triangulos": 100,
+     "massa": 28.187
+    }
+   ],
+   "nome_en": "Timing table with parasol",
+   "previa": "previas/mesa_cronometragem.jpg",
+   "textura": "texturas/prop_plastico.png"
+  },
+  {
+   "id": "biruta",
+   "nome": "Biruta no mastro",
+   "categoria": "corrida",
+   "material": "tecido",
+   "massa": 60,
+   "quebra": false,
+   "resistencia": null,
+   "pecas": 0,
+   "voa": false,
+   "usos": [
+    "corrida",
+    "apoio"
+   ],
+   "dimensoes": [
+    2.177,
+    4.23,
+    0.517
+   ],
+   "triangulos": 256,
+   "arquivo": "modelos/biruta.glb",
+   "colisor": {
+    "forma": "cilindro",
+    "centro": [
+     0,
+     2.1,
+     0
+    ],
+    "raio": 0.2,
+    "meiaAltura": 2.1
+   },
+   "pedacos": [],
+   "nome_en": "Windsock on a mast",
+   "previa": "previas/biruta.jpg",
+   "textura": "texturas/prop_tecido.png"
+  },
+  {
+   "id": "caixa_som_tripe",
+   "nome": "Caixa de som no tripé",
+   "categoria": "corrida",
+   "material": "plastico",
+   "massa": 19,
+   "quebra": false,
+   "resistencia": null,
+   "pecas": 0,
+   "voa": true,
+   "usos": [
+    "corrida",
+    "apoio",
+    "cidade"
+   ],
+   "dimensoes": [
+    1.031,
+    2.344,
+    0.894
+   ],
+   "triangulos": 296,
+   "arquivo": "modelos/caixa_som_tripe.glb",
+   "colisor": {
+    "forma": "caixa",
+    "centro": [
+     0,
+     1.163,
+     -0.1421
+    ],
+    "meia": [
+     0.5153,
+     1.172,
+     0.4472
+    ]
+   },
+   "pedacos": [],
+   "nome_en": "PA speaker on a tripod",
+   "previa": "previas/caixa_som_tripe.jpg",
+   "textura": "texturas/prop_plastico.png"
   },
   {
    "id": "caixa_ferramentas",
@@ -5544,6 +6987,7 @@
     ]
    },
    "pedacos": [],
+   "nome_en": "Toolbox",
    "previa": "previas/caixa_ferramentas.jpg",
    "textura": "texturas/prop_metal.png"
   },
@@ -5581,6 +7025,7 @@
     ]
    },
    "pedacos": [],
+   "nome_en": "Tool cart",
    "previa": "previas/carrinho_ferramentas.jpg",
    "textura": "texturas/prop_metal.png"
   },
@@ -5618,6 +7063,7 @@
     ]
    },
    "pedacos": [],
+   "nome_en": "Hydraulic jack",
    "previa": "previas/macaco_hidraulico.jpg",
    "textura": "texturas/prop_metal.png"
   },
@@ -5652,6 +7098,7 @@
     "meiaAltura": 0.275
    },
    "pedacos": [],
+   "nome_en": "Jack stand",
    "previa": "previas/cavalete_mecanico.jpg",
    "textura": "texturas/prop_metal.png"
   },
@@ -5690,6 +7137,7 @@
     ]
    },
    "pedacos": [],
+   "nome_en": "Air compressor",
    "previa": "previas/compressor.jpg",
    "textura": "texturas/prop_metal.png"
   },
@@ -5728,6 +7176,7 @@
     ]
    },
    "pedacos": [],
+   "nome_en": "Portable generator",
    "previa": "previas/gerador.jpg",
    "textura": "texturas/prop_metal.png"
   },
@@ -5767,6 +7216,7 @@
     ]
    },
    "pedacos": [],
+   "nome_en": "Folding chair",
    "previa": "previas/cadeira_dobravel.jpg",
    "textura": "texturas/prop_metal.png"
   },
@@ -5806,6 +7256,7 @@
     ]
    },
    "pedacos": [],
+   "nome_en": "Plastic chair",
    "previa": "previas/cadeira_plastico.jpg",
    "textura": "texturas/prop_plastico.png"
   },
@@ -5845,6 +7296,7 @@
     ]
    },
    "pedacos": [],
+   "nome_en": "Folding table",
    "previa": "previas/mesa_dobravel.jpg",
    "textura": "texturas/prop_plastico.png"
   },
@@ -5881,6 +7333,7 @@
     "meiaAltura": 0.25
    },
    "pedacos": [],
+   "nome_en": "Water jug",
    "previa": "previas/garrafao_agua.jpg",
    "textura": "texturas/prop_plastico.png"
   },
@@ -5919,6 +7372,7 @@
     ]
    },
    "pedacos": [],
+   "nome_en": "Fuel can",
    "previa": "previas/galao_combustivel.jpg",
    "textura": "texturas/prop_metal.png"
   },
@@ -5958,6 +7412,7 @@
     ]
    },
    "pedacos": [],
+   "nome_en": "Cooler",
    "previa": "previas/caixa_termica.jpg",
    "textura": "texturas/prop_plastico.png"
   },
@@ -5994,6 +7449,7 @@
     "meiaAltura": 0.11
    },
    "pedacos": [],
+   "nome_en": "Rally wheel",
    "previa": "previas/roda_rali.jpg",
    "textura": "texturas/prop_borracha.png"
   },
@@ -6086,6 +7542,7 @@
      "massa": 18
     }
    ],
+   "nome_en": "Stack of wheels",
    "previa": "previas/rodas_pilha.jpg",
    "textura": "texturas/prop_borracha.png"
   },
@@ -6123,6 +7580,7 @@
     ]
    },
    "pedacos": [],
+   "nome_en": "Spare bumper",
    "previa": "previas/para_choque.jpg",
    "textura": "texturas/prop_plastico.png"
   },
@@ -6160,6 +7618,7 @@
     ]
    },
    "pedacos": [],
+   "nome_en": "Spare hood",
    "previa": "previas/capo_reserva.jpg",
    "textura": "texturas/prop_metal.png"
   },
@@ -6270,6 +7729,7 @@
      "massa": 29.905
     }
    ],
+   "nome_en": "Folding tent",
    "previa": "previas/tenda_dobravel.jpg",
    "textura": "texturas/prop_tecido.png"
   },
@@ -6306,6 +7766,7 @@
     "meiaAltura": 0.31
    },
    "pedacos": [],
+   "nome_en": "Fire extinguisher",
    "previa": "previas/extintor.jpg",
    "textura": "texturas/prop_metal.png"
   },
@@ -6342,6 +7803,7 @@
     "meiaAltura": 0.15
    },
    "pedacos": [],
+   "nome_en": "Bucket",
    "previa": "previas/balde.jpg",
    "textura": "texturas/prop_plastico.png"
   },
@@ -6379,6 +7841,7 @@
     ]
    },
    "pedacos": [],
+   "nome_en": "Workbench",
    "previa": "previas/bancada_trabalho.jpg",
    "textura": "texturas/prop_madeira.png"
   },
@@ -6416,6 +7879,7 @@
     ]
    },
    "pedacos": [],
+   "nome_en": "Parts shelf",
    "previa": "previas/estante_pecas.jpg",
    "textura": "texturas/prop_metal.png"
   },
@@ -6454,6 +7918,7 @@
     ]
    },
    "pedacos": [],
+   "nome_en": "Plastic parts box",
    "previa": "previas/caixa_pecas.jpg",
    "textura": "texturas/prop_plastico.png"
   },
@@ -6492,6 +7957,7 @@
     ]
    },
    "pedacos": [],
+   "nome_en": "Coiled hose",
    "previa": "previas/mangueira_enrolada.jpg",
    "textura": "texturas/prop_plastico.png"
   },
@@ -6528,6 +7994,7 @@
     "meiaAltura": 1.4
    },
    "pedacos": [],
+   "nome_en": "Feather flag",
    "previa": "previas/bandeira_vela.jpg",
    "textura": "texturas/prop_tecido.png"
   },
@@ -6623,6 +8090,7 @@
      "massa": 1.101
     }
    ],
+   "nome_en": "Service park board",
    "previa": "previas/placa_parque.jpg",
    "textura": "texturas/prop_madeira.png"
   },
@@ -6661,6 +8129,7 @@
     ]
    },
    "pedacos": [],
+   "nome_en": "Tire rack",
    "previa": "previas/rack_pneus.jpg",
    "textura": "texturas/prop_metal.png"
   },
@@ -6696,6 +8165,7 @@
     "meiaAltura": 0.5
    },
    "pedacos": [],
+   "nome_en": "Potted plant",
    "previa": "previas/vaso_planta.jpg",
    "textura": "texturas/prop_concreto.png"
   },
@@ -6731,6 +8201,7 @@
     "meiaAltura": 0.65
    },
    "pedacos": [],
+   "nome_en": "Tall pot with grass",
    "previa": "previas/vaso_alto.jpg",
    "textura": "texturas/prop_concreto.png"
   },
@@ -6765,6 +8236,7 @@
     "meiaAltura": 0.9
    },
    "pedacos": [],
+   "nome_en": "Potted palm",
    "previa": "previas/palmeira_vaso.jpg",
    "textura": "texturas/prop_vegetal.png"
   },
@@ -6802,6 +8274,7 @@
     ]
    },
    "pedacos": [],
+   "nome_en": "Two-seat sofa",
    "previa": "previas/sofa.jpg",
    "textura": "texturas/prop_tecido.png"
   },
@@ -6839,6 +8312,7 @@
     ]
    },
    "pedacos": [],
+   "nome_en": "Armchair",
    "previa": "previas/poltrona.jpg",
    "textura": "texturas/prop_tecido.png"
   },
@@ -6933,6 +8407,7 @@
      "massa": 7.465
     }
    ],
+   "nome_en": "Glass coffee table",
    "previa": "previas/mesa_centro_vidro.jpg",
    "textura": "texturas/prop_vidro.png"
   },
@@ -6970,6 +8445,7 @@
     ]
    },
    "pedacos": [],
+   "nome_en": "Reception desk",
    "previa": "previas/balcao_recepcao.jpg",
    "textura": "texturas/prop_madeira.png"
   },
@@ -7008,6 +8484,7 @@
     ]
    },
    "pedacos": [],
+   "nome_en": "Information totem",
    "previa": "previas/totem_informativo.jpg",
    "textura": "texturas/prop_metal.png"
   },
@@ -7046,6 +8523,7 @@
     ]
    },
    "pedacos": [],
+   "nome_en": "Wheel display",
    "previa": "previas/expositor_rodas.jpg",
    "textura": "texturas/prop_metal.png"
   },
@@ -7081,6 +8559,7 @@
     "meiaAltura": 0.7
    },
    "pedacos": [],
+   "nome_en": "Tire tower",
    "previa": "previas/expositor_pneus.jpg",
    "textura": "texturas/prop_borracha.png"
   },
@@ -7118,6 +8597,7 @@
     ]
    },
    "pedacos": [],
+   "nome_en": "Office chair",
    "previa": "previas/cadeira_escritorio.jpg",
    "textura": "texturas/prop_plastico.png"
   },
@@ -7155,6 +8635,7 @@
     ]
    },
    "pedacos": [],
+   "nome_en": "Salesperson desk",
    "previa": "previas/mesa_vendedor.jpg",
    "textura": "texturas/prop_madeira.png"
   },
@@ -7190,6 +8671,7 @@
     "meiaAltura": 0.375
    },
    "pedacos": [],
+   "nome_en": "Tall stool",
    "previa": "previas/banqueta.jpg",
    "textura": "texturas/prop_metal.png"
   },
@@ -7224,6 +8706,7 @@
     "meiaAltura": 0.85
    },
    "pedacos": [],
+   "nome_en": "Floor lamp",
    "previa": "previas/luminaria_chao.jpg",
    "textura": "texturas/prop_metal.png"
   },
@@ -7347,6 +8830,7 @@
      "massa": 0.753
     }
    ],
+   "nome_en": "Glass partition",
    "previa": "previas/divisoria_vidro.jpg",
    "textura": "texturas/prop_vidro.png"
   },
@@ -7381,6 +8865,7 @@
     "meiaAltura": 0.09
    },
    "pedacos": [],
+   "nome_en": "Turntable",
    "previa": "previas/plataforma_giratoria.jpg",
    "textura": "texturas/prop_metal.png"
   },
@@ -7461,6 +8946,7 @@
      "massa": 0.607
     }
    ],
+   "nome_en": "Rope stanchion",
    "previa": "previas/pedestal_corda.jpg",
    "textura": "texturas/prop_metal.png"
   },
@@ -7585,6 +9071,7 @@
      "massa": 4.76
     }
    ],
+   "nome_en": "Park bench",
    "previa": "previas/banco_praca.jpg",
    "textura": "texturas/prop_madeira.png"
   },
@@ -7620,6 +9107,7 @@
     "meiaAltura": 2.5
    },
    "pedacos": [],
+   "nome_en": "Street lamp",
    "previa": "previas/poste_luz.jpg",
    "textura": "texturas/prop_metal.png"
   },
@@ -7656,6 +9144,7 @@
     "meiaAltura": 0.475
    },
    "pedacos": [],
+   "nome_en": "Street trash bin",
    "previa": "previas/lixeira.jpg",
    "textura": "texturas/prop_metal.png"
   },
@@ -7694,6 +9183,7 @@
     ]
    },
    "pedacos": [],
+   "nome_en": "Wheeled trash container",
    "previa": "previas/lixeira_container.jpg",
    "textura": "texturas/prop_plastico.png"
   },
@@ -7728,6 +9218,7 @@
     "meiaAltura": 0.4
    },
    "pedacos": [],
+   "nome_en": "Fire hydrant",
    "previa": "previas/hidrante.jpg",
    "textura": "texturas/prop_metal.png"
   },
@@ -7765,6 +9256,7 @@
     ]
    },
    "pedacos": [],
+   "nome_en": "Magazine stand",
    "previa": "previas/banca_jornal.jpg",
    "textura": "texturas/prop_metal.png"
   },
@@ -7832,6 +9324,7 @@
      "massa": 4.887
     }
    ],
+   "nome_en": "Octagonal stop sign",
    "previa": "previas/placa_pare.jpg",
    "textura": "texturas/prop_metal.png"
   },
@@ -7899,6 +9392,7 @@
      "massa": 5.27
     }
    ],
+   "nome_en": "Direction sign",
    "previa": "previas/placa_seta.jpg",
    "textura": "texturas/prop_metal.png"
   },
@@ -7965,6 +9459,7 @@
      "massa": 4.959
     }
    ],
+   "nome_en": "Circular prohibition sign",
    "previa": "previas/placa_proibido.jpg",
    "textura": "texturas/prop_metal.png"
   },
@@ -7999,6 +9494,7 @@
     "meiaAltura": 1.8
    },
    "pedacos": [],
+   "nome_en": "Traffic light",
    "previa": "previas/semaforo.jpg",
    "textura": "texturas/prop_metal.png"
   },
@@ -8034,6 +9530,7 @@
     "meiaAltura": 0.4
    },
    "pedacos": [],
+   "nome_en": "Bollard",
    "previa": "previas/pilarete.jpg",
    "textura": "texturas/prop_concreto.png"
   },
@@ -8072,6 +9569,7 @@
     ]
    },
    "pedacos": [],
+   "nome_en": "Concrete planter",
    "previa": "previas/floreira_concreto.jpg",
    "textura": "texturas/prop_concreto.png"
   },
@@ -8138,6 +9636,7 @@
      "massa": 14.012
     }
    ],
+   "nome_en": "Mailbox",
    "previa": "previas/caixa_correio.jpg",
    "textura": "texturas/prop_metal.png"
   },
@@ -8175,6 +9674,7 @@
     ]
    },
    "pedacos": [],
+   "nome_en": "Bus shelter",
    "previa": "previas/ponto_onibus.jpg",
    "textura": "texturas/prop_metal.png"
   },
@@ -8213,6 +9713,7 @@
     ]
    },
    "pedacos": [],
+   "nome_en": "Bike rack",
    "previa": "previas/bicicletario.jpg",
    "textura": "texturas/prop_metal.png"
   },
@@ -8252,6 +9753,7 @@
     ]
    },
    "pedacos": [],
+   "nome_en": "Construction fence panel",
    "previa": "previas/grade_obra.jpg",
    "textura": "texturas/prop_metal.png"
   },
@@ -8289,6 +9791,7 @@
     ]
    },
    "pedacos": [],
+   "nome_en": "Phone booth",
    "previa": "previas/orelhao.jpg",
    "textura": "texturas/prop_plastico.png"
   },
@@ -8326,6 +9829,7 @@
     ]
    },
    "pedacos": [],
+   "nome_en": "Shopping cart",
    "previa": "previas/carrinho_compras.jpg",
    "textura": "texturas/prop_metal.png"
   },
@@ -8360,6 +9864,7 @@
     "meiaAltura": 0.7
    },
    "pedacos": [],
+   "nome_en": "Parking meter",
    "previa": "previas/parquimetro.jpg",
    "textura": "texturas/prop_metal.png"
   },
@@ -8469,6 +9974,7 @@
      "massa": 6.295
     }
    ],
+   "nome_en": "Market crate with fruit",
    "previa": "previas/caixote_feira.jpg",
    "textura": "texturas/prop_madeira.png"
   },
@@ -8562,6 +10068,7 @@
      "massa": 11.198
     }
    ],
+   "nome_en": "Wooden barrel",
    "previa": "previas/barril_madeira.jpg",
    "textura": "texturas/prop_madeira.png"
   },
@@ -8657,6 +10164,7 @@
      "massa": 3.085
     }
    ],
+   "nome_en": "Bottle crate",
    "previa": "previas/engradado_garrafas.jpg",
    "textura": "texturas/prop_vidro.png"
   },
@@ -8752,6 +10260,7 @@
      "massa": 5.228
     }
    ],
+   "nome_en": "Glass panel on a stand",
    "previa": "previas/painel_vidro.jpg",
    "textura": "texturas/prop_vidro.png"
   },
@@ -8844,973 +10353,302 @@
      "massa": 4.535
     }
    ],
+   "nome_en": "Ceramic pot",
    "previa": "previas/vaso_ceramica.jpg",
    "textura": "texturas/prop_concreto.png"
   },
   {
-   "id": "guard_rail",
-   "nome": "Defensa metálica",
-   "categoria": "corrida",
+   "id": "carrinho_pipoca",
+   "nome": "Carrinho de pipoca",
+   "categoria": "cidade",
    "material": "metal",
-   "massa": 600,
-   "quebra": true,
-   "resistencia": 4200,
-   "pecas": 3,
+   "massa": 85,
+   "quebra": false,
+   "resistencia": null,
+   "pecas": 0,
    "voa": false,
    "usos": [
-    "corrida",
-    "cidade"
-   ],
-   "dimensoes": [
-    4,
-    1.28,
-    0.26
-   ],
-   "triangulos": 140,
-   "arquivo": "modelos/guard_rail.glb",
-   "colisor": {
-    "forma": "caixa",
-    "centro": [
-     0,
-     0.39,
-     -0.045
-    ],
-    "meia": [
-     2,
-     0.39,
-     0.13
-    ]
-   },
-   "pedacos": [
-    {
-     "centro": [
-      0,
-      0.55,
-      0.0465
-     ],
-     "meia": [
-      2,
-      0.155,
-      0.0385
-     ],
-     "triangulos": 68,
-     "massa": 358.642
-    },
-    {
-     "centro": [
-      -1,
-      0.14,
-      -0.0495
-     ],
-     "meia": [
-      0.05,
-      0.64,
-      0.1255
-     ],
-     "triangulos": 36,
-     "massa": 120.679
-    },
-    {
-     "centro": [
-      1,
-      0.14,
-      -0.0495
-     ],
-     "meia": [
-      0.05,
-      0.64,
-      0.1255
-     ],
-     "triangulos": 36,
-     "massa": 120.679
-    }
-   ],
-   "previa": "previas/guard_rail.jpg",
-   "textura": "texturas/prop_metal.png"
-  },
-  {
-   "id": "guard_rail_ponta",
-   "nome": "Ponta de defensa metálica",
-   "categoria": "corrida",
-   "material": "metal",
-   "massa": 200,
-   "quebra": true,
-   "resistencia": 1400,
-   "pecas": 3,
-   "voa": false,
-   "usos": [
-    "corrida",
-    "cidade"
-   ],
-   "dimensoes": [
-    1.65,
-    1.28,
-    0.335
-   ],
-   "triangulos": 220,
-   "arquivo": "modelos/guard_rail_ponta.glb",
-   "colisor": {
-    "forma": "caixa",
-    "centro": [
-     0.025,
-     0.39,
-     -0.0075
-    ],
-    "meia": [
-     0.825,
-     0.39,
-     0.1675
-    ]
-   },
-   "pedacos": [
-    {
-     "centro": [
-      -0.06,
-      0.37,
-      0.0465
-     ],
-     "meia": [
-      0.74,
-      0.335,
-      0.0385
-     ],
-     "triangulos": 140,
-     "massa": 122.047
-    },
-    {
-     "centro": [
-      -0.45,
-      0.14,
-      -0.0495
-     ],
-     "meia": [
-      0.05,
-      0.64,
-      0.1255
-     ],
-     "triangulos": 36,
-     "massa": 51.355
-    },
-    {
-     "centro": [
-      0.72,
-      0.1,
-      0
-     ],
-     "meia": [
-      0.13,
-      0.1,
-      0.16
-     ],
-     "triangulos": 44,
-     "massa": 26.598
-    }
-   ],
-   "previa": "previas/guard_rail_ponta.jpg",
-   "textura": "texturas/prop_metal.png"
-  },
-  {
-   "id": "painel_seta_luminosa",
-   "nome": "Carreta com painel de seta luminosa",
-   "categoria": "corrida",
-   "material": "metal",
-   "massa": 350,
-   "quebra": true,
-   "resistencia": 2800,
-   "pecas": 2,
-   "voa": false,
-   "usos": [
-    "corrida",
     "cidade",
     "apoio"
    ],
    "dimensoes": [
-    1.8,
-    3.074,
-    1.81
+    1.05,
+    1.881,
+    1.007
    ],
-   "triangulos": 350,
-   "arquivo": "modelos/painel_seta_luminosa.glb",
+   "triangulos": 1076,
+   "arquivo": "modelos/carrinho_pipoca.glb",
    "colisor": {
     "forma": "caixa",
     "centro": [
      0,
-     1.5369,
-     -0.505
+     0.9397,
+     -0.1336
     ],
     "meia": [
-     0.9,
-     1.5369,
-     0.905
+     0.525,
+     0.9403,
+     0.5036
     ]
-   },
-   "pedacos": [
-    {
-     "centro": [
-      0.035,
-      0.34,
-      -0.505
-     ],
-     "meia": [
-      0.825,
-      0.34,
-      0.905
-     ],
-     "triangulos": 240,
-     "massa": 169.256
-    },
-    {
-     "centro": [
-      0,
-      1.8369,
-      -0.1715
-     ],
-     "meia": [
-      0.9,
-      1.2369,
-      0.2435
-     ],
-     "triangulos": 110,
-     "massa": 180.744
-    }
-   ],
-   "previa": "previas/painel_seta_luminosa.jpg",
-   "textura": "texturas/prop_metal.png"
-  },
-  {
-   "id": "placa_obra_desvio",
-   "nome": "Placa de desvio de obra",
-   "categoria": "corrida",
-   "material": "metal",
-   "massa": 14,
-   "quebra": true,
-   "resistencia": 140,
-   "pecas": 2,
-   "voa": true,
-   "usos": [
-    "corrida",
-    "cidade"
-   ],
-   "dimensoes": [
-    1,
-    1.75,
-    0.096
-   ],
-   "triangulos": 128,
-   "arquivo": "modelos/placa_obra_desvio.glb",
-   "colisor": {
-    "forma": "caixa",
-    "centro": [
-     0,
-     0.875,
-     -0.012
-    ],
-    "meia": [
-     0.5,
-     0.875,
-     0.048
-    ]
-   },
-   "pedacos": [
-    {
-     "centro": [
-      0,
-      0.875,
-      -0.03
-     ],
-     "meia": [
-      0.406,
-      0.875,
-      0.03
-     ],
-     "triangulos": 48,
-     "massa": 10.945
-    },
-    {
-     "centro": [
-      0,
-      1.4,
-      0.019
-     ],
-     "meia": [
-      0.5,
-      0.35,
-      0.017
-     ],
-     "triangulos": 80,
-     "massa": 3.055
-    }
-   ],
-   "previa": "previas/placa_obra_desvio.jpg",
-   "textura": "texturas/prop_metal.png"
-  },
-  {
-   "id": "placa_ferrovia",
-   "nome": "Cruz de passagem de nível",
-   "categoria": "corrida",
-   "material": "metal",
-   "massa": 15,
-   "quebra": true,
-   "resistencia": 150,
-   "pecas": 2,
-   "voa": true,
-   "usos": [
-    "corrida",
-    "cidade"
-   ],
-   "dimensoes": [
-    1.112,
-    2.844,
-    0.133
-   ],
-   "triangulos": 72,
-   "arquivo": "modelos/placa_ferrovia.glb",
-   "colisor": {
-    "forma": "caixa",
-    "centro": [
-     0,
-     1.4218,
-     -0.0035
-    ],
-    "meia": [
-     0.5559,
-     1.4218,
-     0.0665
-    ]
-   },
-   "pedacos": [
-    {
-     "centro": [
-      0,
-      1.375,
-      -0.03
-     ],
-     "meia": [
-      0.0346,
-      1.375,
-      0.04
-     ],
-     "triangulos": 24,
-     "massa": 3.938
-    },
-    {
-     "centro": [
-      0,
-      2.35,
-      0.0435
-     ],
-     "meia": [
-      0.5559,
-      0.4937,
-      0.0195
-     ],
-     "triangulos": 48,
-     "massa": 11.062
-    }
-   ],
-   "previa": "previas/placa_ferrovia.jpg",
-   "textura": "texturas/prop_metal.png"
-  },
-  {
-   "id": "placa_cruzamento_trem",
-   "nome": "Placa de cruzamento com trem",
-   "categoria": "corrida",
-   "material": "metal",
-   "massa": 12,
-   "quebra": true,
-   "resistencia": 120,
-   "pecas": 2,
-   "voa": true,
-   "usos": [
-    "corrida",
-    "cidade"
-   ],
-   "dimensoes": [
-    0.76,
-    2.23,
-    0.099
-   ],
-   "triangulos": 172,
-   "arquivo": "modelos/placa_cruzamento_trem.glb",
-   "colisor": {
-    "forma": "caixa",
-    "centro": [
-     0,
-     1.115,
-     -0.0155
-    ],
-    "meia": [
-     0.38,
-     1.115,
-     0.0495
-    ]
-   },
-   "pedacos": [
-    {
-     "centro": [
-      0,
-      1.05,
-      -0.03
-     ],
-     "meia": [
-      0.0303,
-      1.05,
-      0.035
-     ],
-     "triangulos": 24,
-     "massa": 4.696
-    },
-    {
-     "centro": [
-      0,
-      1.85,
-      0.022
-     ],
-     "meia": [
-      0.38,
-      0.38,
-      0.012
-     ],
-     "triangulos": 148,
-     "massa": 7.304
-    }
-   ],
-   "previa": "previas/placa_cruzamento_trem.jpg",
-   "textura": "texturas/prop_metal.png"
-  },
-  {
-   "id": "placa_declive",
-   "nome": "Placa de descida íngreme",
-   "categoria": "corrida",
-   "material": "metal",
-   "massa": 12,
-   "quebra": true,
-   "resistencia": 120,
-   "pecas": 2,
-   "voa": true,
-   "usos": [
-    "corrida",
-    "cidade"
-   ],
-   "dimensoes": [
-    0.8,
-    2.312,
-    0.105
-   ],
-   "triangulos": 60,
-   "arquivo": "modelos/placa_declive.glb",
-   "colisor": {
-    "forma": "caixa",
-    "centro": [
-     0,
-     1.1559,
-     -0.0125
-    ],
-    "meia": [
-     0.4,
-     1.1559,
-     0.0525
-    ]
-   },
-   "pedacos": [
-    {
-     "centro": [
-      0,
-      1.05,
-      -0.03
-     ],
-     "meia": [
-      0.0303,
-      1.05,
-      0.035
-     ],
-     "triangulos": 24,
-     "massa": 4.187
-    },
-    {
-     "centro": [
-      0,
-      1.9655,
-      0.025
-     ],
-     "meia": [
-      0.4,
-      0.3464,
-      0.015
-     ],
-     "triangulos": 36,
-     "massa": 7.813
-    }
-   ],
-   "previa": "previas/placa_declive.jpg",
-   "textura": "texturas/prop_metal.png"
-  },
-  {
-   "id": "placa_estreitamento",
-   "nome": "Placa de pista estreita",
-   "categoria": "corrida",
-   "material": "metal",
-   "massa": 12,
-   "quebra": true,
-   "resistencia": 120,
-   "pecas": 2,
-   "voa": true,
-   "usos": [
-    "corrida",
-    "cidade"
-   ],
-   "dimensoes": [
-    0.8,
-    2.312,
-    0.105
-   ],
-   "triangulos": 96,
-   "arquivo": "modelos/placa_estreitamento.glb",
-   "colisor": {
-    "forma": "caixa",
-    "centro": [
-     0,
-     1.1559,
-     -0.0125
-    ],
-    "meia": [
-     0.4,
-     1.1559,
-     0.0525
-    ]
-   },
-   "pedacos": [
-    {
-     "centro": [
-      0,
-      1.05,
-      -0.03
-     ],
-     "meia": [
-      0.0303,
-      1.05,
-      0.035
-     ],
-     "triangulos": 24,
-     "massa": 4.187
-    },
-    {
-     "centro": [
-      0,
-      1.9655,
-      0.025
-     ],
-     "meia": [
-      0.4,
-      0.3464,
-      0.015
-     ],
-     "triangulos": 72,
-     "massa": 7.813
-    }
-   ],
-   "previa": "previas/placa_estreitamento.jpg",
-   "textura": "texturas/prop_metal.png"
-  },
-  {
-   "id": "placa_agua_pista",
-   "nome": "Placa de pista escorregadia",
-   "categoria": "corrida",
-   "material": "metal",
-   "massa": 12,
-   "quebra": true,
-   "resistencia": 120,
-   "pecas": 2,
-   "voa": true,
-   "usos": [
-    "corrida",
-    "cidade"
-   ],
-   "dimensoes": [
-    0.72,
-    2.21,
-    0.095
-   ],
-   "triangulos": 136,
-   "arquivo": "modelos/placa_agua_pista.glb",
-   "colisor": {
-    "forma": "caixa",
-    "centro": [
-     0,
-     1.105,
-     -0.0175
-    ],
-    "meia": [
-     0.36,
-     1.105,
-     0.0475
-    ]
-   },
-   "pedacos": [
-    {
-     "centro": [
-      0,
-      1.05,
-      -0.03
-     ],
-     "meia": [
-      0.0303,
-      1.05,
-      0.035
-     ],
-     "triangulos": 24,
-     "massa": 5.547
-    },
-    {
-     "centro": [
-      0,
-      1.85,
-      0.02
-     ],
-     "meia": [
-      0.36,
-      0.36,
-      0.01
-     ],
-     "triangulos": 112,
-     "massa": 6.453
-    }
-   ],
-   "previa": "previas/placa_agua_pista.jpg",
-   "textura": "texturas/prop_metal.png"
-  },
-  {
-   "id": "rolo_capim_seco",
-   "nome": "Rolo de capim seco",
-   "categoria": "corrida",
-   "material": "vegetal",
-   "massa": 1.5,
-   "quebra": false,
-   "resistencia": null,
-   "pecas": 0,
-   "voa": true,
-   "usos": [
-    "corrida"
-   ],
-   "dimensoes": [
-    0.684,
-    0.634,
-    0.664
-   ],
-   "triangulos": 356,
-   "arquivo": "modelos/rolo_capim_seco.glb",
-   "colisor": {
-    "forma": "esfera",
-    "centro": [
-     0,
-     0.38,
-     0
-    ],
-    "raio": 0.36
    },
    "pedacos": [],
-   "previa": "previas/rolo_capim_seco.jpg",
-   "textura": "texturas/prop_vegetal.png"
+   "nome_en": "Popcorn cart",
+   "previa": "previas/carrinho_pipoca.jpg",
+   "textura": "texturas/prop_metal.png"
   },
   {
-   "id": "samambaia",
-   "nome": "Samambaia grande",
-   "categoria": "corrida",
-   "material": "vegetal",
-   "massa": 5,
-   "quebra": true,
-   "resistencia": 15,
-   "pecas": 4,
-   "voa": true,
-   "usos": [
-    "corrida",
-    "cidade",
-    "concessionaria"
-   ],
-   "dimensoes": [
-    1.947,
-    0.841,
-    1.825
-   ],
-   "triangulos": 178,
-   "arquivo": "modelos/samambaia.glb",
-   "colisor": {
-    "forma": "esfera",
-    "centro": [
-     0,
-     0.45,
-     0
-    ],
-    "raio": 0.55
-   },
-   "pedacos": [
-    {
-     "centro": [
-      -0.3751,
-      0.5041,
-      0.5486
-     ],
-     "meia": [
-      0.3638,
-      0.3227,
-      0.5001
-     ],
-     "triangulos": 46,
-     "massa": 1.008
-    },
-    {
-     "centro": [
-      -0.494,
-      0.4073,
-      -0.3323
-     ],
-     "meia": [
-      0.5343,
-      0.4073,
-      0.4438
-     ],
-     "triangulos": 94,
-     "massa": 1.658
-    },
-    {
-     "centro": [
-      0.3148,
-      0.5171,
-      0.463
-     ],
-     "meia": [
-      0.352,
-      0.3238,
-      0.3957
-     ],
-     "triangulos": 48,
-     "massa": 0.775
-    },
-    {
-     "centro": [
-      0.4317,
-      0.4205,
-      -0.3231
-     ],
-     "meia": [
-      0.4874,
-      0.4205,
-      0.4431
-     ],
-     "triangulos": 118,
-     "massa": 1.559
-    }
-   ],
-   "previa": "previas/samambaia.jpg",
-   "textura": "texturas/prop_vegetal.png"
-  },
-  {
-   "id": "touceira_tropical",
-   "nome": "Touceira de folhas largas",
-   "categoria": "corrida",
-   "material": "vegetal",
-   "massa": 8,
-   "quebra": true,
-   "resistencia": 24,
-   "pecas": 4,
-   "voa": true,
-   "usos": [
-    "corrida",
-    "cidade",
-    "concessionaria"
-   ],
-   "dimensoes": [
-    1.869,
-    0.904,
-    1.88
-   ],
-   "triangulos": 182,
-   "arquivo": "modelos/touceira_tropical.glb",
-   "colisor": {
-    "forma": "esfera",
-    "centro": [
-     0,
-     0.6,
-     0
-    ],
-    "raio": 0.6
-   },
-   "pedacos": [
-    {
-     "centro": [
-      -0.5013,
-      0.4726,
-      0.2386
-     ],
-     "meia": [
-      0.4275,
-      0.4246,
-      0.5014
-     ],
-     "triangulos": 58,
-     "massa": 2.234
-    },
-    {
-     "centro": [
-      -0.3691,
-      0.6736,
-      -0.5463
-     ],
-     "meia": [
-      0.3822,
-      0.2236,
-      0.3936
-     ],
-     "triangulos": 22,
-     "massa": 0.826
-    },
-    {
-     "centro": [
-      0.3264,
-      0.4201,
-      0.4202
-     ],
-     "meia": [
-      0.4973,
-      0.4271,
-      0.5197
-     ],
-     "triangulos": 144,
-     "massa": 2.709
-    },
-    {
-     "centro": [
-      0.4397,
-      0.447,
-      -0.4141
-     ],
-     "meia": [
-      0.5003,
-      0.3502,
-      0.5191
-     ],
-     "triangulos": 66,
-     "massa": 2.232
-    }
-   ],
-   "previa": "previas/touceira_tropical.jpg",
-   "textura": "texturas/prop_vegetal.png"
-  },
-  {
-   "id": "cerca_viva",
-   "nome": "Cerca viva aparada",
-   "categoria": "corrida",
-   "material": "vegetal",
-   "massa": 60,
-   "quebra": true,
-   "resistencia": 150,
-   "pecas": 3,
-   "voa": false,
-   "usos": [
-    "corrida",
-    "cidade"
-   ],
-   "dimensoes": [
-    3.017,
-    1.225,
-    0.764
-   ],
-   "triangulos": 244,
-   "arquivo": "modelos/cerca_viva.glb",
-   "colisor": {
-    "forma": "caixa",
-    "centro": [
-     0.0087,
-     0.6127,
-     0.0319
-    ],
-    "meia": [
-     1.5087,
-     0.6127,
-     0.3819
-    ]
-   },
-   "pedacos": [
-    {
-     "centro": [
-      -0.9828,
-      0.6127,
-      0.0288
-     ],
-     "meia": [
-      0.5172,
-      0.6127,
-      0.3788
-     ],
-     "triangulos": 132,
-     "massa": 18.256
-    },
-    {
-     "centro": [
-      0.0254,
-      0.6007,
-      0.0318
-     ],
-     "meia": [
-      0.5753,
-      0.6007,
-      0.3818
-     ],
-     "triangulos": 156,
-     "massa": 20.062
-    },
-    {
-     "centro": [
-      0.8982,
-      0.6029,
-      0.0319
-     ],
-     "meia": [
-      0.6192,
-      0.6029,
-      0.3819
-     ],
-     "triangulos": 148,
-     "massa": 21.682
-    }
-   ],
-   "previa": "previas/cerca_viva.jpg",
-   "textura": "texturas/prop_vegetal.png"
-  },
-  {
-   "id": "poste_telegrafo",
-   "nome": "Poste de telégrafo",
-   "categoria": "corrida",
-   "material": "madeira",
-   "massa": 400,
+   "id": "poco_sarilho",
+   "nome": "Poço com sarilho",
+   "categoria": "cidade",
+   "material": "pedra",
+   "massa": 950,
    "quebra": false,
    "resistencia": null,
    "pecas": 0,
    "voa": false,
    "usos": [
-    "corrida"
+    "cidade"
    ],
    "dimensoes": [
-    1.7,
-    7.06,
-    0.31
+    1.94,
+    2.33,
+    1.584
    ],
-   "triangulos": 448,
-   "arquivo": "modelos/poste_telegrafo.glb",
+   "triangulos": 700,
+   "arquivo": "modelos/poco_sarilho.glb",
    "colisor": {
     "forma": "cilindro",
     "centro": [
      0,
-     3.5,
+     0.4,
      0
     ],
-    "raio": 0.13,
-    "meiaAltura": 3.5
+    "raio": 0.8,
+    "meiaAltura": 0.4
    },
    "pedacos": [],
-   "fixo": true,
-   "previa": "previas/poste_telegrafo.jpg",
+   "nome_en": "Village well with windlass",
+   "previa": "previas/poco_sarilho.jpg",
+   "textura": "texturas/prop_pedra.png"
+  },
+  {
+   "id": "carro_de_boi",
+   "nome": "Carro de boi",
+   "categoria": "cidade",
+   "material": "madeira",
+   "massa": 450,
+   "quebra": true,
+   "resistencia": 2250,
+   "pecas": 4,
+   "voa": false,
+   "usos": [
+    "cidade",
+    "corrida"
+   ],
+   "dimensoes": [
+    1.7,
+    1.558,
+    5.104
+   ],
+   "triangulos": 864,
+   "arquivo": "modelos/carro_de_boi.glb",
+   "colisor": {
+    "forma": "caixa",
+    "centro": [
+     0,
+     0.774,
+     1.0022
+    ],
+    "meia": [
+     0.85,
+     0.7792,
+     2.5522
+    ]
+   },
+   "pedacos": [
+    {
+     "centro": [
+      0,
+      1.0863,
+      -0.2
+     ],
+     "meia": [
+      0.82,
+      0.4669,
+      1.35
+     ],
+     "triangulos": 508,
+     "massa": 219.965
+    },
+    {
+     "centro": [
+      -0.75,
+      0.68,
+      -0.3
+     ],
+     "meia": [
+      0.08,
+      0.6568,
+      0.6568
+     ],
+     "triangulos": 92,
+     "massa": 14.688
+    },
+    {
+     "centro": [
+      0.75,
+      0.68,
+      -0.3
+     ],
+     "meia": [
+      0.08,
+      0.6568,
+      0.6568
+     ],
+     "triangulos": 92,
+     "massa": 14.688
+    },
+    {
+     "centro": [
+      0,
+      0.4371,
+      2.3
+     ],
+     "meia": [
+      0.85,
+      0.4423,
+      1.2543
+     ],
+     "triangulos": 172,
+     "massa": 200.66
+    }
+   ],
+   "nome_en": "Ox cart",
+   "previa": "previas/carro_de_boi.jpg",
    "textura": "texturas/prop_madeira.png"
+  },
+  {
+   "id": "varal_roupas",
+   "nome": "Varal de roupas",
+   "categoria": "cidade",
+   "material": "tecido",
+   "massa": 14,
+   "quebra": true,
+   "resistencia": 42,
+   "pecas": 6,
+   "voa": true,
+   "usos": [
+    "cidade"
+   ],
+   "dimensoes": [
+    3.27,
+    1.9,
+    0.7
+   ],
+   "triangulos": 464,
+   "arquivo": "modelos/varal_roupas.glb",
+   "colisor": {
+    "forma": "caixa",
+    "centro": [
+     0,
+     0.95,
+     0
+    ],
+    "meia": [
+     1.635,
+     0.95,
+     0.35
+    ]
+   },
+   "pedacos": [
+    {
+     "centro": [
+      -1.6,
+      0.95,
+      0
+     ],
+     "meia": [
+      0.035,
+      0.95,
+      0.35
+     ],
+     "triangulos": 88,
+     "massa": 3.427
+    },
+    {
+     "centro": [
+      1.6,
+      0.95,
+      0
+     ],
+     "meia": [
+      0.035,
+      0.95,
+      0.35
+     ],
+     "triangulos": 88,
+     "massa": 3.427
+    },
+    {
+     "centro": [
+      0,
+      1.83,
+      0.0055
+     ],
+     "meia": [
+      1.6,
+      0.03,
+      0.2895
+     ],
+     "triangulos": 96,
+     "massa": 4.092
+    },
+    {
+     "centro": [
+      -0.805,
+      1.445,
+      0.28
+     ],
+     "meia": [
+      0.605,
+      0.375,
+      0.01
+     ],
+     "triangulos": 48,
+     "massa": 0.668
+    },
+    {
+     "centro": [
+      0.595,
+      1.53,
+      0.28
+     ],
+     "meia": [
+      0.665,
+      0.29,
+      0.01
+     ],
+     "triangulos": 84,
+     "massa": 0.568
+    },
+    {
+     "centro": [
+      -0.05,
+      1.345,
+      -0.28
+     ],
+     "meia": [
+      1.3,
+      0.475,
+      0.01
+     ],
+     "triangulos": 60,
+     "massa": 1.818
+    }
+   ],
+   "nome_en": "Clothesline with laundry",
+   "previa": "previas/varal_roupas.jpg",
+   "textura": "texturas/prop_tecido.png"
   }
  ]
 }
