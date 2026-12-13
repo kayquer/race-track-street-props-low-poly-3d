@@ -1,24 +1,29 @@
 cff-version: 1.2.0
-message: "Se usar estes modelos, cite o repositório assim (opcional: os props estão em domínio público)."
-title: "Scitizia: props 64 bits - 166 props low poly em glTF/GLB"
+message: "Se usar estes modelos, cite o repositório assim (opcional: os modelos estão em domínio público)."
+title: "Race Track & Street Props Low Poly 3D: 166 breakable low poly props in glTF/GLB"
 type: dataset
 authors:
   - given-names: Kayque
     family-names: Rotondo
     alias: kayquer
-repository-code: "https://github.com/kayquer/scitizia-props-64"
-url: "https://github.com/kayquer/scitizia-props-64"
+repository-code: "https://github.com/kayquer/race-track-street-props-low-poly-3d"
+url: "https://github.com/kayquer/race-track-street-props-low-poly-3d"
 license: CC0-1.0
-abstract: "Coleção de 166 objetos de cenário em baixo polígono, com visual retrô de console de 64 bits (beira de estrada de rali, largada e chegada, parque de apoio, concessionária, cidade e vila), em glTF 2.0 binário (.glb), com pedaços pré-fraturados, texturas PNG, prévias e catálogo JSON com massa, resistência e colisores."
+abstract: "166 low poly 3D props for racing and driving games (rally stage and race track roadside, start and finish, service park, car dealership, town and village), 85 of them breakable, in binary glTF 2.0 (.glb) with pre-fractured pieces, vertex colors, 64 px PNG textures, previews and a JSON catalog with mass, impact resistance and colliders. Public domain (CC0)."
 keywords:
   - low poly
-  - props
-  - rally
-  - racing
   - 3d models
+  - 3d props
+  - race track
+  - racing
+  - rally
+  - roadside
+  - street props
+  - destructible
+  - breakable
+  - physics
   - gltf
   - glb
   - game assets
-  - breakable
   - retro
-  - 64-bit
+  - cc0

@@ -1,0 +1,185 @@
+# Race Track & Street Props Low Poly 3D
+
+> 166 free low poly 3D props for racing and driving games in glTF/GLB, public domain (CC0 1.0), by Kayque Rotondo. 85 are breakable, with pre-fractured pieces in the same file and physics data (mass, collider, impact resistance) in catalog.json. Meters, Y up, front +Z, vertex colors and 64 px textures.
+
+- Download page: https://kkyqr.itch.io/race-track-street-props-low-poly-3d
+- Source: https://github.com/kayquer/race-track-street-props-low-poly-3d
+- Catalog (JSON): catalog.json
+
+## Racing and roadside
+
+- [Traffic cone](models/traffic_cone.glb): Plastic, 0.40 × 0.70 × 0.40 m, 3.0 kg, light enough to fly off when a car hits it; does not break. For racing, service park and town scenes.
+- [Small cone](models/traffic_cone_small.glb): Plastic, 0.26 × 0.45 × 0.26 m, 1.2 kg, light enough to fly off when a car hits it; does not break. For racing and service park scenes.
+- [Tubular delineator](models/tubular_delineator.glb): Plastic, 0.38 × 1.1 × 0.40 m, 4.0 kg, light enough to fly off when a car hits it; does not break. For racing and town scenes.
+- [Small hay bale](models/hay_bale_small.glb): Straw, 0.90 × 0.42 × 0.47 m, 22 kg, light enough to fly off when a car hits it; breaks into 3 pre-fractured pieces at 110 N·s. For racing and service park scenes.
+- [Large hay bale](models/hay_bale_large.glb): Straw, 1.2 × 0.93 × 1.8 m, 380 kg; breaks into 4 pre-fractured pieces at 1,900 N·s. For racing scenes.
+- [Hay roll](models/round_hay_bale.glb): Straw, 1.2 × 1.4 × 1.4 m, 300 kg; breaks into 4 pre-fractured pieces at 1,800 N·s. For racing scenes.
+- [Stack of bales](models/hay_bale_stack.glb): Straw, 1.8 × 0.82 × 0.47 m, 66 kg; breaks into 3 pre-fractured pieces at 165 N·s. For racing and service park scenes.
+- [Stack of 3 tires](models/tire_stack_3.glb): Rubber, 0.62 × 0.60 × 0.62 m, 27 kg, light enough to fly off when a car hits it; breaks into 3 pre-fractured pieces at 81 N·s. For racing and service park scenes.
+- [Stack of 5 painted tires](models/tire_stack_5_painted.glb): Rubber, 0.62 × 1.0 × 0.62 m, 45 kg; breaks into 5 pre-fractured pieces at 135 N·s. For racing scenes.
+- [Old tire](models/old_tire.glb): Rubber, 0.62 × 0.20 × 0.62 m, 9.0 kg, light enough to fly off when a car hits it; does not break. For racing, service park and town scenes.
+- [Tire barrier](models/tire_barrier.glb): Rubber, 2.0 × 1.2 × 0.24 m, 70 kg; breaks into 7 pre-fractured pieces at 245 N·s. For racing scenes.
+- [Wooden marker post](models/marker_post_wood.glb): Wood, 0.14 × 1.1 × 0.14 m, 6.0 kg, light enough to fly off when a car hits it; breaks into 3 pre-fractured pieces at 21 N·s. For racing scenes.
+- [Painted marker post](models/marker_post_painted.glb): Wood, 0.10 × 1.0 × 0.11 m, 6.0 kg, light enough to fly off when a car hits it; breaks into 2 pre-fractured pieces at 21 N·s. For racing and town scenes.
+- [Snow stake](models/snow_stake.glb): Plastic, 0.05 × 2.0 × 0.06 m, 2.0 kg, light enough to fly off when a car hits it; breaks into 2 pre-fractured pieces at 12 N·s. For racing scenes.
+- [Red marker post](models/marker_post_red.glb): Wood, 0.12 × 0.90 × 0.12 m, 4.0 kg, light enough to fly off when a car hits it; breaks into 2 pre-fractured pieces at 14 N·s. For racing scenes.
+- [White marker post](models/marker_post_white.glb): Wood, 0.12 × 0.90 × 0.12 m, 4.0 kg, light enough to fly off when a car hits it; breaks into 2 pre-fractured pieces at 14 N·s. For racing scenes.
+- [Left-turn chevron sign](models/chevron_sign_left.glb): Wood, 1.2 × 1.4 × 0.12 m, 18 kg, light enough to fly off when a car hits it; breaks into 4 pre-fractured pieces at 54 N·s. For racing scenes.
+- [Right-turn chevron sign](models/chevron_sign_right.glb): Wood, 1.2 × 1.4 × 0.12 m, 18 kg, light enough to fly off when a car hits it; breaks into 4 pre-fractured pieces at 54 N·s. For racing scenes.
+- [Wide chevron sign](models/chevron_sign_wide.glb): Wood, 2.2 × 1.4 × 0.12 m, 32 kg, light enough to fly off when a car hits it; breaks into 5 pre-fractured pieces at 96 N·s. For racing scenes.
+- [Kilometer marker](models/kilometer_marker.glb): Concrete, 0.34 × 0.76 × 0.18 m, 90 kg; does not break. For racing and town scenes.
+- [Wooden marker](models/kilometer_marker_wood.glb): Wood, 0.34 × 1.2 × 0.15 m, 12 kg, light enough to fly off when a car hits it; breaks into 2 pre-fractured pieces at 42 N·s. For racing scenes.
+- [Warning sign](models/warning_sign.glb): Metal, 0.80 × 2.3 × 0.10 m, 12 kg, light enough to fly off when a car hits it; breaks into 2 pre-fractured pieces at 120 N·s. For racing and town scenes.
+- [Jump sign](models/jump_warning_sign.glb): Metal, 0.80 × 2.3 × 0.11 m, 12 kg, light enough to fly off when a car hits it; breaks into 2 pre-fractured pieces at 120 N·s. For racing scenes.
+- [Dangerous curve sign](models/dangerous_curve_sign.glb): Metal, 0.72 × 2.2 × 0.10 m, 12 kg, light enough to fly off when a car hits it; breaks into 2 pre-fractured pieces at 120 N·s. For racing and town scenes.
+- [Rustic wooden fence](models/rustic_wooden_fence.glb): Wood, 3.0 × 1.2 × 0.15 m, 40 kg, light enough to fly off when a car hits it; breaks into 5 pre-fractured pieces at 120 N·s. For racing scenes.
+- [White picket fence](models/white_picket_fence.glb): Wood, 2.0 × 1.1 × 0.11 m, 22 kg, light enough to fly off when a car hits it; breaks into 7 pre-fractured pieces at 66 N·s. For racing and town scenes.
+- [Hazard tape fence](models/hazard_tape_fence.glb): Plastic, 2.1 × 1.1 × 0.06 m, 2.0 kg, light enough to fly off when a car hits it; breaks into 4 pre-fractured pieces at 5 N·s. For racing, service park and town scenes.
+- [Plastic mesh fence](models/plastic_mesh_fence.glb): Plastic, 2.0 × 1.2 × 0.04 m, 4.0 kg, light enough to fly off when a car hits it; breaks into 2 pre-fractured pieces at 12 N·s. For racing and service park scenes.
+- [Red plastic barrier](models/plastic_barrier_red.glb): Plastic, 1.2 × 0.82 × 0.50 m, 45 kg; does not break. For racing, service park and town scenes.
+- [White plastic barrier](models/plastic_barrier_white.glb): Plastic, 1.2 × 0.82 × 0.50 m, 45 kg; does not break. For racing, service park and town scenes.
+- [Concrete barrier](models/concrete_barrier.glb): Concrete, 2.0 × 0.80 × 0.60 m, 900 kg; does not break. For racing, town and service park scenes.
+- [Blue metal drum](models/metal_drum_blue.glb): Metal, 0.58 × 0.89 × 0.58 m, 18 kg, light enough to fly off when a car hits it; does not break. For racing, service park and town scenes.
+- [Rusty drum](models/metal_drum_rusty.glb): Metal, 0.58 × 0.89 × 0.58 m, 18 kg, light enough to fly off when a car hits it; does not break. For racing and service park scenes.
+- [Signal drum](models/striped_signal_drum.glb): Plastic, 0.77 × 1.0 × 0.77 m, 9.0 kg, light enough to fly off when a car hits it; does not break. For racing and town scenes.
+- [Plastic drum](models/plastic_drum.glb): Plastic, 0.56 × 0.95 × 0.56 m, 12 kg, light enough to fly off when a car hits it; does not break. For racing and service park scenes.
+- [Wooden box](models/wooden_box.glb): Wood, 0.60 × 0.60 × 0.60 m, 14 kg, light enough to fly off when a car hits it; breaks into 6 pre-fractured pieces at 42 N·s. For racing, service park and town scenes.
+- [Large wooden crate](models/wooden_crate_large.glb): Wood, 1.0 × 0.90 × 1.0 m, 40 kg, light enough to fly off when a car hits it; breaks into 6 pre-fractured pieces at 120 N·s. For racing and service park scenes.
+- [Cardboard box](models/cardboard_box.glb): Cardboard, 0.50 × 0.36 × 0.40 m, 2.0 kg, light enough to fly off when a car hits it; breaks into 4 pre-fractured pieces at 5 N·s. For racing, service park and town scenes.
+- [Large cardboard box](models/cardboard_box_large.glb): Cardboard, 0.80 × 0.60 × 0.60 m, 4.0 kg, light enough to fly off when a car hits it; breaks into 4 pre-fractured pieces at 10 N·s. For racing, service park and town scenes.
+- [Stack of cardboard boxes](models/cardboard_box_stack.glb): Cardboard, 1.0 × 0.72 × 0.49 m, 7.0 kg, light enough to fly off when a car hits it; breaks into 3 pre-fractured pieces at 11 N·s. For racing, service park and town scenes.
+- [Wooden pallet](models/wooden_pallet.glb): Wood, 1.2 × 0.15 × 1.2 m, 22 kg, light enough to fly off when a car hits it; breaks into 6 pre-fractured pieces at 77 N·s. For racing, service park and town scenes.
+- [Stack of pallets](models/pallet_stack.glb): Wood, 1.2 × 0.58 × 1.2 m, 88 kg; breaks into 4 pre-fractured pieces at 176 N·s. For racing and service park scenes.
+- [Bush](models/bush.glb): Foliage, 1.1 × 0.77 × 0.86 m, 6.0 kg, light enough to fly off when a car hits it; breaks into 4 pre-fractured pieces at 18 N·s. For racing, town and dealership scenes.
+- [Flowering bush](models/flowering_bush.glb): Foliage, 0.97 × 0.89 × 0.92 m, 6.0 kg, light enough to fly off when a car hits it; breaks into 4 pre-fractured pieces at 18 N·s. For racing, town and dealership scenes.
+- [Dry bush](models/dry_bush.glb): Foliage, 0.88 × 0.62 × 0.89 m, 3.0 kg, light enough to fly off when a car hits it; breaks into 4 pre-fractured pieces at 9 N·s. For racing scenes.
+- [Leafy sapling](models/sapling_leafy.glb): Foliage, 1.4 × 2.6 × 1.3 m, 35 kg, light enough to fly off when a car hits it; breaks into 4 pre-fractured pieces at 77 N·s. For racing, town and dealership scenes.
+- [Pine sapling](models/sapling_pine.glb): Foliage, 1.4 × 2.7 × 1.5 m, 40 kg, light enough to fly off when a car hits it; breaks into 4 pre-fractured pieces at 88 N·s. For racing scenes.
+- [Dry sapling](models/sapling_dry.glb): Foliage, 1.2 × 2.4 × 1.2 m, 18 kg, light enough to fly off when a car hits it; breaks into 4 pre-fractured pieces at 36 N·s. For racing scenes.
+- [Staked seedling](models/staked_seedling.glb): Foliage, 0.52 × 1.6 × 0.55 m, 5.0 kg, light enough to fly off when a car hits it; breaks into 2 pre-fractured pieces at 10 N·s. For racing, town and dealership scenes.
+- [Small palm tree](models/palm_tree_small.glb): Foliage, 1.7 × 2.1 × 1.8 m, 30 kg, light enough to fly off when a car hits it; breaks into 5 pre-fractured pieces at 66 N·s. For racing, town and dealership scenes.
+- [Cactus](models/cactus.glb): Foliage, 0.74 × 1.6 × 0.28 m, 40 kg, light enough to fly off when a car hits it; breaks into 3 pre-fractured pieces at 100 N·s. For racing scenes.
+- [Small log](models/log_small.glb): Wood, 2.0 × 0.31 × 0.31 m, 110 kg; does not break. For racing scenes.
+- [Large log](models/log_large.glb): Wood, 4.0 × 0.77 × 0.62 m, 600 kg; does not break. For racing scenes.
+- [Log pile](models/log_pile.glb): Wood, 3.0 × 1.1 × 1.6 m, 1,200 kg; breaks into 6 pre-fractured pieces at 4,800 N·s. For racing scenes.
+- [Tree stump](models/tree_stump.glb): Wood, 1.1 × 0.52 × 1.1 m, 220 kg; does not break. For racing scenes.
+- [Small rock](models/rock_small.glb): Stone, 0.60 × 0.43 × 0.49 m, 45 kg; does not break. For racing and town scenes.
+- [Medium rock](models/rock_medium.glb): Stone, 1.2 × 0.82 × 1.2 m, 320 kg; does not break. For racing scenes.
+- [Stone slab](models/stone_slab.glb): Stone, 1.9 × 0.46 × 1.5 m, 500 kg; does not break. For racing and dealership scenes.
+- [Rock pile](models/rock_pile.glb): Stone, 0.91 × 0.64 × 0.66 m, 80 kg; breaks into 4 pre-fractured pieces at 160 N·s. For racing scenes.
+- [Milk churn](models/milk_churn.glb): Metal, 0.34 × 0.69 × 0.36 m, 9.0 kg, light enough to fly off when a car hits it; does not break. For racing and service park scenes.
+- [Marker flag](models/marker_flag.glb): Plastic, 0.51 × 1.5 × 0.02 m, 1.2 kg, light enough to fly off when a car hits it; breaks into 2 pre-fractured pieces at 4 N·s. For racing scenes.
+- [Checkered flag](models/checkered_flag.glb): Fabric, 0.50 × 1.8 × 0.03 m, 1.5 kg, light enough to fly off when a car hits it; breaks into 2 pre-fractured pieces at 5 N·s. For racing and service park scenes.
+- [String of pennants](models/pennant_bunting.glb): Fabric, 3.2 × 2.0 × 0.04 m, 3.0 kg, light enough to fly off when a car hits it; breaks into 5 pre-fractured pieces at 8 N·s. For racing, service park and town scenes.
+- [Countdown sign (3 bars)](models/countdown_sign_3_bars.glb): Wood, 0.50 × 1.5 × 0.12 m, 9.0 kg, light enough to fly off when a car hits it; breaks into 2 pre-fractured pieces at 27 N·s. For racing scenes.
+- [Countdown sign (2 bars)](models/countdown_sign_2_bars.glb): Wood, 0.50 × 1.5 × 0.12 m, 9.0 kg, light enough to fly off when a car hits it; breaks into 2 pre-fractured pieces at 27 N·s. For racing scenes.
+- [Countdown sign (1 bar)](models/countdown_sign_1_bar.glb): Wood, 0.50 × 1.5 × 0.12 m, 9.0 kg, light enough to fly off when a car hits it; breaks into 2 pre-fractured pieces at 27 N·s. For racing scenes.
+- [Scarecrow](models/scarecrow.glb): Fabric, 1.3 × 1.8 × 0.52 m, 12 kg, light enough to fly off when a car hits it; breaks into 3 pre-fractured pieces at 30 N·s. For racing scenes.
+- [Wheelbarrow](models/wheelbarrow.glb): Metal, 0.55 × 0.55 × 1.9 m, 18 kg, light enough to fly off when a car hits it; does not break. For racing, service park and town scenes.
+- [Striped sawhorse](models/striped_sawhorse.glb): Wood, 1.4 × 1.1 × 0.63 m, 10 kg, light enough to fly off when a car hits it; breaks into 3 pre-fractured pieces at 30 N·s. For racing, town and service park scenes.
+- [Roadworks sawhorse](models/roadworks_sawhorse.glb): Plastic, 1.2 × 1.0 × 0.50 m, 7.0 kg, light enough to fly off when a car hits it; breaks into 4 pre-fractured pieces at 21 N·s. For racing and town scenes.
+- [Sandbag](models/sandbag.glb): Fabric, 0.63 × 0.16 × 0.35 m, 25 kg, light enough to fly off when a car hits it; does not break. For racing and service park scenes.
+- [Sandbag wall](models/sandbag_wall.glb): Fabric, 1.8 × 0.46 × 0.35 m, 150 kg; breaks into 6 pre-fractured pieces at 300 N·s. For racing and service park scenes.
+- [Light tower](models/light_tower.glb): Metal, 1.6 × 4.6 × 1.1 m, 450 kg; does not break. For racing and service park scenes.
+- [Timing totem](models/timing_totem.glb): Metal, 0.60 × 1.8 × 0.41 m, 18 kg, light enough to fly off when a car hits it; breaks into 2 pre-fractured pieces at 108 N·s. For racing and service park scenes.
+- [Checkpoint sign](models/checkpoint_sign.glb): Wood, 1.0 × 1.7 × 0.12 m, 14 kg, light enough to fly off when a car hits it; breaks into 3 pre-fractured pieces at 42 N·s. For racing and service park scenes.
+- [Steel guard rail](models/steel_guard_rail.glb): Metal, 4.0 × 1.3 × 0.26 m, 600 kg; breaks into 3 pre-fractured pieces at 4,200 N·s. For racing and town scenes.
+- [Steel guard rail end](models/steel_guard_rail_end.glb): Metal, 1.7 × 1.3 × 0.34 m, 200 kg; breaks into 3 pre-fractured pieces at 1,400 N·s. For racing and town scenes.
+- [Trailer with arrow board](models/arrow_board_trailer.glb): Metal, 1.8 × 3.1 × 1.8 m, 350 kg; breaks into 2 pre-fractured pieces at 2,800 N·s. For racing, town and service park scenes.
+- [Roadworks detour sign](models/roadworks_detour_sign.glb): Metal, 1.0 × 1.8 × 0.10 m, 14 kg, light enough to fly off when a car hits it; breaks into 2 pre-fractured pieces at 140 N·s. For racing and town scenes.
+- [Level crossing cross](models/railroad_crossbuck.glb): Metal, 1.1 × 2.8 × 0.13 m, 15 kg, light enough to fly off when a car hits it; breaks into 2 pre-fractured pieces at 150 N·s. For racing and town scenes.
+- [Train crossing sign](models/train_crossing_sign.glb): Metal, 0.76 × 2.2 × 0.10 m, 12 kg, light enough to fly off when a car hits it; breaks into 2 pre-fractured pieces at 120 N·s. For racing and town scenes.
+- [Steep descent sign](models/steep_descent_sign.glb): Metal, 0.80 × 2.3 × 0.11 m, 12 kg, light enough to fly off when a car hits it; breaks into 2 pre-fractured pieces at 120 N·s. For racing and town scenes.
+- [Narrow road sign](models/narrow_road_sign.glb): Metal, 0.80 × 2.3 × 0.11 m, 12 kg, light enough to fly off when a car hits it; breaks into 2 pre-fractured pieces at 120 N·s. For racing and town scenes.
+- [Slippery road sign](models/slippery_road_sign.glb): Metal, 0.72 × 2.2 × 0.10 m, 12 kg, light enough to fly off when a car hits it; breaks into 2 pre-fractured pieces at 120 N·s. For racing and town scenes.
+- [Tumbleweed](models/tumbleweed.glb): Foliage, 0.68 × 0.63 × 0.66 m, 1.5 kg, light enough to fly off when a car hits it; does not break. For racing scenes.
+- [Large fern](models/fern_large.glb): Foliage, 1.9 × 0.84 × 1.8 m, 5.0 kg, light enough to fly off when a car hits it; breaks into 4 pre-fractured pieces at 15 N·s. For racing, town and dealership scenes.
+- [Broad-leaf clump](models/broadleaf_clump.glb): Foliage, 1.9 × 0.90 × 1.9 m, 8.0 kg, light enough to fly off when a car hits it; breaks into 4 pre-fractured pieces at 24 N·s. For racing, town and dealership scenes.
+- [Trimmed hedge](models/trimmed_hedge.glb): Foliage, 3.0 × 1.2 × 0.76 m, 60 kg; breaks into 3 pre-fractured pieces at 150 N·s. For racing and town scenes.
+- [Telegraph pole](models/telegraph_pole.glb): Wood, 1.7 × 7.1 × 0.31 m, 400 kg; planted in the ground: does not move or break. For racing scenes.
+- [Jump ramp](models/jump_ramp.glb): Wood, 2.8 × 0.67 × 3.1 m, 260 kg; breaks into 7 pre-fractured pieces at 1,300 N·s. For racing scenes.
+- [Three-step podium](models/podium_three_step.glb): Wood, 3.2 × 2.4 × 2.2 m, 220 kg; does not break. For racing, service park and town scenes.
+- [Inflatable start arch](models/inflatable_start_arch.glb): Fabric, 7.2 × 4.9 × 1.6 m, 70 kg; does not break. For racing and service park scenes.
+- [Timing table with parasol](models/timing_table_parasol.glb): Plastic, 2.4 × 2.4 × 2.3 m, 30 kg, light enough to fly off when a car hits it; breaks into 4 pre-fractured pieces at 180 N·s. For racing and service park scenes.
+- [Windsock on a mast](models/windsock.glb): Fabric, 2.2 × 4.2 × 0.52 m, 60 kg; does not break. For racing and service park scenes.
+- [PA speaker on a tripod](models/pa_speaker_tripod.glb): Plastic, 1.0 × 2.3 × 0.89 m, 19 kg, light enough to fly off when a car hits it; does not break. For racing, service park and town scenes.
+
+## Service park
+
+- [Toolbox](models/toolbox.glb): Metal, 0.55 × 0.37 × 0.26 m, 12 kg, light enough to fly off when a car hits it; does not break. For service park and racing scenes.
+- [Tool cart](models/tool_cart.glb): Metal, 0.83 × 1.0 × 0.48 m, 70 kg; does not break. For service park scenes.
+- [Hydraulic jack](models/hydraulic_floor_jack.glb): Metal, 0.32 × 0.83 × 1.6 m, 32 kg, light enough to fly off when a car hits it; does not break. For service park scenes.
+- [Jack stand](models/jack_stand.glb): Metal, 0.32 × 0.58 × 0.37 m, 6.0 kg, light enough to fly off when a car hits it; does not break. For service park scenes.
+- [Air compressor](models/air_compressor.glb): Metal, 0.71 × 0.66 × 0.39 m, 45 kg; does not break. For service park and town scenes.
+- [Portable generator](models/portable_generator.glb): Metal, 0.74 × 0.62 × 0.54 m, 85 kg; does not break. For service park and racing scenes.
+- [Folding chair](models/folding_chair.glb): Metal, 0.46 × 0.91 × 0.44 m, 4.0 kg, light enough to fly off when a car hits it; does not break. For service park, racing and town scenes.
+- [Plastic chair](models/plastic_chair.glb): Plastic, 0.46 × 0.92 × 0.50 m, 3.0 kg, light enough to fly off when a car hits it; does not break. For service park, town and racing scenes.
+- [Folding table](models/folding_table.glb): Plastic, 1.8 × 0.75 × 0.75 m, 14 kg, light enough to fly off when a car hits it; does not break. For service park, racing and town scenes.
+- [Water jug](models/water_jug.glb): Plastic, 0.27 × 0.50 × 0.28 m, 20 kg, light enough to fly off when a car hits it; does not break. For service park, town and dealership scenes.
+- [Fuel can](models/fuel_can.glb): Metal, 0.18 × 0.53 × 0.39 m, 5.0 kg, light enough to fly off when a car hits it; does not break. For service park and racing scenes.
+- [Cooler](models/cooler_box.glb): Plastic, 0.65 × 0.41 × 0.38 m, 7.0 kg, light enough to fly off when a car hits it; does not break. For service park, town and racing scenes.
+- [Rally wheel](models/rally_wheel.glb): Rubber, 0.62 × 0.22 × 0.62 m, 18 kg, light enough to fly off when a car hits it; does not break. For service park, dealership and racing scenes.
+- [Stack of wheels](models/wheel_stack.glb): Rubber, 0.62 × 0.88 × 0.62 m, 72 kg; breaks into 4 pre-fractured pieces at 216 N·s. For service park and racing scenes.
+- [Spare bumper](models/spare_bumper.glb): Plastic, 1.1 × 0.28 × 0.25 m, 6.0 kg, light enough to fly off when a car hits it; does not break. For service park scenes.
+- [Spare hood](models/spare_hood.glb): Metal, 1.3 × 0.09 × 1.0 m, 12 kg, light enough to fly off when a car hits it; does not break. For service park scenes.
+- [Folding tent](models/folding_canopy_tent.glb): Fabric, 3.0 × 2.6 × 3.0 m, 30 kg, light enough to fly off when a car hits it; breaks into 5 pre-fractured pieces at 180 N·s. For service park, racing and town scenes.
+- [Fire extinguisher](models/fire_extinguisher.glb): Metal, 0.17 × 0.61 × 0.19 m, 9.0 kg, light enough to fly off when a car hits it; does not break. For service park, dealership and town scenes.
+- [Bucket](models/bucket.glb): Plastic, 0.31 × 0.42 × 0.30 m, 1.0 kg, light enough to fly off when a car hits it; does not break. For service park, town and racing scenes.
+- [Workbench](models/workbench.glb): Wood, 1.6 × 0.98 × 0.70 m, 45 kg; does not break. For service park scenes.
+- [Parts shelf](models/parts_shelf.glb): Metal, 1.2 × 1.8 × 0.48 m, 40 kg, light enough to fly off when a car hits it; does not break. For service park scenes.
+- [Plastic parts box](models/plastic_parts_bin.glb): Plastic, 0.60 × 0.30 × 0.41 m, 3.0 kg, light enough to fly off when a car hits it; does not break. For service park and town scenes.
+- [Coiled hose](models/coiled_hose.glb): Plastic, 0.39 × 0.56 × 0.46 m, 8.0 kg, light enough to fly off when a car hits it; does not break. For service park and town scenes.
+- [Feather flag](models/feather_flag.glb): Fabric, 0.85 × 2.8 × 0.71 m, 3.0 kg, light enough to fly off when a car hits it; does not break. For service park, dealership and racing scenes.
+- [Service park board](models/service_park_board.glb): Wood, 1.4 × 1.8 × 0.09 m, 16 kg, light enough to fly off when a car hits it; breaks into 4 pre-fractured pieces at 48 N·s. For service park and racing scenes.
+- [Tire rack](models/tire_rack.glb): Metal, 1.5 × 0.90 × 0.62 m, 60 kg; does not break. For service park and dealership scenes.
+
+## Car dealership
+
+- [Potted plant](models/potted_plant.glb): Concrete, 0.67 × 1.2 × 0.69 m, 25 kg, light enough to fly off when a car hits it; does not break. For dealership and town scenes.
+- [Tall pot with grass](models/tall_planter_grass.glb): Concrete, 0.41 × 1.5 × 0.41 m, 40 kg, light enough to fly off when a car hits it; does not break. For dealership and town scenes.
+- [Potted palm](models/potted_palm.glb): Foliage, 1.2 × 1.6 × 1.0 m, 30 kg, light enough to fly off when a car hits it; does not break. For dealership scenes.
+- [Two-seat sofa](models/sofa_two_seat.glb): Fabric, 1.5 × 0.88 × 0.81 m, 45 kg; does not break. For dealership scenes.
+- [Armchair](models/armchair.glb): Fabric, 0.80 × 0.84 × 0.80 m, 25 kg, light enough to fly off when a car hits it; does not break. For dealership scenes.
+- [Glass coffee table](models/glass_coffee_table.glb): Glass, 1.0 × 0.44 × 0.60 m, 25 kg, light enough to fly off when a car hits it; breaks into 4 pre-fractured pieces at 50 N·s. For dealership scenes.
+- [Reception desk](models/reception_desk.glb): Wood, 2.1 × 1.4 × 0.82 m, 140 kg; does not break. For dealership scenes.
+- [Information totem](models/information_totem.glb): Metal, 0.60 × 1.9 × 0.40 m, 40 kg, light enough to fly off when a car hits it; does not break. For dealership and town scenes.
+- [Wheel display](models/wheel_display_stand.glb): Metal, 1.6 × 1.8 × 0.50 m, 35 kg, light enough to fly off when a car hits it; does not break. For dealership and service park scenes.
+- [Tire tower](models/tire_display_tower.glb): Rubber, 0.76 × 1.4 × 0.80 m, 60 kg; does not break. For dealership and service park scenes.
+- [Office chair](models/office_chair.glb): Plastic, 0.60 × 1.1 × 0.62 m, 12 kg, light enough to fly off when a car hits it; does not break. For dealership scenes.
+- [Salesperson desk](models/sales_desk.glb): Wood, 1.4 × 1.1 × 0.70 m, 50 kg; does not break. For dealership scenes.
+- [Tall stool](models/bar_stool.glb): Metal, 0.38 × 0.75 × 0.40 m, 5.0 kg, light enough to fly off when a car hits it; does not break. For dealership and town scenes.
+- [Floor lamp](models/floor_lamp.glb): Metal, 0.42 × 1.7 × 0.44 m, 6.0 kg, light enough to fly off when a car hits it; does not break. For dealership scenes.
+- [Glass partition](models/glass_partition.glb): Glass, 1.6 × 1.9 × 0.50 m, 30 kg, light enough to fly off when a car hits it; breaks into 6 pre-fractured pieces at 60 N·s. For dealership and town scenes.
+- [Turntable](models/car_turntable.glb): Metal, 4.0 × 0.17 × 4.0 m, 400 kg; does not break. For dealership scenes.
+- [Rope stanchion](models/rope_stanchion.glb): Metal, 1.9 × 1.00 × 0.30 m, 9.0 kg, light enough to fly off when a car hits it; breaks into 3 pre-fractured pieces at 36 N·s. For dealership scenes.
+
+## Town and village
+
+- [Park bench](models/park_bench.glb): Wood, 1.7 × 0.86 × 0.51 m, 40 kg, light enough to fly off when a car hits it; breaks into 6 pre-fractured pieces at 160 N·s. For town, dealership and service park scenes.
+- [Street lamp](models/street_lamp.glb): Metal, 0.26 × 5.1 × 1.4 m, 220 kg; does not break. For town and dealership scenes.
+- [Street trash bin](models/street_trash_bin.glb): Metal, 0.51 × 0.98 × 0.52 m, 15 kg, light enough to fly off when a car hits it; does not break. For town, dealership and service park scenes.
+- [Wheeled trash container](models/wheeled_trash_container.glb): Plastic, 0.65 × 1.0 × 0.84 m, 14 kg, light enough to fly off when a car hits it; does not break. For town and service park scenes.
+- [Fire hydrant](models/fire_hydrant.glb): Metal, 0.34 × 0.82 × 0.32 m, 90 kg; does not break. For town scenes.
+- [Magazine stand](models/magazine_stand.glb): Metal, 2.5 × 2.4 × 2.1 m, 380 kg; does not break. For town scenes.
+- [Octagonal stop sign](models/octagonal_stop_sign.glb): Metal, 0.61 × 2.3 × 0.10 m, 10 kg, light enough to fly off when a car hits it; breaks into 2 pre-fractured pieces at 100 N·s. For town and racing scenes.
+- [Direction sign](models/direction_arrow_sign.glb): Metal, 0.80 × 2.2 × 0.10 m, 10 kg, light enough to fly off when a car hits it; breaks into 2 pre-fractured pieces at 100 N·s. For town and racing scenes.
+- [Circular prohibition sign](models/round_prohibition_sign.glb): Metal, 0.62 × 2.3 × 0.10 m, 10 kg, light enough to fly off when a car hits it; breaks into 2 pre-fractured pieces at 100 N·s. For town scenes.
+- [Traffic light](models/traffic_light.glb): Metal, 0.30 × 3.6 × 0.33 m, 130 kg; does not break. For town scenes.
+- [Bollard](models/bollard.glb): Concrete, 0.25 × 0.80 × 0.26 m, 60 kg; does not break. For town and dealership scenes.
+- [Concrete planter](models/concrete_planter.glb): Concrete, 1.4 × 1.1 × 0.70 m, 420 kg; does not break. For town and dealership scenes.
+- [Mailbox](models/mailbox.glb): Metal, 0.32 × 1.3 × 0.46 m, 15 kg, light enough to fly off when a car hits it; breaks into 2 pre-fractured pieces at 120 N·s. For town scenes.
+- [Bus shelter](models/bus_shelter.glb): Metal, 3.1 × 2.4 × 1.4 m, 320 kg; does not break. For town scenes.
+- [Bike rack](models/bike_rack.glb): Metal, 1.7 × 0.72 × 0.65 m, 30 kg, light enough to fly off when a car hits it; does not break. For town and dealership scenes.
+- [Construction fence panel](models/construction_fence_panel.glb): Metal, 2.2 × 2.0 × 0.60 m, 18 kg, light enough to fly off when a car hits it; does not break. For town, service park and racing scenes.
+- [Phone booth](models/phone_booth.glb): Plastic, 0.93 × 2.2 × 0.84 m, 50 kg; does not break. For town scenes.
+- [Shopping cart](models/shopping_cart.glb): Metal, 0.56 × 0.99 × 0.94 m, 14 kg, light enough to fly off when a car hits it; does not break. For town scenes.
+- [Parking meter](models/parking_meter.glb): Metal, 0.24 × 1.4 × 0.21 m, 25 kg, light enough to fly off when a car hits it; does not break. For town scenes.
+- [Market crate with fruit](models/market_crate_fruit.glb): Wood, 0.55 × 0.34 × 0.36 m, 9.0 kg, light enough to fly off when a car hits it; breaks into 5 pre-fractured pieces at 27 N·s. For town and racing scenes.
+- [Wooden barrel](models/wooden_barrel.glb): Wood, 0.60 × 0.90 × 0.60 m, 50 kg; breaks into 4 pre-fractured pieces at 250 N·s. For town, racing and service park scenes.
+- [Bottle crate](models/bottle_crate.glb): Glass, 0.50 × 0.43 × 0.34 m, 14 kg, light enough to fly off when a car hits it; breaks into 4 pre-fractured pieces at 42 N·s. For town and service park scenes.
+- [Glass panel on a stand](models/glass_panel_stand.glb): Glass, 1.3 × 1.4 × 0.73 m, 22 kg, light enough to fly off when a car hits it; breaks into 4 pre-fractured pieces at 44 N·s. For town and service park scenes.
+- [Ceramic pot](models/ceramic_pot.glb): Concrete, 0.46 × 0.84 × 0.48 m, 18 kg, light enough to fly off when a car hits it; breaks into 4 pre-fractured pieces at 54 N·s. For town and dealership scenes.
+- [Popcorn cart](models/popcorn_cart.glb): Metal, 1.1 × 1.9 × 1.0 m, 85 kg; does not break. For town and service park scenes.
+- [Village well with windlass](models/village_well_windlass.glb): Stone, 1.9 × 2.3 × 1.6 m, 950 kg; does not break. For town scenes.
+- [Ox cart](models/ox_cart.glb): Wood, 1.7 × 1.6 × 5.1 m, 450 kg; breaks into 4 pre-fractured pieces at 2,250 N·s. For town and racing scenes.
+- [Clothesline with laundry](models/clothesline_laundry.glb): Fabric, 3.3 × 1.9 × 0.70 m, 14 kg, light enough to fly off when a car hits it; breaks into 6 pre-fractured pieces at 42 N·s. For town scenes.

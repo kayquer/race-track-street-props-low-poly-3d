@@ -1,259 +1,271 @@
-# Scitizia: 166 props low poly em glTF/GLB com visual retrô de 64 bits
+# Race Track & Street Props Low Poly 3D: 166 props 3D low poly quebráveis para pista de corrida, beira de estrada e rua (glTF/GLB, CC0)
 
-🇬🇧 [English](README.md) · 🇧🇷 Português · 🇪🇸 [Español](README.es.md)
+🇬🇧 [English](README.md) · 🇧🇷 **Português** · 🇪🇸 [Español](README.es.md)
 
-![Mosaico com os 166 props low poly: cones, fardos de feno, pneus, placas de curva, cercas, caixas, paletes, arvoretas, pedras, rampa de salto, pódio, ferramentas, cadeiras, móveis de loja, bancos, postes, hidrantes, carrinho de pipoca e carro de boi](docs/props-low-poly-64-bits.jpg)
+![Mosaico com os 166 props low poly: cones, fardos de feno, pneus, placas de curva, cercas, caixas, paletes, arvoretas, pedras, rampa de salto, pódio, ferramentas, cadeiras, móveis de loja, bancos, postes, hidrantes, carrinho de pipoca e carro de boi](docs/all-props.jpg)
 
 https://github.com/user-attachments/assets/b5d738ac-eb3c-40ea-8ed1-9341df787d7e
 
-▶️ **[Assista ao vídeo no YouTube](https://www.youtube.com/watch?v=5mKvgGSDqMs)** · ⬇️ **[Baixe o zip na página do pacote](https://kkyqr.itch.io/scitizia-props-64)** (grátis, doação opcional)
+▶️ **[Assista ao vídeo no YouTube](https://www.youtube.com/watch?v=5mKvgGSDqMs)** · ⬇️ **[Baixe o zip na página do pacote](https://kkyqr.itch.io/race-track-street-props-low-poly-3d)** (grátis, doação opcional)
 
-**Scitizia: props 64 bits** é uma coleção gratuita de 166 objetos de cenário em baixo polígono (low poly), com o visual retrô dos consoles de 64 bits, prontos para jogos em tempo real: beira de estrada de rali, largada e chegada, parque de apoio da equipe, concessionária, cidade e vila do interior. Cada prop é um arquivo glTF 2.0 binário (`.glb`) de 6,0 a 144,7 KB, com 20 a 1.408 triângulos (234 em média), cor por vértice e uma textura pequena de 64×64 px por material, com filtro bilinear. 85 deles quebram: o mesmo arquivo traz o objeto inteiro e os pedaços pré-fraturados, e o catálogo traz massa, resistência ao impacto, colisor e os pedaços de cada um, para a física do seu jogo derrubar, arremessar e quebrar os objetos. 156 props vêm do jogo **Kaltror Rally** e 10 foram feitos só para este pacote; tudo é genérico, sem marca, logotipo ou texto de empresa real.
+**Race Track & Street Props Low Poly 3D** é um pacote gratuito de 166 modelos 3D low poly de objetos de cenário para jogos de corrida e de direção, com o visual retrô dos consoles de 64 bits: beira de estágio de rali e de pista, largada e chegada, parque de apoio da equipe, concessionária, rua de cidade e vila do interior. Cada prop é um arquivo glTF 2.0 binário (`.glb`) de 6,0 a 144,7 KB, com 20 a 1.408 triângulos (234 em média), cor por vértice e uma textura pequena de 64×64 px por material, com filtro bilinear. **85 deles quebram**: o mesmo arquivo traz o objeto inteiro e os pedaços pré-fraturados, e o catálogo traz massa, resistência ao impacto, colisor e os pedaços de cada um, para a física do seu jogo derrubar, arremessar e quebrar os objetos. 156 props vêm de um jogo de rali em desenvolvimento e 10 foram feitos só para este pacote; tudo é genérico, sem marca, logotipo ou texto de empresa real.
 
 ## Resumo
 
 | | |
 |---|---|
-| Props | 166: corrida e beira de estrada 95, parque de apoio 26, concessionária 17, cidade e vila 28 |
-| Formato | glTF 2.0 binário (`.glb`), texturas também em PNG |
+| Props | 166: corrida e beira de estrada (95) · parque de apoio (26) · concessionária (17) · cidade e vila (28) |
+| Formato | glTF 2.0 binário (`.glb`), um prop por arquivo, texturas embutidas (também em PNG em `textures/`) |
 | Triângulos por prop | 20 a 1.408 (média 234) |
+| Tamanho | 6,0 a 144,7 KB por arquivo |
 | Quebráveis | 85, com 2 a 7 pedaços pré-fraturados |
+| Massas | 1 a 1.200 kg |
 | Materiais | metal 51, madeira 34, plástico 25, vegetal 14, tecido 12, borracha 7, concreto 7, pedra 5, palha 4, vidro 4, papelão 3 |
 | Texturas | uma por material, 64×64 px, em tons de cinza (a cor vem da cor por vértice) |
 | Escala e eixos | metros, Y para cima, frente em +Z, origem no chão, no centro |
-| Objetos | `Inteiro` (o prop montado) e, nos quebráveis, `Peca_00`, `Peca_01`... |
-| Catálogo legível por máquina | [`catalogo.json`](catalogo.json), com o nome em português e em inglês |
+| Objetos | `Whole` (o prop montado) e, nos quebráveis, `Piece_00`, `Piece_01`... |
+| Catálogo | [`catalog.json`](catalog.json): nome, seção, descrição, massa, colisor, resistência e pedaços de cada prop, em inglês e português |
+| Autor | Kayque Rotondo |
 | Licença | domínio público, [CC0 1.0](LICENSE) |
 
 ## Corrida e beira de estrada
 
 Cones, fardos de feno, pneus, madeiras-guia, placas de curva e de advertência, balizas de quilometragem, cercas, cercas vivas, defensas metálicas, sinalização de obra e de passagem de nível, postes de telégrafo, barreiras, tambores, caixas, paletes, arvoretas, arbustos, samambaias, rolos de capim seco, toras e pedras: o que fica na beira de um estágio de rali e pode ser atropelado. E o que monta a largada e a chegada: rampa de salto, pódio, arco inflável, mesa de cronometragem, biruta e caixa de som. 95 props.
 
+![Corrida e beira de estrada: 95 props](docs/racing-and-roadside.jpg)
+
 | Prévia | Prop | Material | Massa | Quebra | Voa | Triângulos | Onde serve |
 |---|---|---|---|---|---|---|---|
-| ![Cone de trânsito, prop low poly de plástico](previas/cone_transito.jpg) | **Cone de trânsito**<br>`cone_transito` | plástico | 3,0 kg | não | sim | 184 | corrida, parque de apoio, cidade |
-| ![Cone pequeno, prop low poly de plástico](previas/cone_pequeno.jpg) | **Cone pequeno**<br>`cone_pequeno` | plástico | 1,2 kg | não | sim | 108 | corrida, parque de apoio |
-| ![Delineador tubular, prop low poly de plástico](previas/delineador.jpg) | **Delineador tubular**<br>`delineador` | plástico | 4,0 kg | não | sim | 136 | corrida, cidade |
-| ![Fardo de feno pequeno, prop low poly de palha](previas/fardo_feno.jpg) | **Fardo de feno pequeno**<br>`fardo_feno` | palha | 22 kg | sim, 3 pedaços (110 N·s) | sim | 68 | corrida, parque de apoio |
-| ![Fardo de feno grande, prop low poly de palha](previas/fardo_feno_grande.jpg) | **Fardo de feno grande**<br>`fardo_feno_grande` | palha | 380 kg | sim, 4 pedaços (1.900 N·s) | não | 80 | corrida |
-| ![Rolo de feno, prop low poly de palha](previas/fardo_redondo.jpg) | **Rolo de feno**<br>`fardo_redondo` | palha | 300 kg | sim, 4 pedaços (1.800 N·s) | não | 96 | corrida |
-| ![Pilha de fardos, prop low poly de palha](previas/fardos_pilha.jpg) | **Pilha de fardos**<br>`fardos_pilha` | palha | 66 kg | sim, 3 pedaços (165 N·s) | não | 204 | corrida, parque de apoio |
-| ![Pilha de 3 pneus, prop low poly de borracha](previas/pneus_pilha_3.jpg) | **Pilha de 3 pneus**<br>`pneus_pilha_3` | borracha | 27 kg | sim, 3 pedaços (81 N·s) | sim | 432 | corrida, parque de apoio |
-| ![Pilha de 5 pneus pintados, prop low poly de borracha](previas/pneus_pilha_5.jpg) | **Pilha de 5 pneus pintados**<br>`pneus_pilha_5` | borracha | 45 kg | sim, 5 pedaços (135 N·s) | não | 720 | corrida |
-| ![Pneu velho, prop low poly de borracha](previas/pneu_velho.jpg) | **Pneu velho**<br>`pneu_velho` | borracha | 9,0 kg | não | sim | 144 | corrida, parque de apoio, cidade |
-| ![Barreira de pneus, prop low poly de borracha](previas/barreira_pneus.jpg) | **Barreira de pneus**<br>`barreira_pneus` | borracha | 70 kg | sim, 7 pedaços (245 N·s) | não | 876 | corrida |
-| ![Madeira-guia, prop low poly de madeira](previas/estaca_guia.jpg) | **Madeira-guia**<br>`estaca_guia` | madeira | 6,0 kg | sim, 3 pedaços (21 N·s) | sim | 76 | corrida |
-| ![Madeira-guia pintada, prop low poly de madeira](previas/estaca_guia_branca.jpg) | **Madeira-guia pintada**<br>`estaca_guia_branca` | madeira | 6,0 kg | sim, 2 pedaços (21 N·s) | sim | 68 | corrida, cidade |
-| ![Estaca de neve, prop low poly de plástico](previas/estaca_neve.jpg) | **Estaca de neve**<br>`estaca_neve` | plástico | 2,0 kg | sim, 2 pedaços (12 N·s) | sim | 72 | corrida |
-| ![Baliza vermelha, prop low poly de madeira](previas/baliza_vermelha.jpg) | **Baliza vermelha**<br>`baliza_vermelha` | madeira | 4,0 kg | sim, 2 pedaços (14 N·s) | sim | 44 | corrida |
-| ![Baliza branca, prop low poly de madeira](previas/baliza_branca.jpg) | **Baliza branca**<br>`baliza_branca` | madeira | 4,0 kg | sim, 2 pedaços (14 N·s) | sim | 44 | corrida |
-| ![Placa de curva à esquerda, prop low poly de madeira](previas/placa_chevron_esq.jpg) | **Placa de curva à esquerda**<br>`placa_chevron_esq` | madeira | 18 kg | sim, 4 pedaços (54 N·s) | sim | 216 | corrida |
-| ![Placa de curva à direita, prop low poly de madeira](previas/placa_chevron_dir.jpg) | **Placa de curva à direita**<br>`placa_chevron_dir` | madeira | 18 kg | sim, 4 pedaços (54 N·s) | sim | 216 | corrida |
-| ![Placa larga de curva, prop low poly de madeira](previas/placa_chevron_tripla.jpg) | **Placa larga de curva**<br>`placa_chevron_tripla` | madeira | 32 kg | sim, 5 pedaços (96 N·s) | sim | 280 | corrida |
-| ![Marco de quilometragem, prop low poly de concreto](previas/baliza_km.jpg) | **Marco de quilometragem**<br>`baliza_km` | concreto | 90 kg | não | não | 108 | corrida, cidade |
-| ![Marco de madeira, prop low poly de madeira](previas/baliza_km_madeira.jpg) | **Marco de madeira**<br>`baliza_km_madeira` | madeira | 12 kg | sim, 2 pedaços (42 N·s) | sim | 100 | corrida |
-| ![Placa de atenção, prop low poly de metal](previas/placa_atencao.jpg) | **Placa de atenção**<br>`placa_atencao` | metal | 12 kg | sim, 2 pedaços (120 N·s) | sim | 64 | corrida, cidade |
-| ![Placa de salto, prop low poly de metal](previas/placa_pulo.jpg) | **Placa de salto**<br>`placa_pulo` | metal | 12 kg | sim, 2 pedaços (120 N·s) | sim | 56 | corrida |
-| ![Placa de curva perigosa, prop low poly de metal](previas/placa_curva_perigosa.jpg) | **Placa de curva perigosa**<br>`placa_curva_perigosa` | metal | 12 kg | sim, 2 pedaços (120 N·s) | sim | 68 | corrida, cidade |
-| ![Cerca de madeira rústica, prop low poly de madeira](previas/cerca_madeira.jpg) | **Cerca de madeira rústica**<br>`cerca_madeira` | madeira | 40 kg | sim, 5 pedaços (120 N·s) | sim | 232 | corrida |
-| ![Cerca de ripas branca, prop low poly de madeira](previas/cerca_branca.jpg) | **Cerca de ripas branca**<br>`cerca_branca` | madeira | 22 kg | sim, 7 pedaços (66 N·s) | sim | 240 | corrida, cidade |
-| ![Cerca de fita zebrada, prop low poly de plástico](previas/cerca_fita.jpg) | **Cerca de fita zebrada**<br>`cerca_fita` | plástico | 2,0 kg | sim, 4 pedaços (5 N·s) | sim | 200 | corrida, parque de apoio, cidade |
-| ![Cerca de tela plástica, prop low poly de plástico](previas/cerca_tela.jpg) | **Cerca de tela plástica**<br>`cerca_tela` | plástico | 4,0 kg | sim, 2 pedaços (12 N·s) | sim | 208 | corrida, parque de apoio |
-| ![Barreira plástica vermelha, prop low poly de plástico](previas/barreira_plastico.jpg) | **Barreira plástica vermelha**<br>`barreira_plastico` | plástico | 45 kg | não | não | 188 | corrida, parque de apoio, cidade |
-| ![Barreira plástica branca, prop low poly de plástico](previas/barreira_plastico_branca.jpg) | **Barreira plástica branca**<br>`barreira_plastico_branca` | plástico | 45 kg | não | não | 188 | corrida, parque de apoio, cidade |
-| ![Barreira de concreto, prop low poly de concreto](previas/barreira_concreto.jpg) | **Barreira de concreto**<br>`barreira_concreto` | concreto | 900 kg | não | não | 40 | corrida, cidade, parque de apoio |
-| ![Tambor de metal azul, prop low poly de metal](previas/tambor_metal.jpg) | **Tambor de metal azul**<br>`tambor_metal` | metal | 18 kg | não | sim | 264 | corrida, parque de apoio, cidade |
-| ![Tambor enferrujado, prop low poly de metal](previas/tambor_enferrujado.jpg) | **Tambor enferrujado**<br>`tambor_enferrujado` | metal | 18 kg | não | sim | 264 | corrida, parque de apoio |
-| ![Tambor de sinalização, prop low poly de plástico](previas/tambor_listrado.jpg) | **Tambor de sinalização**<br>`tambor_listrado` | plástico | 9,0 kg | não | sim | 216 | corrida, cidade |
-| ![Bombona plástica, prop low poly de plástico](previas/tambor_plastico.jpg) | **Bombona plástica**<br>`tambor_plastico` | plástico | 12 kg | não | sim | 144 | corrida, parque de apoio |
-| ![Caixa de madeira, prop low poly de madeira](previas/caixa_madeira.jpg) | **Caixa de madeira**<br>`caixa_madeira` | madeira | 14 kg | sim, 6 pedaços (42 N·s) | sim | 720 | corrida, parque de apoio, cidade |
-| ![Caixote grande de madeira, prop low poly de madeira](previas/caixa_madeira_grande.jpg) | **Caixote grande de madeira**<br>`caixa_madeira_grande` | madeira | 40 kg | sim, 6 pedaços (120 N·s) | sim | 940 | corrida, parque de apoio |
-| ![Caixa de papelão, prop low poly de papelão](previas/caixa_papelao.jpg) | **Caixa de papelão**<br>`caixa_papelao` | papelão | 2,0 kg | sim, 4 pedaços (5 N·s) | sim | 68 | corrida, parque de apoio, cidade |
-| ![Caixa de papelão grande, prop low poly de papelão](previas/caixa_papelao_grande.jpg) | **Caixa de papelão grande**<br>`caixa_papelao_grande` | papelão | 4,0 kg | sim, 4 pedaços (10 N·s) | sim | 68 | corrida, parque de apoio, cidade |
-| ![Pilha de caixas de papelão, prop low poly de papelão](previas/caixas_papelao_pilha.jpg) | **Pilha de caixas de papelão**<br>`caixas_papelao_pilha` | papelão | 7,0 kg | sim, 3 pedaços (11 N·s) | sim | 168 | corrida, parque de apoio, cidade |
-| ![Palete de madeira, prop low poly de madeira](previas/palete.jpg) | **Palete de madeira**<br>`palete` | madeira | 22 kg | sim, 6 pedaços (77 N·s) | sim | 376 | corrida, parque de apoio, cidade |
-| ![Pilha de paletes, prop low poly de madeira](previas/paletes_pilha.jpg) | **Pilha de paletes**<br>`paletes_pilha` | madeira | 88 kg | sim, 4 pedaços (176 N·s) | não | 1.408 | corrida, parque de apoio |
-| ![Arbusto, prop low poly de vegetal](previas/arbusto.jpg) | **Arbusto**<br>`arbusto` | vegetal | 6,0 kg | sim, 4 pedaços (18 N·s) | sim | 60 | corrida, cidade, concessionária |
-| ![Arbusto florido, prop low poly de vegetal](previas/arbusto_florido.jpg) | **Arbusto florido**<br>`arbusto_florido` | vegetal | 6,0 kg | sim, 4 pedaços (18 N·s) | sim | 200 | corrida, cidade, concessionária |
-| ![Arbusto seco, prop low poly de vegetal](previas/arbusto_seco.jpg) | **Arbusto seco**<br>`arbusto_seco` | vegetal | 3,0 kg | sim, 4 pedaços (9 N·s) | sim | 132 | corrida |
-| ![Arvoreta folhosa, prop low poly de vegetal](previas/arvoreta_folhosa.jpg) | **Arvoreta folhosa**<br>`arvoreta_folhosa` | vegetal | 35 kg | sim, 4 pedaços (77 N·s) | sim | 108 | corrida, cidade, concessionária |
-| ![Arvoreta pinheiro, prop low poly de vegetal](previas/arvoreta_pinheiro.jpg) | **Arvoreta pinheiro**<br>`arvoreta_pinheiro` | vegetal | 40 kg | sim, 4 pedaços (88 N·s) | sim | 132 | corrida |
-| ![Arvoreta seca, prop low poly de vegetal](previas/arvoreta_seca.jpg) | **Arvoreta seca**<br>`arvoreta_seca` | vegetal | 18 kg | sim, 4 pedaços (36 N·s) | sim | 108 | corrida |
-| ![Muda com estaca, prop low poly de vegetal](previas/muda_estacada.jpg) | **Muda com estaca**<br>`muda_estacada` | vegetal | 5,0 kg | sim, 2 pedaços (10 N·s) | sim | 68 | corrida, cidade, concessionária |
-| ![Palmeira pequena, prop low poly de vegetal](previas/palmeira_pequena.jpg) | **Palmeira pequena**<br>`palmeira_pequena` | vegetal | 30 kg | sim, 5 pedaços (66 N·s) | sim | 124 | corrida, cidade, concessionária |
-| ![Cacto, prop low poly de vegetal](previas/cacto.jpg) | **Cacto**<br>`cacto` | vegetal | 40 kg | sim, 3 pedaços (100 N·s) | sim | 188 | corrida |
-| ![Tora pequena, prop low poly de madeira](previas/tora_pequena.jpg) | **Tora pequena**<br>`tora_pequena` | madeira | 110 kg | não | não | 80 | corrida |
-| ![Tora grande, prop low poly de madeira](previas/tora_grande.jpg) | **Tora grande**<br>`tora_grande` | madeira | 600 kg | não | não | 100 | corrida |
-| ![Pilha de toras, prop low poly de madeira](previas/toras_pilha.jpg) | **Pilha de toras**<br>`toras_pilha` | madeira | 1.200 kg | sim, 6 pedaços (4.800 N·s) | não | 528 | corrida |
-| ![Toco de árvore, prop low poly de madeira](previas/toco.jpg) | **Toco de árvore**<br>`toco` | madeira | 220 kg | não | não | 160 | corrida |
-| ![Pedra pequena, prop low poly de pedra](previas/pedra_pequena.jpg) | **Pedra pequena**<br>`pedra_pequena` | pedra | 45 kg | não | não | 20 | corrida, cidade |
-| ![Pedra média, prop low poly de pedra](previas/pedra_media.jpg) | **Pedra média**<br>`pedra_media` | pedra | 320 kg | não | não | 40 | corrida |
-| ![Laje de pedra, prop low poly de pedra](previas/pedra_achatada.jpg) | **Laje de pedra**<br>`pedra_achatada` | pedra | 500 kg | não | não | 20 | corrida, concessionária |
-| ![Monte de pedras, prop low poly de pedra](previas/pedras_monte.jpg) | **Monte de pedras**<br>`pedras_monte` | pedra | 80 kg | sim, 4 pedaços (160 N·s) | não | 80 | corrida |
-| ![Latão de leite, prop low poly de metal](previas/latao_leite.jpg) | **Latão de leite**<br>`latao_leite` | metal | 9,0 kg | não | sim | 164 | corrida, parque de apoio |
-| ![Bandeira de marcação, prop low poly de plástico](previas/bandeira_marcacao.jpg) | **Bandeira de marcação**<br>`bandeira_marcacao` | plástico | 1,2 kg | sim, 2 pedaços (4 N·s) | sim | 28 | corrida |
-| ![Bandeira quadriculada, prop low poly de tecido](previas/bandeira_xadrez.jpg) | **Bandeira quadriculada**<br>`bandeira_xadrez` | tecido | 1,5 kg | sim, 2 pedaços (5 N·s) | sim | 164 | corrida, parque de apoio |
-| ![Fileira de bandeirolas, prop low poly de tecido](previas/bandeirolas.jpg) | **Fileira de bandeirolas**<br>`bandeirolas` | tecido | 3,0 kg | sim, 5 pedaços (8 N·s) | sim | 116 | corrida, parque de apoio, cidade |
-| ![Placa de contagem (3 faixas), prop low poly de madeira](previas/placa_contagem_3.jpg) | **Placa de contagem (3 faixas)**<br>`placa_contagem_3` | madeira | 9,0 kg | sim, 2 pedaços (27 N·s) | sim | 124 | corrida |
-| ![Placa de contagem (2 faixas), prop low poly de madeira](previas/placa_contagem_2.jpg) | **Placa de contagem (2 faixas)**<br>`placa_contagem_2` | madeira | 9,0 kg | sim, 2 pedaços (27 N·s) | sim | 112 | corrida |
-| ![Placa de contagem (1 faixa), prop low poly de madeira](previas/placa_contagem_1.jpg) | **Placa de contagem (1 faixa)**<br>`placa_contagem_1` | madeira | 9,0 kg | sim, 2 pedaços (27 N·s) | sim | 100 | corrida |
-| ![Espantalho, prop low poly de tecido](previas/espantalho.jpg) | **Espantalho**<br>`espantalho` | tecido | 12 kg | sim, 3 pedaços (30 N·s) | sim | 204 | corrida |
-| ![Carrinho de mão, prop low poly de metal](previas/carrinho_de_mao.jpg) | **Carrinho de mão**<br>`carrinho_de_mao` | metal | 18 kg | não | sim | 256 | corrida, parque de apoio, cidade |
-| ![Cavalete listrado, prop low poly de madeira](previas/cavalete_listrado.jpg) | **Cavalete listrado**<br>`cavalete_listrado` | madeira | 10 kg | sim, 3 pedaços (30 N·s) | sim | 172 | corrida, cidade, parque de apoio |
-| ![Cavalete de obra, prop low poly de plástico](previas/cavalete_obra.jpg) | **Cavalete de obra**<br>`cavalete_obra` | plástico | 7,0 kg | sim, 4 pedaços (21 N·s) | sim | 192 | corrida, cidade |
-| ![Saco de areia, prop low poly de tecido](previas/saco_areia.jpg) | **Saco de areia**<br>`saco_areia` | tecido | 25 kg | não | sim | 88 | corrida, parque de apoio |
-| ![Muro de sacos de areia, prop low poly de tecido](previas/sacos_areia_pilha.jpg) | **Muro de sacos de areia**<br>`sacos_areia_pilha` | tecido | 150 kg | sim, 6 pedaços (300 N·s) | não | 264 | corrida, parque de apoio |
-| ![Torre de iluminação, prop low poly de metal](previas/torre_iluminacao.jpg) | **Torre de iluminação**<br>`torre_iluminacao` | metal | 450 kg | não | não | 728 | corrida, parque de apoio |
-| ![Totem de cronometragem, prop low poly de metal](previas/totem_cronometro.jpg) | **Totem de cronometragem**<br>`totem_cronometro` | metal | 18 kg | sim, 2 pedaços (108 N·s) | sim | 160 | corrida, parque de apoio |
-| ![Placa de posto de controle, prop low poly de madeira](previas/placa_ponto_controle.jpg) | **Placa de posto de controle**<br>`placa_ponto_controle` | madeira | 14 kg | sim, 3 pedaços (42 N·s) | sim | 140 | corrida, parque de apoio |
-| ![Defensa metálica, prop low poly de metal](previas/guard_rail.jpg) | **Defensa metálica**<br>`guard_rail` | metal | 600 kg | sim, 3 pedaços (4.200 N·s) | não | 140 | corrida, cidade |
-| ![Ponta de defensa metálica, prop low poly de metal](previas/guard_rail_ponta.jpg) | **Ponta de defensa metálica**<br>`guard_rail_ponta` | metal | 200 kg | sim, 3 pedaços (1.400 N·s) | não | 220 | corrida, cidade |
-| ![Carreta com painel de seta luminosa, prop low poly de metal](previas/painel_seta_luminosa.jpg) | **Carreta com painel de seta luminosa**<br>`painel_seta_luminosa` | metal | 350 kg | sim, 2 pedaços (2.800 N·s) | não | 350 | corrida, cidade, parque de apoio |
-| ![Placa de desvio de obra, prop low poly de metal](previas/placa_obra_desvio.jpg) | **Placa de desvio de obra**<br>`placa_obra_desvio` | metal | 14 kg | sim, 2 pedaços (140 N·s) | sim | 128 | corrida, cidade |
-| ![Cruz de passagem de nível, prop low poly de metal](previas/placa_ferrovia.jpg) | **Cruz de passagem de nível**<br>`placa_ferrovia` | metal | 15 kg | sim, 2 pedaços (150 N·s) | sim | 72 | corrida, cidade |
-| ![Placa de cruzamento com trem, prop low poly de metal](previas/placa_cruzamento_trem.jpg) | **Placa de cruzamento com trem**<br>`placa_cruzamento_trem` | metal | 12 kg | sim, 2 pedaços (120 N·s) | sim | 172 | corrida, cidade |
-| ![Placa de descida íngreme, prop low poly de metal](previas/placa_declive.jpg) | **Placa de descida íngreme**<br>`placa_declive` | metal | 12 kg | sim, 2 pedaços (120 N·s) | sim | 60 | corrida, cidade |
-| ![Placa de pista estreita, prop low poly de metal](previas/placa_estreitamento.jpg) | **Placa de pista estreita**<br>`placa_estreitamento` | metal | 12 kg | sim, 2 pedaços (120 N·s) | sim | 96 | corrida, cidade |
-| ![Placa de pista escorregadia, prop low poly de metal](previas/placa_agua_pista.jpg) | **Placa de pista escorregadia**<br>`placa_agua_pista` | metal | 12 kg | sim, 2 pedaços (120 N·s) | sim | 136 | corrida, cidade |
-| ![Rolo de capim seco, prop low poly de vegetal](previas/rolo_capim_seco.jpg) | **Rolo de capim seco**<br>`rolo_capim_seco` | vegetal | 1,5 kg | não | sim | 356 | corrida |
-| ![Samambaia grande, prop low poly de vegetal](previas/samambaia.jpg) | **Samambaia grande**<br>`samambaia` | vegetal | 5,0 kg | sim, 4 pedaços (15 N·s) | sim | 178 | corrida, cidade, concessionária |
-| ![Touceira de folhas largas, prop low poly de vegetal](previas/touceira_tropical.jpg) | **Touceira de folhas largas**<br>`touceira_tropical` | vegetal | 8,0 kg | sim, 4 pedaços (24 N·s) | sim | 182 | corrida, cidade, concessionária |
-| ![Cerca viva aparada, prop low poly de vegetal](previas/cerca_viva.jpg) | **Cerca viva aparada**<br>`cerca_viva` | vegetal | 60 kg | sim, 3 pedaços (150 N·s) | não | 244 | corrida, cidade |
-| ![Poste de telégrafo, prop low poly de madeira](previas/poste_telegrafo.jpg) | **Poste de telégrafo**<br>`poste_telegrafo` | madeira | 400 kg | não | não | 448 | corrida |
-| ![Rampa de salto, prop low poly de madeira](previas/rampa_salto.jpg) | **Rampa de salto**<br>`rampa_salto` | madeira | 260 kg | sim, 7 pedaços (1.300 N·s) | não | 372 | corrida |
-| ![Pódio de três degraus, prop low poly de madeira](previas/podio.jpg) | **Pódio de três degraus**<br>`podio` | madeira | 220 kg | não | não | 440 | corrida, parque de apoio, cidade |
-| ![Arco inflável de largada, prop low poly de tecido](previas/arco_inflavel.jpg) | **Arco inflável de largada**<br>`arco_inflavel` | tecido | 70 kg | não | não | 472 | corrida, parque de apoio |
-| ![Mesa de cronometragem com guarda-sol, prop low poly de plástico](previas/mesa_cronometragem.jpg) | **Mesa de cronometragem com guarda-sol**<br>`mesa_cronometragem` | plástico | 30 kg | sim, 4 pedaços (180 N·s) | sim | 416 | corrida, parque de apoio |
-| ![Biruta no mastro, prop low poly de tecido](previas/biruta.jpg) | **Biruta no mastro**<br>`biruta` | tecido | 60 kg | não | não | 256 | corrida, parque de apoio |
-| ![Caixa de som no tripé, prop low poly de plástico](previas/caixa_som_tripe.jpg) | **Caixa de som no tripé**<br>`caixa_som_tripe` | plástico | 19 kg | não | sim | 296 | corrida, parque de apoio, cidade |
+| <img src="previews/traffic_cone.jpg" width="96" alt="Cone de trânsito, prop low poly de plástico"> | **Cone de trânsito**<br>[`traffic_cone.glb`](models/traffic_cone.glb) | plástico | 3,0 kg | não | sim | 184 | corrida, parque de apoio, cidade |
+| <img src="previews/traffic_cone_small.jpg" width="96" alt="Cone pequeno, prop low poly de plástico"> | **Cone pequeno**<br>[`traffic_cone_small.glb`](models/traffic_cone_small.glb) | plástico | 1,2 kg | não | sim | 108 | corrida, parque de apoio |
+| <img src="previews/tubular_delineator.jpg" width="96" alt="Delineador tubular, prop low poly de plástico"> | **Delineador tubular**<br>[`tubular_delineator.glb`](models/tubular_delineator.glb) | plástico | 4,0 kg | não | sim | 136 | corrida, cidade |
+| <img src="previews/hay_bale_small.jpg" width="96" alt="Fardo de feno pequeno, prop low poly de palha"> | **Fardo de feno pequeno**<br>[`hay_bale_small.glb`](models/hay_bale_small.glb) | palha | 22 kg | sim, 3 pedaços (110 N·s) | sim | 68 | corrida, parque de apoio |
+| <img src="previews/hay_bale_large.jpg" width="96" alt="Fardo de feno grande, prop low poly de palha"> | **Fardo de feno grande**<br>[`hay_bale_large.glb`](models/hay_bale_large.glb) | palha | 380 kg | sim, 4 pedaços (1.900 N·s) | não | 80 | corrida |
+| <img src="previews/round_hay_bale.jpg" width="96" alt="Rolo de feno, prop low poly de palha"> | **Rolo de feno**<br>[`round_hay_bale.glb`](models/round_hay_bale.glb) | palha | 300 kg | sim, 4 pedaços (1.800 N·s) | não | 96 | corrida |
+| <img src="previews/hay_bale_stack.jpg" width="96" alt="Pilha de fardos, prop low poly de palha"> | **Pilha de fardos**<br>[`hay_bale_stack.glb`](models/hay_bale_stack.glb) | palha | 66 kg | sim, 3 pedaços (165 N·s) | não | 204 | corrida, parque de apoio |
+| <img src="previews/tire_stack_3.jpg" width="96" alt="Pilha de 3 pneus, prop low poly de borracha"> | **Pilha de 3 pneus**<br>[`tire_stack_3.glb`](models/tire_stack_3.glb) | borracha | 27 kg | sim, 3 pedaços (81 N·s) | sim | 432 | corrida, parque de apoio |
+| <img src="previews/tire_stack_5_painted.jpg" width="96" alt="Pilha de 5 pneus pintados, prop low poly de borracha"> | **Pilha de 5 pneus pintados**<br>[`tire_stack_5_painted.glb`](models/tire_stack_5_painted.glb) | borracha | 45 kg | sim, 5 pedaços (135 N·s) | não | 720 | corrida |
+| <img src="previews/old_tire.jpg" width="96" alt="Pneu velho, prop low poly de borracha"> | **Pneu velho**<br>[`old_tire.glb`](models/old_tire.glb) | borracha | 9,0 kg | não | sim | 144 | corrida, parque de apoio, cidade |
+| <img src="previews/tire_barrier.jpg" width="96" alt="Barreira de pneus, prop low poly de borracha"> | **Barreira de pneus**<br>[`tire_barrier.glb`](models/tire_barrier.glb) | borracha | 70 kg | sim, 7 pedaços (245 N·s) | não | 876 | corrida |
+| <img src="previews/marker_post_wood.jpg" width="96" alt="Madeira-guia, prop low poly de madeira"> | **Madeira-guia**<br>[`marker_post_wood.glb`](models/marker_post_wood.glb) | madeira | 6,0 kg | sim, 3 pedaços (21 N·s) | sim | 76 | corrida |
+| <img src="previews/marker_post_painted.jpg" width="96" alt="Madeira-guia pintada, prop low poly de madeira"> | **Madeira-guia pintada**<br>[`marker_post_painted.glb`](models/marker_post_painted.glb) | madeira | 6,0 kg | sim, 2 pedaços (21 N·s) | sim | 68 | corrida, cidade |
+| <img src="previews/snow_stake.jpg" width="96" alt="Estaca de neve, prop low poly de plástico"> | **Estaca de neve**<br>[`snow_stake.glb`](models/snow_stake.glb) | plástico | 2,0 kg | sim, 2 pedaços (12 N·s) | sim | 72 | corrida |
+| <img src="previews/marker_post_red.jpg" width="96" alt="Baliza vermelha, prop low poly de madeira"> | **Baliza vermelha**<br>[`marker_post_red.glb`](models/marker_post_red.glb) | madeira | 4,0 kg | sim, 2 pedaços (14 N·s) | sim | 44 | corrida |
+| <img src="previews/marker_post_white.jpg" width="96" alt="Baliza branca, prop low poly de madeira"> | **Baliza branca**<br>[`marker_post_white.glb`](models/marker_post_white.glb) | madeira | 4,0 kg | sim, 2 pedaços (14 N·s) | sim | 44 | corrida |
+| <img src="previews/chevron_sign_left.jpg" width="96" alt="Placa de curva à esquerda, prop low poly de madeira"> | **Placa de curva à esquerda**<br>[`chevron_sign_left.glb`](models/chevron_sign_left.glb) | madeira | 18 kg | sim, 4 pedaços (54 N·s) | sim | 216 | corrida |
+| <img src="previews/chevron_sign_right.jpg" width="96" alt="Placa de curva à direita, prop low poly de madeira"> | **Placa de curva à direita**<br>[`chevron_sign_right.glb`](models/chevron_sign_right.glb) | madeira | 18 kg | sim, 4 pedaços (54 N·s) | sim | 216 | corrida |
+| <img src="previews/chevron_sign_wide.jpg" width="96" alt="Placa larga de curva, prop low poly de madeira"> | **Placa larga de curva**<br>[`chevron_sign_wide.glb`](models/chevron_sign_wide.glb) | madeira | 32 kg | sim, 5 pedaços (96 N·s) | sim | 280 | corrida |
+| <img src="previews/kilometer_marker.jpg" width="96" alt="Marco de quilometragem, prop low poly de concreto"> | **Marco de quilometragem**<br>[`kilometer_marker.glb`](models/kilometer_marker.glb) | concreto | 90 kg | não | não | 108 | corrida, cidade |
+| <img src="previews/kilometer_marker_wood.jpg" width="96" alt="Marco de madeira, prop low poly de madeira"> | **Marco de madeira**<br>[`kilometer_marker_wood.glb`](models/kilometer_marker_wood.glb) | madeira | 12 kg | sim, 2 pedaços (42 N·s) | sim | 100 | corrida |
+| <img src="previews/warning_sign.jpg" width="96" alt="Placa de atenção, prop low poly de metal"> | **Placa de atenção**<br>[`warning_sign.glb`](models/warning_sign.glb) | metal | 12 kg | sim, 2 pedaços (120 N·s) | sim | 64 | corrida, cidade |
+| <img src="previews/jump_warning_sign.jpg" width="96" alt="Placa de salto, prop low poly de metal"> | **Placa de salto**<br>[`jump_warning_sign.glb`](models/jump_warning_sign.glb) | metal | 12 kg | sim, 2 pedaços (120 N·s) | sim | 56 | corrida |
+| <img src="previews/dangerous_curve_sign.jpg" width="96" alt="Placa de curva perigosa, prop low poly de metal"> | **Placa de curva perigosa**<br>[`dangerous_curve_sign.glb`](models/dangerous_curve_sign.glb) | metal | 12 kg | sim, 2 pedaços (120 N·s) | sim | 68 | corrida, cidade |
+| <img src="previews/rustic_wooden_fence.jpg" width="96" alt="Cerca de madeira rústica, prop low poly de madeira"> | **Cerca de madeira rústica**<br>[`rustic_wooden_fence.glb`](models/rustic_wooden_fence.glb) | madeira | 40 kg | sim, 5 pedaços (120 N·s) | sim | 232 | corrida |
+| <img src="previews/white_picket_fence.jpg" width="96" alt="Cerca de ripas branca, prop low poly de madeira"> | **Cerca de ripas branca**<br>[`white_picket_fence.glb`](models/white_picket_fence.glb) | madeira | 22 kg | sim, 7 pedaços (66 N·s) | sim | 240 | corrida, cidade |
+| <img src="previews/hazard_tape_fence.jpg" width="96" alt="Cerca de fita zebrada, prop low poly de plástico"> | **Cerca de fita zebrada**<br>[`hazard_tape_fence.glb`](models/hazard_tape_fence.glb) | plástico | 2,0 kg | sim, 4 pedaços (5 N·s) | sim | 200 | corrida, parque de apoio, cidade |
+| <img src="previews/plastic_mesh_fence.jpg" width="96" alt="Cerca de tela plástica, prop low poly de plástico"> | **Cerca de tela plástica**<br>[`plastic_mesh_fence.glb`](models/plastic_mesh_fence.glb) | plástico | 4,0 kg | sim, 2 pedaços (12 N·s) | sim | 208 | corrida, parque de apoio |
+| <img src="previews/plastic_barrier_red.jpg" width="96" alt="Barreira plástica vermelha, prop low poly de plástico"> | **Barreira plástica vermelha**<br>[`plastic_barrier_red.glb`](models/plastic_barrier_red.glb) | plástico | 45 kg | não | não | 188 | corrida, parque de apoio, cidade |
+| <img src="previews/plastic_barrier_white.jpg" width="96" alt="Barreira plástica branca, prop low poly de plástico"> | **Barreira plástica branca**<br>[`plastic_barrier_white.glb`](models/plastic_barrier_white.glb) | plástico | 45 kg | não | não | 188 | corrida, parque de apoio, cidade |
+| <img src="previews/concrete_barrier.jpg" width="96" alt="Barreira de concreto, prop low poly de concreto"> | **Barreira de concreto**<br>[`concrete_barrier.glb`](models/concrete_barrier.glb) | concreto | 900 kg | não | não | 40 | corrida, cidade, parque de apoio |
+| <img src="previews/metal_drum_blue.jpg" width="96" alt="Tambor de metal azul, prop low poly de metal"> | **Tambor de metal azul**<br>[`metal_drum_blue.glb`](models/metal_drum_blue.glb) | metal | 18 kg | não | sim | 264 | corrida, parque de apoio, cidade |
+| <img src="previews/metal_drum_rusty.jpg" width="96" alt="Tambor enferrujado, prop low poly de metal"> | **Tambor enferrujado**<br>[`metal_drum_rusty.glb`](models/metal_drum_rusty.glb) | metal | 18 kg | não | sim | 264 | corrida, parque de apoio |
+| <img src="previews/striped_signal_drum.jpg" width="96" alt="Tambor de sinalização, prop low poly de plástico"> | **Tambor de sinalização**<br>[`striped_signal_drum.glb`](models/striped_signal_drum.glb) | plástico | 9,0 kg | não | sim | 216 | corrida, cidade |
+| <img src="previews/plastic_drum.jpg" width="96" alt="Bombona plástica, prop low poly de plástico"> | **Bombona plástica**<br>[`plastic_drum.glb`](models/plastic_drum.glb) | plástico | 12 kg | não | sim | 144 | corrida, parque de apoio |
+| <img src="previews/wooden_box.jpg" width="96" alt="Caixa de madeira, prop low poly de madeira"> | **Caixa de madeira**<br>[`wooden_box.glb`](models/wooden_box.glb) | madeira | 14 kg | sim, 6 pedaços (42 N·s) | sim | 720 | corrida, parque de apoio, cidade |
+| <img src="previews/wooden_crate_large.jpg" width="96" alt="Caixote grande de madeira, prop low poly de madeira"> | **Caixote grande de madeira**<br>[`wooden_crate_large.glb`](models/wooden_crate_large.glb) | madeira | 40 kg | sim, 6 pedaços (120 N·s) | sim | 940 | corrida, parque de apoio |
+| <img src="previews/cardboard_box.jpg" width="96" alt="Caixa de papelão, prop low poly de papelão"> | **Caixa de papelão**<br>[`cardboard_box.glb`](models/cardboard_box.glb) | papelão | 2,0 kg | sim, 4 pedaços (5 N·s) | sim | 68 | corrida, parque de apoio, cidade |
+| <img src="previews/cardboard_box_large.jpg" width="96" alt="Caixa de papelão grande, prop low poly de papelão"> | **Caixa de papelão grande**<br>[`cardboard_box_large.glb`](models/cardboard_box_large.glb) | papelão | 4,0 kg | sim, 4 pedaços (10 N·s) | sim | 68 | corrida, parque de apoio, cidade |
+| <img src="previews/cardboard_box_stack.jpg" width="96" alt="Pilha de caixas de papelão, prop low poly de papelão"> | **Pilha de caixas de papelão**<br>[`cardboard_box_stack.glb`](models/cardboard_box_stack.glb) | papelão | 7,0 kg | sim, 3 pedaços (11 N·s) | sim | 168 | corrida, parque de apoio, cidade |
+| <img src="previews/wooden_pallet.jpg" width="96" alt="Palete de madeira, prop low poly de madeira"> | **Palete de madeira**<br>[`wooden_pallet.glb`](models/wooden_pallet.glb) | madeira | 22 kg | sim, 6 pedaços (77 N·s) | sim | 376 | corrida, parque de apoio, cidade |
+| <img src="previews/pallet_stack.jpg" width="96" alt="Pilha de paletes, prop low poly de madeira"> | **Pilha de paletes**<br>[`pallet_stack.glb`](models/pallet_stack.glb) | madeira | 88 kg | sim, 4 pedaços (176 N·s) | não | 1.408 | corrida, parque de apoio |
+| <img src="previews/bush.jpg" width="96" alt="Arbusto, prop low poly de vegetal"> | **Arbusto**<br>[`bush.glb`](models/bush.glb) | vegetal | 6,0 kg | sim, 4 pedaços (18 N·s) | sim | 60 | corrida, cidade, concessionária |
+| <img src="previews/flowering_bush.jpg" width="96" alt="Arbusto florido, prop low poly de vegetal"> | **Arbusto florido**<br>[`flowering_bush.glb`](models/flowering_bush.glb) | vegetal | 6,0 kg | sim, 4 pedaços (18 N·s) | sim | 200 | corrida, cidade, concessionária |
+| <img src="previews/dry_bush.jpg" width="96" alt="Arbusto seco, prop low poly de vegetal"> | **Arbusto seco**<br>[`dry_bush.glb`](models/dry_bush.glb) | vegetal | 3,0 kg | sim, 4 pedaços (9 N·s) | sim | 132 | corrida |
+| <img src="previews/sapling_leafy.jpg" width="96" alt="Arvoreta folhosa, prop low poly de vegetal"> | **Arvoreta folhosa**<br>[`sapling_leafy.glb`](models/sapling_leafy.glb) | vegetal | 35 kg | sim, 4 pedaços (77 N·s) | sim | 108 | corrida, cidade, concessionária |
+| <img src="previews/sapling_pine.jpg" width="96" alt="Arvoreta pinheiro, prop low poly de vegetal"> | **Arvoreta pinheiro**<br>[`sapling_pine.glb`](models/sapling_pine.glb) | vegetal | 40 kg | sim, 4 pedaços (88 N·s) | sim | 132 | corrida |
+| <img src="previews/sapling_dry.jpg" width="96" alt="Arvoreta seca, prop low poly de vegetal"> | **Arvoreta seca**<br>[`sapling_dry.glb`](models/sapling_dry.glb) | vegetal | 18 kg | sim, 4 pedaços (36 N·s) | sim | 108 | corrida |
+| <img src="previews/staked_seedling.jpg" width="96" alt="Muda com estaca, prop low poly de vegetal"> | **Muda com estaca**<br>[`staked_seedling.glb`](models/staked_seedling.glb) | vegetal | 5,0 kg | sim, 2 pedaços (10 N·s) | sim | 68 | corrida, cidade, concessionária |
+| <img src="previews/palm_tree_small.jpg" width="96" alt="Palmeira pequena, prop low poly de vegetal"> | **Palmeira pequena**<br>[`palm_tree_small.glb`](models/palm_tree_small.glb) | vegetal | 30 kg | sim, 5 pedaços (66 N·s) | sim | 124 | corrida, cidade, concessionária |
+| <img src="previews/cactus.jpg" width="96" alt="Cacto, prop low poly de vegetal"> | **Cacto**<br>[`cactus.glb`](models/cactus.glb) | vegetal | 40 kg | sim, 3 pedaços (100 N·s) | sim | 188 | corrida |
+| <img src="previews/log_small.jpg" width="96" alt="Tora pequena, prop low poly de madeira"> | **Tora pequena**<br>[`log_small.glb`](models/log_small.glb) | madeira | 110 kg | não | não | 80 | corrida |
+| <img src="previews/log_large.jpg" width="96" alt="Tora grande, prop low poly de madeira"> | **Tora grande**<br>[`log_large.glb`](models/log_large.glb) | madeira | 600 kg | não | não | 100 | corrida |
+| <img src="previews/log_pile.jpg" width="96" alt="Pilha de toras, prop low poly de madeira"> | **Pilha de toras**<br>[`log_pile.glb`](models/log_pile.glb) | madeira | 1.200 kg | sim, 6 pedaços (4.800 N·s) | não | 528 | corrida |
+| <img src="previews/tree_stump.jpg" width="96" alt="Toco de árvore, prop low poly de madeira"> | **Toco de árvore**<br>[`tree_stump.glb`](models/tree_stump.glb) | madeira | 220 kg | não | não | 160 | corrida |
+| <img src="previews/rock_small.jpg" width="96" alt="Pedra pequena, prop low poly de pedra"> | **Pedra pequena**<br>[`rock_small.glb`](models/rock_small.glb) | pedra | 45 kg | não | não | 20 | corrida, cidade |
+| <img src="previews/rock_medium.jpg" width="96" alt="Pedra média, prop low poly de pedra"> | **Pedra média**<br>[`rock_medium.glb`](models/rock_medium.glb) | pedra | 320 kg | não | não | 40 | corrida |
+| <img src="previews/stone_slab.jpg" width="96" alt="Laje de pedra, prop low poly de pedra"> | **Laje de pedra**<br>[`stone_slab.glb`](models/stone_slab.glb) | pedra | 500 kg | não | não | 20 | corrida, concessionária |
+| <img src="previews/rock_pile.jpg" width="96" alt="Monte de pedras, prop low poly de pedra"> | **Monte de pedras**<br>[`rock_pile.glb`](models/rock_pile.glb) | pedra | 80 kg | sim, 4 pedaços (160 N·s) | não | 80 | corrida |
+| <img src="previews/milk_churn.jpg" width="96" alt="Latão de leite, prop low poly de metal"> | **Latão de leite**<br>[`milk_churn.glb`](models/milk_churn.glb) | metal | 9,0 kg | não | sim | 164 | corrida, parque de apoio |
+| <img src="previews/marker_flag.jpg" width="96" alt="Bandeira de marcação, prop low poly de plástico"> | **Bandeira de marcação**<br>[`marker_flag.glb`](models/marker_flag.glb) | plástico | 1,2 kg | sim, 2 pedaços (4 N·s) | sim | 28 | corrida |
+| <img src="previews/checkered_flag.jpg" width="96" alt="Bandeira quadriculada, prop low poly de tecido"> | **Bandeira quadriculada**<br>[`checkered_flag.glb`](models/checkered_flag.glb) | tecido | 1,5 kg | sim, 2 pedaços (5 N·s) | sim | 164 | corrida, parque de apoio |
+| <img src="previews/pennant_bunting.jpg" width="96" alt="Fileira de bandeirolas, prop low poly de tecido"> | **Fileira de bandeirolas**<br>[`pennant_bunting.glb`](models/pennant_bunting.glb) | tecido | 3,0 kg | sim, 5 pedaços (8 N·s) | sim | 116 | corrida, parque de apoio, cidade |
+| <img src="previews/countdown_sign_3_bars.jpg" width="96" alt="Placa de contagem (3 faixas), prop low poly de madeira"> | **Placa de contagem (3 faixas)**<br>[`countdown_sign_3_bars.glb`](models/countdown_sign_3_bars.glb) | madeira | 9,0 kg | sim, 2 pedaços (27 N·s) | sim | 124 | corrida |
+| <img src="previews/countdown_sign_2_bars.jpg" width="96" alt="Placa de contagem (2 faixas), prop low poly de madeira"> | **Placa de contagem (2 faixas)**<br>[`countdown_sign_2_bars.glb`](models/countdown_sign_2_bars.glb) | madeira | 9,0 kg | sim, 2 pedaços (27 N·s) | sim | 112 | corrida |
+| <img src="previews/countdown_sign_1_bar.jpg" width="96" alt="Placa de contagem (1 faixa), prop low poly de madeira"> | **Placa de contagem (1 faixa)**<br>[`countdown_sign_1_bar.glb`](models/countdown_sign_1_bar.glb) | madeira | 9,0 kg | sim, 2 pedaços (27 N·s) | sim | 100 | corrida |
+| <img src="previews/scarecrow.jpg" width="96" alt="Espantalho, prop low poly de tecido"> | **Espantalho**<br>[`scarecrow.glb`](models/scarecrow.glb) | tecido | 12 kg | sim, 3 pedaços (30 N·s) | sim | 204 | corrida |
+| <img src="previews/wheelbarrow.jpg" width="96" alt="Carrinho de mão, prop low poly de metal"> | **Carrinho de mão**<br>[`wheelbarrow.glb`](models/wheelbarrow.glb) | metal | 18 kg | não | sim | 256 | corrida, parque de apoio, cidade |
+| <img src="previews/striped_sawhorse.jpg" width="96" alt="Cavalete listrado, prop low poly de madeira"> | **Cavalete listrado**<br>[`striped_sawhorse.glb`](models/striped_sawhorse.glb) | madeira | 10 kg | sim, 3 pedaços (30 N·s) | sim | 172 | corrida, cidade, parque de apoio |
+| <img src="previews/roadworks_sawhorse.jpg" width="96" alt="Cavalete de obra, prop low poly de plástico"> | **Cavalete de obra**<br>[`roadworks_sawhorse.glb`](models/roadworks_sawhorse.glb) | plástico | 7,0 kg | sim, 4 pedaços (21 N·s) | sim | 192 | corrida, cidade |
+| <img src="previews/sandbag.jpg" width="96" alt="Saco de areia, prop low poly de tecido"> | **Saco de areia**<br>[`sandbag.glb`](models/sandbag.glb) | tecido | 25 kg | não | sim | 88 | corrida, parque de apoio |
+| <img src="previews/sandbag_wall.jpg" width="96" alt="Muro de sacos de areia, prop low poly de tecido"> | **Muro de sacos de areia**<br>[`sandbag_wall.glb`](models/sandbag_wall.glb) | tecido | 150 kg | sim, 6 pedaços (300 N·s) | não | 264 | corrida, parque de apoio |
+| <img src="previews/light_tower.jpg" width="96" alt="Torre de iluminação, prop low poly de metal"> | **Torre de iluminação**<br>[`light_tower.glb`](models/light_tower.glb) | metal | 450 kg | não | não | 728 | corrida, parque de apoio |
+| <img src="previews/timing_totem.jpg" width="96" alt="Totem de cronometragem, prop low poly de metal"> | **Totem de cronometragem**<br>[`timing_totem.glb`](models/timing_totem.glb) | metal | 18 kg | sim, 2 pedaços (108 N·s) | sim | 160 | corrida, parque de apoio |
+| <img src="previews/checkpoint_sign.jpg" width="96" alt="Placa de posto de controle, prop low poly de madeira"> | **Placa de posto de controle**<br>[`checkpoint_sign.glb`](models/checkpoint_sign.glb) | madeira | 14 kg | sim, 3 pedaços (42 N·s) | sim | 140 | corrida, parque de apoio |
+| <img src="previews/steel_guard_rail.jpg" width="96" alt="Defensa metálica, prop low poly de metal"> | **Defensa metálica**<br>[`steel_guard_rail.glb`](models/steel_guard_rail.glb) | metal | 600 kg | sim, 3 pedaços (4.200 N·s) | não | 140 | corrida, cidade |
+| <img src="previews/steel_guard_rail_end.jpg" width="96" alt="Ponta de defensa metálica, prop low poly de metal"> | **Ponta de defensa metálica**<br>[`steel_guard_rail_end.glb`](models/steel_guard_rail_end.glb) | metal | 200 kg | sim, 3 pedaços (1.400 N·s) | não | 220 | corrida, cidade |
+| <img src="previews/arrow_board_trailer.jpg" width="96" alt="Carreta com painel de seta luminosa, prop low poly de metal"> | **Carreta com painel de seta luminosa**<br>[`arrow_board_trailer.glb`](models/arrow_board_trailer.glb) | metal | 350 kg | sim, 2 pedaços (2.800 N·s) | não | 350 | corrida, cidade, parque de apoio |
+| <img src="previews/roadworks_detour_sign.jpg" width="96" alt="Placa de desvio de obra, prop low poly de metal"> | **Placa de desvio de obra**<br>[`roadworks_detour_sign.glb`](models/roadworks_detour_sign.glb) | metal | 14 kg | sim, 2 pedaços (140 N·s) | sim | 128 | corrida, cidade |
+| <img src="previews/railroad_crossbuck.jpg" width="96" alt="Cruz de passagem de nível, prop low poly de metal"> | **Cruz de passagem de nível**<br>[`railroad_crossbuck.glb`](models/railroad_crossbuck.glb) | metal | 15 kg | sim, 2 pedaços (150 N·s) | sim | 72 | corrida, cidade |
+| <img src="previews/train_crossing_sign.jpg" width="96" alt="Placa de cruzamento com trem, prop low poly de metal"> | **Placa de cruzamento com trem**<br>[`train_crossing_sign.glb`](models/train_crossing_sign.glb) | metal | 12 kg | sim, 2 pedaços (120 N·s) | sim | 172 | corrida, cidade |
+| <img src="previews/steep_descent_sign.jpg" width="96" alt="Placa de descida íngreme, prop low poly de metal"> | **Placa de descida íngreme**<br>[`steep_descent_sign.glb`](models/steep_descent_sign.glb) | metal | 12 kg | sim, 2 pedaços (120 N·s) | sim | 60 | corrida, cidade |
+| <img src="previews/narrow_road_sign.jpg" width="96" alt="Placa de pista estreita, prop low poly de metal"> | **Placa de pista estreita**<br>[`narrow_road_sign.glb`](models/narrow_road_sign.glb) | metal | 12 kg | sim, 2 pedaços (120 N·s) | sim | 96 | corrida, cidade |
+| <img src="previews/slippery_road_sign.jpg" width="96" alt="Placa de pista escorregadia, prop low poly de metal"> | **Placa de pista escorregadia**<br>[`slippery_road_sign.glb`](models/slippery_road_sign.glb) | metal | 12 kg | sim, 2 pedaços (120 N·s) | sim | 136 | corrida, cidade |
+| <img src="previews/tumbleweed.jpg" width="96" alt="Rolo de capim seco, prop low poly de vegetal"> | **Rolo de capim seco**<br>[`tumbleweed.glb`](models/tumbleweed.glb) | vegetal | 1,5 kg | não | sim | 356 | corrida |
+| <img src="previews/fern_large.jpg" width="96" alt="Samambaia grande, prop low poly de vegetal"> | **Samambaia grande**<br>[`fern_large.glb`](models/fern_large.glb) | vegetal | 5,0 kg | sim, 4 pedaços (15 N·s) | sim | 178 | corrida, cidade, concessionária |
+| <img src="previews/broadleaf_clump.jpg" width="96" alt="Touceira de folhas largas, prop low poly de vegetal"> | **Touceira de folhas largas**<br>[`broadleaf_clump.glb`](models/broadleaf_clump.glb) | vegetal | 8,0 kg | sim, 4 pedaços (24 N·s) | sim | 182 | corrida, cidade, concessionária |
+| <img src="previews/trimmed_hedge.jpg" width="96" alt="Cerca viva aparada, prop low poly de vegetal"> | **Cerca viva aparada**<br>[`trimmed_hedge.glb`](models/trimmed_hedge.glb) | vegetal | 60 kg | sim, 3 pedaços (150 N·s) | não | 244 | corrida, cidade |
+| <img src="previews/telegraph_pole.jpg" width="96" alt="Poste de telégrafo, prop low poly de madeira"> | **Poste de telégrafo**<br>[`telegraph_pole.glb`](models/telegraph_pole.glb) | madeira | 400 kg | não | não | 448 | corrida |
+| <img src="previews/jump_ramp.jpg" width="96" alt="Rampa de salto, prop low poly de madeira"> | **Rampa de salto**<br>[`jump_ramp.glb`](models/jump_ramp.glb) | madeira | 260 kg | sim, 7 pedaços (1.300 N·s) | não | 372 | corrida |
+| <img src="previews/podium_three_step.jpg" width="96" alt="Pódio de três degraus, prop low poly de madeira"> | **Pódio de três degraus**<br>[`podium_three_step.glb`](models/podium_three_step.glb) | madeira | 220 kg | não | não | 440 | corrida, parque de apoio, cidade |
+| <img src="previews/inflatable_start_arch.jpg" width="96" alt="Arco inflável de largada, prop low poly de tecido"> | **Arco inflável de largada**<br>[`inflatable_start_arch.glb`](models/inflatable_start_arch.glb) | tecido | 70 kg | não | não | 472 | corrida, parque de apoio |
+| <img src="previews/timing_table_parasol.jpg" width="96" alt="Mesa de cronometragem com guarda-sol, prop low poly de plástico"> | **Mesa de cronometragem com guarda-sol**<br>[`timing_table_parasol.glb`](models/timing_table_parasol.glb) | plástico | 30 kg | sim, 4 pedaços (180 N·s) | sim | 416 | corrida, parque de apoio |
+| <img src="previews/windsock.jpg" width="96" alt="Biruta no mastro, prop low poly de tecido"> | **Biruta no mastro**<br>[`windsock.glb`](models/windsock.glb) | tecido | 60 kg | não | não | 256 | corrida, parque de apoio |
+| <img src="previews/pa_speaker_tripod.jpg" width="96" alt="Caixa de som no tripé, prop low poly de plástico"> | **Caixa de som no tripé**<br>[`pa_speaker_tripod.glb`](models/pa_speaker_tripod.glb) | plástico | 19 kg | não | sim | 296 | corrida, parque de apoio, cidade |
 
 ## Parque de apoio
 
 Ferramentas, macacos, compressor, gerador, cadeiras, mesas dobráveis, garrafões, caixas térmicas, rodas, peças de carroceria, tendas e estantes do parque de serviço da equipe. 26 props.
 
+![Parque de apoio: 26 props](docs/service-park.jpg)
+
 | Prévia | Prop | Material | Massa | Quebra | Voa | Triângulos | Onde serve |
 |---|---|---|---|---|---|---|---|
-| ![Caixa de ferramentas, prop low poly de metal](previas/caixa_ferramentas.jpg) | **Caixa de ferramentas**<br>`caixa_ferramentas` | metal | 12 kg | não | sim | 136 | parque de apoio, corrida |
-| ![Carrinho de ferramentas, prop low poly de metal](previas/carrinho_ferramentas.jpg) | **Carrinho de ferramentas**<br>`carrinho_ferramentas` | metal | 70 kg | não | não | 372 | parque de apoio |
-| ![Macaco hidráulico, prop low poly de metal](previas/macaco_hidraulico.jpg) | **Macaco hidráulico**<br>`macaco_hidraulico` | metal | 32 kg | não | sim | 256 | parque de apoio |
-| ![Cavalete de mecânico, prop low poly de metal](previas/cavalete_mecanico.jpg) | **Cavalete de mecânico**<br>`cavalete_mecanico` | metal | 6,0 kg | não | sim | 84 | parque de apoio |
-| ![Compressor de ar, prop low poly de metal](previas/compressor.jpg) | **Compressor de ar**<br>`compressor` | metal | 45 kg | não | não | 376 | parque de apoio, cidade |
-| ![Gerador portátil, prop low poly de metal](previas/gerador.jpg) | **Gerador portátil**<br>`gerador` | metal | 85 kg | não | não | 252 | parque de apoio, corrida |
-| ![Cadeira dobrável, prop low poly de metal](previas/cadeira_dobravel.jpg) | **Cadeira dobrável**<br>`cadeira_dobravel` | metal | 4,0 kg | não | sim | 88 | parque de apoio, corrida, cidade |
-| ![Cadeira de plástico, prop low poly de plástico](previas/cadeira_plastico.jpg) | **Cadeira de plástico**<br>`cadeira_plastico` | plástico | 3,0 kg | não | sim | 204 | parque de apoio, cidade, corrida |
-| ![Mesa dobrável, prop low poly de plástico](previas/mesa_dobravel.jpg) | **Mesa dobrável**<br>`mesa_dobravel` | plástico | 14 kg | não | sim | 156 | parque de apoio, corrida, cidade |
-| ![Garrafão de água, prop low poly de plástico](previas/garrafao_agua.jpg) | **Garrafão de água**<br>`garrafao_agua` | plástico | 20 kg | não | sim | 204 | parque de apoio, cidade, concessionária |
-| ![Galão de combustível, prop low poly de metal](previas/galao_combustivel.jpg) | **Galão de combustível**<br>`galao_combustivel` | metal | 5,0 kg | não | sim | 100 | parque de apoio, corrida |
-| ![Caixa térmica, prop low poly de plástico](previas/caixa_termica.jpg) | **Caixa térmica**<br>`caixa_termica` | plástico | 7,0 kg | não | sim | 112 | parque de apoio, cidade, corrida |
-| ![Roda de rali, prop low poly de borracha](previas/roda_rali.jpg) | **Roda de rali**<br>`roda_rali` | borracha | 18 kg | não | sim | 192 | parque de apoio, concessionária, corrida |
-| ![Pilha de rodas, prop low poly de borracha](previas/rodas_pilha.jpg) | **Pilha de rodas**<br>`rodas_pilha` | borracha | 72 kg | sim, 4 pedaços (216 N·s) | não | 768 | parque de apoio, corrida |
-| ![Para-choque reserva, prop low poly de plástico](previas/para_choque.jpg) | **Para-choque reserva**<br>`para_choque` | plástico | 6,0 kg | não | sim | 392 | parque de apoio |
-| ![Capô reserva, prop low poly de metal](previas/capo_reserva.jpg) | **Capô reserva**<br>`capo_reserva` | metal | 12 kg | não | sim | 112 | parque de apoio |
-| ![Tenda dobrável, prop low poly de tecido](previas/tenda_dobravel.jpg) | **Tenda dobrável**<br>`tenda_dobravel` | tecido | 30 kg | sim, 5 pedaços (180 N·s) | sim | 72 | parque de apoio, corrida, cidade |
-| ![Extintor, prop low poly de metal](previas/extintor.jpg) | **Extintor**<br>`extintor` | metal | 9,0 kg | não | sim | 108 | parque de apoio, concessionária, cidade |
-| ![Balde, prop low poly de plástico](previas/balde.jpg) | **Balde**<br>`balde` | plástico | 1,0 kg | não | sim | 112 | parque de apoio, cidade, corrida |
-| ![Bancada de trabalho, prop low poly de madeira](previas/bancada_trabalho.jpg) | **Bancada de trabalho**<br>`bancada_trabalho` | madeira | 45 kg | não | não | 192 | parque de apoio |
-| ![Estante de peças, prop low poly de metal](previas/estante_pecas.jpg) | **Estante de peças**<br>`estante_pecas` | metal | 40 kg | não | sim | 316 | parque de apoio |
-| ![Caixa plástica de peças, prop low poly de plástico](previas/caixa_pecas.jpg) | **Caixa plástica de peças**<br>`caixa_pecas` | plástico | 3,0 kg | não | sim | 92 | parque de apoio, cidade |
-| ![Mangueira enrolada, prop low poly de plástico](previas/mangueira_enrolada.jpg) | **Mangueira enrolada**<br>`mangueira_enrolada` | plástico | 8,0 kg | não | sim | 184 | parque de apoio, cidade |
-| ![Bandeira vela, prop low poly de tecido](previas/bandeira_vela.jpg) | **Bandeira vela**<br>`bandeira_vela` | tecido | 3,0 kg | não | sim | 120 | parque de apoio, concessionária, corrida |
-| ![Painel do parque de apoio, prop low poly de madeira](previas/placa_parque.jpg) | **Painel do parque de apoio**<br>`placa_parque` | madeira | 16 kg | sim, 4 pedaços (48 N·s) | sim | 116 | parque de apoio, corrida |
-| ![Rack de pneus, prop low poly de metal](previas/rack_pneus.jpg) | **Rack de pneus**<br>`rack_pneus` | metal | 60 kg | não | não | 624 | parque de apoio, concessionária |
+| <img src="previews/toolbox.jpg" width="96" alt="Caixa de ferramentas, prop low poly de metal"> | **Caixa de ferramentas**<br>[`toolbox.glb`](models/toolbox.glb) | metal | 12 kg | não | sim | 136 | parque de apoio, corrida |
+| <img src="previews/tool_cart.jpg" width="96" alt="Carrinho de ferramentas, prop low poly de metal"> | **Carrinho de ferramentas**<br>[`tool_cart.glb`](models/tool_cart.glb) | metal | 70 kg | não | não | 372 | parque de apoio |
+| <img src="previews/hydraulic_floor_jack.jpg" width="96" alt="Macaco hidráulico, prop low poly de metal"> | **Macaco hidráulico**<br>[`hydraulic_floor_jack.glb`](models/hydraulic_floor_jack.glb) | metal | 32 kg | não | sim | 256 | parque de apoio |
+| <img src="previews/jack_stand.jpg" width="96" alt="Cavalete de mecânico, prop low poly de metal"> | **Cavalete de mecânico**<br>[`jack_stand.glb`](models/jack_stand.glb) | metal | 6,0 kg | não | sim | 84 | parque de apoio |
+| <img src="previews/air_compressor.jpg" width="96" alt="Compressor de ar, prop low poly de metal"> | **Compressor de ar**<br>[`air_compressor.glb`](models/air_compressor.glb) | metal | 45 kg | não | não | 376 | parque de apoio, cidade |
+| <img src="previews/portable_generator.jpg" width="96" alt="Gerador portátil, prop low poly de metal"> | **Gerador portátil**<br>[`portable_generator.glb`](models/portable_generator.glb) | metal | 85 kg | não | não | 252 | parque de apoio, corrida |
+| <img src="previews/folding_chair.jpg" width="96" alt="Cadeira dobrável, prop low poly de metal"> | **Cadeira dobrável**<br>[`folding_chair.glb`](models/folding_chair.glb) | metal | 4,0 kg | não | sim | 88 | parque de apoio, corrida, cidade |
+| <img src="previews/plastic_chair.jpg" width="96" alt="Cadeira de plástico, prop low poly de plástico"> | **Cadeira de plástico**<br>[`plastic_chair.glb`](models/plastic_chair.glb) | plástico | 3,0 kg | não | sim | 204 | parque de apoio, cidade, corrida |
+| <img src="previews/folding_table.jpg" width="96" alt="Mesa dobrável, prop low poly de plástico"> | **Mesa dobrável**<br>[`folding_table.glb`](models/folding_table.glb) | plástico | 14 kg | não | sim | 156 | parque de apoio, corrida, cidade |
+| <img src="previews/water_jug.jpg" width="96" alt="Garrafão de água, prop low poly de plástico"> | **Garrafão de água**<br>[`water_jug.glb`](models/water_jug.glb) | plástico | 20 kg | não | sim | 204 | parque de apoio, cidade, concessionária |
+| <img src="previews/fuel_can.jpg" width="96" alt="Galão de combustível, prop low poly de metal"> | **Galão de combustível**<br>[`fuel_can.glb`](models/fuel_can.glb) | metal | 5,0 kg | não | sim | 100 | parque de apoio, corrida |
+| <img src="previews/cooler_box.jpg" width="96" alt="Caixa térmica, prop low poly de plástico"> | **Caixa térmica**<br>[`cooler_box.glb`](models/cooler_box.glb) | plástico | 7,0 kg | não | sim | 112 | parque de apoio, cidade, corrida |
+| <img src="previews/rally_wheel.jpg" width="96" alt="Roda de rali, prop low poly de borracha"> | **Roda de rali**<br>[`rally_wheel.glb`](models/rally_wheel.glb) | borracha | 18 kg | não | sim | 192 | parque de apoio, concessionária, corrida |
+| <img src="previews/wheel_stack.jpg" width="96" alt="Pilha de rodas, prop low poly de borracha"> | **Pilha de rodas**<br>[`wheel_stack.glb`](models/wheel_stack.glb) | borracha | 72 kg | sim, 4 pedaços (216 N·s) | não | 768 | parque de apoio, corrida |
+| <img src="previews/spare_bumper.jpg" width="96" alt="Para-choque reserva, prop low poly de plástico"> | **Para-choque reserva**<br>[`spare_bumper.glb`](models/spare_bumper.glb) | plástico | 6,0 kg | não | sim | 392 | parque de apoio |
+| <img src="previews/spare_hood.jpg" width="96" alt="Capô reserva, prop low poly de metal"> | **Capô reserva**<br>[`spare_hood.glb`](models/spare_hood.glb) | metal | 12 kg | não | sim | 112 | parque de apoio |
+| <img src="previews/folding_canopy_tent.jpg" width="96" alt="Tenda dobrável, prop low poly de tecido"> | **Tenda dobrável**<br>[`folding_canopy_tent.glb`](models/folding_canopy_tent.glb) | tecido | 30 kg | sim, 5 pedaços (180 N·s) | sim | 72 | parque de apoio, corrida, cidade |
+| <img src="previews/fire_extinguisher.jpg" width="96" alt="Extintor, prop low poly de metal"> | **Extintor**<br>[`fire_extinguisher.glb`](models/fire_extinguisher.glb) | metal | 9,0 kg | não | sim | 108 | parque de apoio, concessionária, cidade |
+| <img src="previews/bucket.jpg" width="96" alt="Balde, prop low poly de plástico"> | **Balde**<br>[`bucket.glb`](models/bucket.glb) | plástico | 1,0 kg | não | sim | 112 | parque de apoio, cidade, corrida |
+| <img src="previews/workbench.jpg" width="96" alt="Bancada de trabalho, prop low poly de madeira"> | **Bancada de trabalho**<br>[`workbench.glb`](models/workbench.glb) | madeira | 45 kg | não | não | 192 | parque de apoio |
+| <img src="previews/parts_shelf.jpg" width="96" alt="Estante de peças, prop low poly de metal"> | **Estante de peças**<br>[`parts_shelf.glb`](models/parts_shelf.glb) | metal | 40 kg | não | sim | 316 | parque de apoio |
+| <img src="previews/plastic_parts_bin.jpg" width="96" alt="Caixa plástica de peças, prop low poly de plástico"> | **Caixa plástica de peças**<br>[`plastic_parts_bin.glb`](models/plastic_parts_bin.glb) | plástico | 3,0 kg | não | sim | 92 | parque de apoio, cidade |
+| <img src="previews/coiled_hose.jpg" width="96" alt="Mangueira enrolada, prop low poly de plástico"> | **Mangueira enrolada**<br>[`coiled_hose.glb`](models/coiled_hose.glb) | plástico | 8,0 kg | não | sim | 184 | parque de apoio, cidade |
+| <img src="previews/feather_flag.jpg" width="96" alt="Bandeira vela, prop low poly de tecido"> | **Bandeira vela**<br>[`feather_flag.glb`](models/feather_flag.glb) | tecido | 3,0 kg | não | sim | 120 | parque de apoio, concessionária, corrida |
+| <img src="previews/service_park_board.jpg" width="96" alt="Painel do parque de apoio, prop low poly de madeira"> | **Painel do parque de apoio**<br>[`service_park_board.glb`](models/service_park_board.glb) | madeira | 16 kg | sim, 4 pedaços (48 N·s) | sim | 116 | parque de apoio, corrida |
+| <img src="previews/tire_rack.jpg" width="96" alt="Rack de pneus, prop low poly de metal"> | **Rack de pneus**<br>[`tire_rack.glb`](models/tire_rack.glb) | metal | 60 kg | não | não | 624 | parque de apoio, concessionária |
 
 ## Concessionária
 
 Vasos, sofás, poltronas, balcões, totens, expositores de rodas e pneus, plataforma giratória e móveis de escritório para a loja de carros. 17 props.
 
+![Concessionária: 17 props](docs/car-dealership.jpg)
+
 | Prévia | Prop | Material | Massa | Quebra | Voa | Triângulos | Onde serve |
 |---|---|---|---|---|---|---|---|
-| ![Vaso com planta, prop low poly de concreto](previas/vaso_planta.jpg) | **Vaso com planta**<br>`vaso_planta` | concreto | 25 kg | não | sim | 100 | concessionária, cidade |
-| ![Vaso alto com capim, prop low poly de concreto](previas/vaso_alto.jpg) | **Vaso alto com capim**<br>`vaso_alto` | concreto | 40 kg | não | sim | 120 | concessionária, cidade |
-| ![Palmeira em vaso, prop low poly de vegetal](previas/palmeira_vaso.jpg) | **Palmeira em vaso**<br>`palmeira_vaso` | vegetal | 30 kg | não | sim | 80 | concessionária |
-| ![Sofá de dois lugares, prop low poly de tecido](previas/sofa.jpg) | **Sofá de dois lugares**<br>`sofa` | tecido | 45 kg | não | não | 344 | concessionária |
-| ![Poltrona, prop low poly de tecido](previas/poltrona.jpg) | **Poltrona**<br>`poltrona` | tecido | 25 kg | não | sim | 220 | concessionária |
-| ![Mesa de centro de vidro, prop low poly de vidro](previas/mesa_centro_vidro.jpg) | **Mesa de centro de vidro**<br>`mesa_centro_vidro` | vidro | 25 kg | sim, 4 pedaços (50 N·s) | sim | 72 | concessionária |
-| ![Balcão de recepção, prop low poly de madeira](previas/balcao_recepcao.jpg) | **Balcão de recepção**<br>`balcao_recepcao` | madeira | 140 kg | não | não | 136 | concessionária |
-| ![Totem informativo, prop low poly de metal](previas/totem_informativo.jpg) | **Totem informativo**<br>`totem_informativo` | metal | 40 kg | não | sim | 124 | concessionária, cidade |
-| ![Expositor de rodas, prop low poly de metal](previas/expositor_rodas.jpg) | **Expositor de rodas**<br>`expositor_rodas` | metal | 35 kg | não | sim | 664 | concessionária, parque de apoio |
-| ![Torre de pneus, prop low poly de borracha](previas/expositor_pneus.jpg) | **Torre de pneus**<br>`expositor_pneus` | borracha | 60 kg | não | não | 672 | concessionária, parque de apoio |
-| ![Cadeira de escritório, prop low poly de plástico](previas/cadeira_escritorio.jpg) | **Cadeira de escritório**<br>`cadeira_escritorio` | plástico | 12 kg | não | sim | 292 | concessionária |
-| ![Mesa de vendedor, prop low poly de madeira](previas/mesa_vendedor.jpg) | **Mesa de vendedor**<br>`mesa_vendedor` | madeira | 50 kg | não | não | 116 | concessionária |
-| ![Banqueta alta, prop low poly de metal](previas/banqueta.jpg) | **Banqueta alta**<br>`banqueta` | metal | 5,0 kg | não | sim | 124 | concessionária, cidade |
-| ![Luminária de chão, prop low poly de metal](previas/luminaria_chao.jpg) | **Luminária de chão**<br>`luminaria_chao` | metal | 6,0 kg | não | sim | 140 | concessionária |
-| ![Divisória de vidro, prop low poly de vidro](previas/divisoria_vidro.jpg) | **Divisória de vidro**<br>`divisoria_vidro` | vidro | 30 kg | sim, 6 pedaços (60 N·s) | sim | 60 | concessionária, cidade |
-| ![Plataforma giratória, prop low poly de metal](previas/plataforma_giratoria.jpg) | **Plataforma giratória**<br>`plataforma_giratoria` | metal | 400 kg | não | não | 336 | concessionária |
-| ![Pedestal com cordão, prop low poly de metal](previas/pedestal_corda.jpg) | **Pedestal com cordão**<br>`pedestal_corda` | metal | 9,0 kg | sim, 3 pedaços (36 N·s) | sim | 328 | concessionária |
+| <img src="previews/potted_plant.jpg" width="96" alt="Vaso com planta, prop low poly de concreto"> | **Vaso com planta**<br>[`potted_plant.glb`](models/potted_plant.glb) | concreto | 25 kg | não | sim | 100 | concessionária, cidade |
+| <img src="previews/tall_planter_grass.jpg" width="96" alt="Vaso alto com capim, prop low poly de concreto"> | **Vaso alto com capim**<br>[`tall_planter_grass.glb`](models/tall_planter_grass.glb) | concreto | 40 kg | não | sim | 120 | concessionária, cidade |
+| <img src="previews/potted_palm.jpg" width="96" alt="Palmeira em vaso, prop low poly de vegetal"> | **Palmeira em vaso**<br>[`potted_palm.glb`](models/potted_palm.glb) | vegetal | 30 kg | não | sim | 80 | concessionária |
+| <img src="previews/sofa_two_seat.jpg" width="96" alt="Sofá de dois lugares, prop low poly de tecido"> | **Sofá de dois lugares**<br>[`sofa_two_seat.glb`](models/sofa_two_seat.glb) | tecido | 45 kg | não | não | 344 | concessionária |
+| <img src="previews/armchair.jpg" width="96" alt="Poltrona, prop low poly de tecido"> | **Poltrona**<br>[`armchair.glb`](models/armchair.glb) | tecido | 25 kg | não | sim | 220 | concessionária |
+| <img src="previews/glass_coffee_table.jpg" width="96" alt="Mesa de centro de vidro, prop low poly de vidro"> | **Mesa de centro de vidro**<br>[`glass_coffee_table.glb`](models/glass_coffee_table.glb) | vidro | 25 kg | sim, 4 pedaços (50 N·s) | sim | 72 | concessionária |
+| <img src="previews/reception_desk.jpg" width="96" alt="Balcão de recepção, prop low poly de madeira"> | **Balcão de recepção**<br>[`reception_desk.glb`](models/reception_desk.glb) | madeira | 140 kg | não | não | 136 | concessionária |
+| <img src="previews/information_totem.jpg" width="96" alt="Totem informativo, prop low poly de metal"> | **Totem informativo**<br>[`information_totem.glb`](models/information_totem.glb) | metal | 40 kg | não | sim | 124 | concessionária, cidade |
+| <img src="previews/wheel_display_stand.jpg" width="96" alt="Expositor de rodas, prop low poly de metal"> | **Expositor de rodas**<br>[`wheel_display_stand.glb`](models/wheel_display_stand.glb) | metal | 35 kg | não | sim | 664 | concessionária, parque de apoio |
+| <img src="previews/tire_display_tower.jpg" width="96" alt="Torre de pneus, prop low poly de borracha"> | **Torre de pneus**<br>[`tire_display_tower.glb`](models/tire_display_tower.glb) | borracha | 60 kg | não | não | 672 | concessionária, parque de apoio |
+| <img src="previews/office_chair.jpg" width="96" alt="Cadeira de escritório, prop low poly de plástico"> | **Cadeira de escritório**<br>[`office_chair.glb`](models/office_chair.glb) | plástico | 12 kg | não | sim | 292 | concessionária |
+| <img src="previews/sales_desk.jpg" width="96" alt="Mesa de vendedor, prop low poly de madeira"> | **Mesa de vendedor**<br>[`sales_desk.glb`](models/sales_desk.glb) | madeira | 50 kg | não | não | 116 | concessionária |
+| <img src="previews/bar_stool.jpg" width="96" alt="Banqueta alta, prop low poly de metal"> | **Banqueta alta**<br>[`bar_stool.glb`](models/bar_stool.glb) | metal | 5,0 kg | não | sim | 124 | concessionária, cidade |
+| <img src="previews/floor_lamp.jpg" width="96" alt="Luminária de chão, prop low poly de metal"> | **Luminária de chão**<br>[`floor_lamp.glb`](models/floor_lamp.glb) | metal | 6,0 kg | não | sim | 140 | concessionária |
+| <img src="previews/glass_partition.jpg" width="96" alt="Divisória de vidro, prop low poly de vidro"> | **Divisória de vidro**<br>[`glass_partition.glb`](models/glass_partition.glb) | vidro | 30 kg | sim, 6 pedaços (60 N·s) | sim | 60 | concessionária, cidade |
+| <img src="previews/car_turntable.jpg" width="96" alt="Plataforma giratória, prop low poly de metal"> | **Plataforma giratória**<br>[`car_turntable.glb`](models/car_turntable.glb) | metal | 400 kg | não | não | 336 | concessionária |
+| <img src="previews/rope_stanchion.jpg" width="96" alt="Pedestal com cordão, prop low poly de metal"> | **Pedestal com cordão**<br>[`rope_stanchion.glb`](models/rope_stanchion.glb) | metal | 9,0 kg | sim, 3 pedaços (36 N·s) | sim | 328 | concessionária |
 
 ## Cidade e vila
 
 Bancos, postes, lixeiras, hidrantes, bancas, placas de trânsito sem texto, ponto de ônibus, semáforo e o que mais enfeita a rua de uma cidade, mais a vila do interior: carrinho de pipoca, poço com sarilho, carro de boi e varal de roupas. 28 props.
 
+![Cidade e vila: 28 props](docs/town-and-village.jpg)
+
 | Prévia | Prop | Material | Massa | Quebra | Voa | Triângulos | Onde serve |
 |---|---|---|---|---|---|---|---|
-| ![Banco de praça, prop low poly de madeira](previas/banco_praca.jpg) | **Banco de praça**<br>`banco_praca` | madeira | 40 kg | sim, 6 pedaços (160 N·s) | sim | 328 | cidade, concessionária, parque de apoio |
-| ![Poste de luz, prop low poly de metal](previas/poste_luz.jpg) | **Poste de luz**<br>`poste_luz` | metal | 220 kg | não | não | 144 | cidade, concessionária |
-| ![Lixeira de rua, prop low poly de metal](previas/lixeira.jpg) | **Lixeira de rua**<br>`lixeira` | metal | 15 kg | não | sim | 222 | cidade, concessionária, parque de apoio |
-| ![Contêiner de lixo com rodas, prop low poly de plástico](previas/lixeira_container.jpg) | **Contêiner de lixo com rodas**<br>`lixeira_container` | plástico | 14 kg | não | sim | 136 | cidade, parque de apoio |
-| ![Hidrante, prop low poly de metal](previas/hidrante.jpg) | **Hidrante**<br>`hidrante` | metal | 90 kg | não | não | 268 | cidade |
-| ![Banca de revistas, prop low poly de metal](previas/banca_jornal.jpg) | **Banca de revistas**<br>`banca_jornal` | metal | 380 kg | não | não | 400 | cidade |
-| ![Placa octogonal de parada, prop low poly de metal](previas/placa_pare.jpg) | **Placa octogonal de parada**<br>`placa_pare` | metal | 10 kg | sim, 2 pedaços (100 N·s) | sim | 92 | cidade, corrida |
-| ![Placa de direção, prop low poly de metal](previas/placa_seta.jpg) | **Placa de direção**<br>`placa_seta` | metal | 10 kg | sim, 2 pedaços (100 N·s) | sim | 60 | cidade, corrida |
-| ![Placa circular de proibição, prop low poly de metal](previas/placa_proibido.jpg) | **Placa circular de proibição**<br>`placa_proibido` | metal | 10 kg | sim, 2 pedaços (100 N·s) | sim | 148 | cidade |
-| ![Semáforo, prop low poly de metal](previas/semaforo.jpg) | **Semáforo**<br>`semaforo` | metal | 130 kg | não | não | 256 | cidade |
-| ![Pilarete, prop low poly de concreto](previas/pilarete.jpg) | **Pilarete**<br>`pilarete` | concreto | 60 kg | não | não | 80 | cidade, concessionária |
-| ![Floreira de concreto, prop low poly de concreto](previas/floreira_concreto.jpg) | **Floreira de concreto**<br>`floreira_concreto` | concreto | 420 kg | não | não | 116 | cidade, concessionária |
-| ![Caixa de correio, prop low poly de metal](previas/caixa_correio.jpg) | **Caixa de correio**<br>`caixa_correio` | metal | 15 kg | sim, 2 pedaços (120 N·s) | sim | 120 | cidade |
-| ![Abrigo de ponto, prop low poly de metal](previas/ponto_onibus.jpg) | **Abrigo de ponto**<br>`ponto_onibus` | metal | 320 kg | não | não | 152 | cidade |
-| ![Bicicletário, prop low poly de metal](previas/bicicletario.jpg) | **Bicicletário**<br>`bicicletario` | metal | 30 kg | não | sim | 252 | cidade, concessionária |
-| ![Grade de obra, prop low poly de metal](previas/grade_obra.jpg) | **Grade de obra**<br>`grade_obra` | metal | 18 kg | não | sim | 316 | cidade, parque de apoio, corrida |
-| ![Cabine de telefone, prop low poly de plástico](previas/orelhao.jpg) | **Cabine de telefone**<br>`orelhao` | plástico | 50 kg | não | não | 224 | cidade |
-| ![Carrinho de compras, prop low poly de metal](previas/carrinho_compras.jpg) | **Carrinho de compras**<br>`carrinho_compras` | metal | 14 kg | não | sim | 324 | cidade |
-| ![Parquímetro, prop low poly de metal](previas/parquimetro.jpg) | **Parquímetro**<br>`parquimetro` | metal | 25 kg | não | sim | 92 | cidade |
-| ![Caixote de feira com frutas, prop low poly de madeira](previas/caixote_feira.jpg) | **Caixote de feira com frutas**<br>`caixote_feira` | madeira | 9,0 kg | sim, 5 pedaços (27 N·s) | sim | 652 | cidade, corrida |
-| ![Barril de madeira, prop low poly de madeira](previas/barril_madeira.jpg) | **Barril de madeira**<br>`barril_madeira` | madeira | 50 kg | sim, 4 pedaços (250 N·s) | não | 216 | cidade, corrida, parque de apoio |
-| ![Engradado de garrafas, prop low poly de vidro](previas/engradado_garrafas.jpg) | **Engradado de garrafas**<br>`engradado_garrafas` | vidro | 14 kg | sim, 4 pedaços (42 N·s) | sim | 620 | cidade, parque de apoio |
-| ![Painel de vidro no cavalete, prop low poly de vidro](previas/painel_vidro.jpg) | **Painel de vidro no cavalete**<br>`painel_vidro` | vidro | 22 kg | sim, 4 pedaços (44 N·s) | sim | 88 | cidade, parque de apoio |
-| ![Vaso de cerâmica, prop low poly de concreto](previas/vaso_ceramica.jpg) | **Vaso de cerâmica**<br>`vaso_ceramica` | concreto | 18 kg | sim, 4 pedaços (54 N·s) | sim | 120 | cidade, concessionária |
-| ![Carrinho de pipoca, prop low poly de metal](previas/carrinho_pipoca.jpg) | **Carrinho de pipoca**<br>`carrinho_pipoca` | metal | 85 kg | não | não | 1.076 | cidade, parque de apoio |
-| ![Poço com sarilho, prop low poly de pedra](previas/poco_sarilho.jpg) | **Poço com sarilho**<br>`poco_sarilho` | pedra | 950 kg | não | não | 700 | cidade |
-| ![Carro de boi, prop low poly de madeira](previas/carro_de_boi.jpg) | **Carro de boi**<br>`carro_de_boi` | madeira | 450 kg | sim, 4 pedaços (2.250 N·s) | não | 864 | cidade, corrida |
-| ![Varal de roupas, prop low poly de tecido](previas/varal_roupas.jpg) | **Varal de roupas**<br>`varal_roupas` | tecido | 14 kg | sim, 6 pedaços (42 N·s) | sim | 464 | cidade |
+| <img src="previews/park_bench.jpg" width="96" alt="Banco de praça, prop low poly de madeira"> | **Banco de praça**<br>[`park_bench.glb`](models/park_bench.glb) | madeira | 40 kg | sim, 6 pedaços (160 N·s) | sim | 328 | cidade, concessionária, parque de apoio |
+| <img src="previews/street_lamp.jpg" width="96" alt="Poste de luz, prop low poly de metal"> | **Poste de luz**<br>[`street_lamp.glb`](models/street_lamp.glb) | metal | 220 kg | não | não | 144 | cidade, concessionária |
+| <img src="previews/street_trash_bin.jpg" width="96" alt="Lixeira de rua, prop low poly de metal"> | **Lixeira de rua**<br>[`street_trash_bin.glb`](models/street_trash_bin.glb) | metal | 15 kg | não | sim | 222 | cidade, concessionária, parque de apoio |
+| <img src="previews/wheeled_trash_container.jpg" width="96" alt="Contêiner de lixo com rodas, prop low poly de plástico"> | **Contêiner de lixo com rodas**<br>[`wheeled_trash_container.glb`](models/wheeled_trash_container.glb) | plástico | 14 kg | não | sim | 136 | cidade, parque de apoio |
+| <img src="previews/fire_hydrant.jpg" width="96" alt="Hidrante, prop low poly de metal"> | **Hidrante**<br>[`fire_hydrant.glb`](models/fire_hydrant.glb) | metal | 90 kg | não | não | 268 | cidade |
+| <img src="previews/magazine_stand.jpg" width="96" alt="Banca de revistas, prop low poly de metal"> | **Banca de revistas**<br>[`magazine_stand.glb`](models/magazine_stand.glb) | metal | 380 kg | não | não | 400 | cidade |
+| <img src="previews/octagonal_stop_sign.jpg" width="96" alt="Placa octogonal de parada, prop low poly de metal"> | **Placa octogonal de parada**<br>[`octagonal_stop_sign.glb`](models/octagonal_stop_sign.glb) | metal | 10 kg | sim, 2 pedaços (100 N·s) | sim | 92 | cidade, corrida |
+| <img src="previews/direction_arrow_sign.jpg" width="96" alt="Placa de direção, prop low poly de metal"> | **Placa de direção**<br>[`direction_arrow_sign.glb`](models/direction_arrow_sign.glb) | metal | 10 kg | sim, 2 pedaços (100 N·s) | sim | 60 | cidade, corrida |
+| <img src="previews/round_prohibition_sign.jpg" width="96" alt="Placa circular de proibição, prop low poly de metal"> | **Placa circular de proibição**<br>[`round_prohibition_sign.glb`](models/round_prohibition_sign.glb) | metal | 10 kg | sim, 2 pedaços (100 N·s) | sim | 148 | cidade |
+| <img src="previews/traffic_light.jpg" width="96" alt="Semáforo, prop low poly de metal"> | **Semáforo**<br>[`traffic_light.glb`](models/traffic_light.glb) | metal | 130 kg | não | não | 256 | cidade |
+| <img src="previews/bollard.jpg" width="96" alt="Pilarete, prop low poly de concreto"> | **Pilarete**<br>[`bollard.glb`](models/bollard.glb) | concreto | 60 kg | não | não | 80 | cidade, concessionária |
+| <img src="previews/concrete_planter.jpg" width="96" alt="Floreira de concreto, prop low poly de concreto"> | **Floreira de concreto**<br>[`concrete_planter.glb`](models/concrete_planter.glb) | concreto | 420 kg | não | não | 116 | cidade, concessionária |
+| <img src="previews/mailbox.jpg" width="96" alt="Caixa de correio, prop low poly de metal"> | **Caixa de correio**<br>[`mailbox.glb`](models/mailbox.glb) | metal | 15 kg | sim, 2 pedaços (120 N·s) | sim | 120 | cidade |
+| <img src="previews/bus_shelter.jpg" width="96" alt="Abrigo de ponto, prop low poly de metal"> | **Abrigo de ponto**<br>[`bus_shelter.glb`](models/bus_shelter.glb) | metal | 320 kg | não | não | 152 | cidade |
+| <img src="previews/bike_rack.jpg" width="96" alt="Bicicletário, prop low poly de metal"> | **Bicicletário**<br>[`bike_rack.glb`](models/bike_rack.glb) | metal | 30 kg | não | sim | 252 | cidade, concessionária |
+| <img src="previews/construction_fence_panel.jpg" width="96" alt="Grade de obra, prop low poly de metal"> | **Grade de obra**<br>[`construction_fence_panel.glb`](models/construction_fence_panel.glb) | metal | 18 kg | não | sim | 316 | cidade, parque de apoio, corrida |
+| <img src="previews/phone_booth.jpg" width="96" alt="Cabine de telefone, prop low poly de plástico"> | **Cabine de telefone**<br>[`phone_booth.glb`](models/phone_booth.glb) | plástico | 50 kg | não | não | 224 | cidade |
+| <img src="previews/shopping_cart.jpg" width="96" alt="Carrinho de compras, prop low poly de metal"> | **Carrinho de compras**<br>[`shopping_cart.glb`](models/shopping_cart.glb) | metal | 14 kg | não | sim | 324 | cidade |
+| <img src="previews/parking_meter.jpg" width="96" alt="Parquímetro, prop low poly de metal"> | **Parquímetro**<br>[`parking_meter.glb`](models/parking_meter.glb) | metal | 25 kg | não | sim | 92 | cidade |
+| <img src="previews/market_crate_fruit.jpg" width="96" alt="Caixote de feira com frutas, prop low poly de madeira"> | **Caixote de feira com frutas**<br>[`market_crate_fruit.glb`](models/market_crate_fruit.glb) | madeira | 9,0 kg | sim, 5 pedaços (27 N·s) | sim | 652 | cidade, corrida |
+| <img src="previews/wooden_barrel.jpg" width="96" alt="Barril de madeira, prop low poly de madeira"> | **Barril de madeira**<br>[`wooden_barrel.glb`](models/wooden_barrel.glb) | madeira | 50 kg | sim, 4 pedaços (250 N·s) | não | 216 | cidade, corrida, parque de apoio |
+| <img src="previews/bottle_crate.jpg" width="96" alt="Engradado de garrafas, prop low poly de vidro"> | **Engradado de garrafas**<br>[`bottle_crate.glb`](models/bottle_crate.glb) | vidro | 14 kg | sim, 4 pedaços (42 N·s) | sim | 620 | cidade, parque de apoio |
+| <img src="previews/glass_panel_stand.jpg" width="96" alt="Painel de vidro no cavalete, prop low poly de vidro"> | **Painel de vidro no cavalete**<br>[`glass_panel_stand.glb`](models/glass_panel_stand.glb) | vidro | 22 kg | sim, 4 pedaços (44 N·s) | sim | 88 | cidade, parque de apoio |
+| <img src="previews/ceramic_pot.jpg" width="96" alt="Vaso de cerâmica, prop low poly de concreto"> | **Vaso de cerâmica**<br>[`ceramic_pot.glb`](models/ceramic_pot.glb) | concreto | 18 kg | sim, 4 pedaços (54 N·s) | sim | 120 | cidade, concessionária |
+| <img src="previews/popcorn_cart.jpg" width="96" alt="Carrinho de pipoca, prop low poly de metal"> | **Carrinho de pipoca**<br>[`popcorn_cart.glb`](models/popcorn_cart.glb) | metal | 85 kg | não | não | 1.076 | cidade, parque de apoio |
+| <img src="previews/village_well_windlass.jpg" width="96" alt="Poço com sarilho, prop low poly de pedra"> | **Poço com sarilho**<br>[`village_well_windlass.glb`](models/village_well_windlass.glb) | pedra | 950 kg | não | não | 700 | cidade |
+| <img src="previews/ox_cart.jpg" width="96" alt="Carro de boi, prop low poly de madeira"> | **Carro de boi**<br>[`ox_cart.glb`](models/ox_cart.glb) | madeira | 450 kg | sim, 4 pedaços (2.250 N·s) | não | 864 | cidade, corrida |
+| <img src="previews/clothesline_laundry.jpg" width="96" alt="Varal de roupas, prop low poly de tecido"> | **Varal de roupas**<br>[`clothesline_laundry.glb`](models/clothesline_laundry.glb) | tecido | 14 kg | sim, 6 pedaços (42 N·s) | sim | 464 | cidade |
 
 ## Pastas
 
-- `modelos/<id>.glb`: o prop pronto para uso em tempo real, com o objeto `Inteiro` e, nos quebráveis, os pedaços `Peca_NN`.
-- `texturas/prop_<material>.png`: as texturas de 64×64 px de cada material (as mesmas que vão dentro dos `.glb`).
-- `previas/<id>.jpg`: uma vista três-quartos de cada prop.
-- `catalogo.json`: todos os props com nome (português e inglês), categoria, material, massa, resistência, pedaços, colisor, dimensões, triângulos e os caminhos dos arquivos.
-- `docs/`: o mosaico com todos os props.
+- `models/<id>.glb`: o prop pronto para uso em tempo real, com o objeto `Whole` e, nos quebráveis, os pedaços `Piece_NN`.
+- `textures/prop_<material>.png`: as texturas de 64×64 px de cada material (as mesmas que vão dentro dos `.glb`).
+- `previews/<id>.jpg`: uma vista três-quartos de cada prop.
+- `catalog.json`: todos os props com nome (inglês e português), seção, descrição, material, massa, resistência, pedaços, colisor, medidas, triângulos e os caminhos dos arquivos.
+- `docs/`: o mosaico com todos os props (`all-props.jpg`) e um mosaico por seção.
+- `llms.txt`: a lista dos props em texto simples, para ferramentas de busca e assistentes.
 
 ## Como usar os modelos
 
 - Metros, eixo Y para cima. A frente do prop aponta para +Z. A origem fica no chão, no centro da base.
-- O objeto `Inteiro` é o prop montado. Nos quebráveis, os pedaços `Peca_00`, `Peca_01`... vêm no mesmo arquivo, cada um com a origem no próprio centro e posicionado onde fica no prop montado: esconda os pedaços enquanto o prop está inteiro.
-- A cor está na cor por vértice (`COLOR_0`) e a textura de cada material é cinza: o material multiplica as duas. Materiais sem brilho combinam com o visual: difuso simples, filtro bilinear e neblina por distância.
+- O objeto `Whole` é o prop montado. Nos quebráveis, os pedaços `Piece_00`, `Piece_01`... vêm no mesmo arquivo, cada um com a origem no próprio centro e posicionado onde fica no prop montado: esconda os pedaços enquanto o prop está inteiro.
+- A cor está na cor por vértice (`COLOR_0`) e a textura de cada material é cinza: o material multiplica as duas. Ligue a cor por vértice no material se o seu programa não ligar sozinho. Materiais sem brilho combinam com o visual: difuso simples, filtro bilinear e neblina por distância.
 - Muitos props iguais numa cena: desenhe por instâncias (uma chamada de desenho por tipo de prop).
 
 Exemplo em JavaScript, com o carregador de glTF da sua biblioteca web 3D:
 
 ```js
-const catalogo = await (await fetch("catalogo.json")).json();
-const def = catalogo.props.find((p) => p.id === "caixa_madeira");
-const glb = await carregadorGltf.loadAsync(def.arquivo);
-const inteiro = glb.scene.getObjectByName("Inteiro");
-const pecas = glb.scene.children.filter((o) => o.name.startsWith("Peca_"));
-for (const p of pecas) p.visible = false; // só aparecem quando o prop quebra
-cena.add(glb.scene);
+const catalog = await (await fetch("catalog.json")).json();
+const def = catalog.models.find((p) => p.id === "wooden_box");
+const glb = await gltfLoader.loadAsync(def.file);
+const whole = glb.scene.getObjectByName("Whole");
+const pieces = glb.scene.children.filter((o) => o.name.startsWith("Piece_"));
+for (const p of pieces) p.visible = false; // só aparecem quando o prop quebra
+scene.add(glb.scene);
 ```
 
 ## Física: derrubar, arremessar e quebrar
 
-O catálogo traz o que a física precisa de cada prop:
+O `catalog.json` traz o que a física precisa de cada prop:
 
-- `massa` (kg) e `voa` (leve o bastante para sair voando quando um carro bate); `fixo` (só nos fincados no chão, como o poste de telégrafo): corpo fixo, que segura o carro e não se mexe;
-- `colisor`: uma forma simples no espaço do prop, `caixa` (`centro`, `meia` = meias medidas), `cilindro` (`centro`, `raio`, `meiaAltura`) ou `esfera` (`centro`, `raio`). Na rampa de salto e no arco de largada a caixa é só o contorno: para o carro subir a rampa ou passar por baixo do arco, use a malha como colisor;
-- `quebra` e `resistencia`: o impulso, em N·s (kg·m/s), que quebra o prop. Uma regra simples que funciona bem: a cada passo da física, se `massa × variação de velocidade do prop no passo` passar da `resistencia`, o prop quebra;
-- `pedacos`: para cada pedaço, o `centro` no espaço do prop, as meias medidas da caixa (`meia`) e a `massa`. Ao quebrar, remova o corpo do prop inteiro e crie um corpo por pedaço na posição do prop girada (posição do prop + rotação × `centro`), com a velocidade do prop (somada à rotação dele) e um pequeno empurrão para fora do centro. Pedaços leves podem sumir depois de alguns segundos.
+- `mass_kg` e `flies_when_hit` (leve o bastante para sair voando quando um carro bate); `fixed` (só nos fincados no chão, como o poste de telégrafo): corpo fixo, que segura o carro e não se mexe;
+- `collider`: uma forma simples no espaço do prop, `box` (`center`, `half_extents`), `cylinder` (`center`, `radius`, `half_height`) ou `sphere` (`center`, `radius`). Na rampa de salto e no arco de largada a caixa é só o contorno: para o carro subir a rampa ou passar por baixo do arco, use a malha como colisor;
+- `breakable` e `impact_resistance_ns`: o impulso, em N·s (kg·m/s), que quebra o prop. Uma regra simples que funciona bem: a cada passo da física, se `massa × variação de velocidade do prop no passo` passar da resistência, o prop quebra;
+- `pieces`: para cada pedaço, o nó (`Piece_NN`), o `center` no espaço do prop, as meias medidas da caixa (`half_extents`) e a `mass_kg`. Ao quebrar, remova o corpo do prop inteiro e crie um corpo por pedaço na posição do prop girada (posição do prop + rotação × `center`), com a velocidade do prop (somada à rotação dele) e um pequeno empurrão para fora do centro. Pedaços leves podem sumir depois de alguns segundos.
 
 Dicas do jogo onde os props nasceram:
 
@@ -264,27 +276,37 @@ Dicas do jogo onde os props nasceram:
 
 ## Perguntas frequentes
 
-**Em que formato estão os props?**
-Em glTF 2.0 binário (`.glb`), um arquivo por prop, com malhas, material e textura embutidos. As texturas também estão soltas em PNG na pasta `texturas/`.
+### Em que formato estão os props?
 
-**Posso importar em qualquer motor de jogo ou programa 3D?**
+Em glTF 2.0 binário (`.glb`), um arquivo por prop, com malhas, material e textura embutidos. As texturas também estão soltas em PNG na pasta `textures/`.
+
+### Posso importar em qualquer motor de jogo ou programa 3D?
+
 Sim, em qualquer motor, biblioteca web ou editor 3D que leia glTF 2.0. Não há extensões proprietárias: só malhas, cor por vértice, um material simples e uma textura PNG.
 
-**Posso usar num jogo comercial?**
+### Posso usar num jogo comercial?
+
 Sim. Os props estão em domínio público (CC0 1.0): use, modifique e redistribua sem pedir licença nem dar crédito. O crédito é bem-vindo (veja [`CITATION.cff`](CITATION.cff)).
 
-**Os props trazem marcas ou textos de empresas?**
+### Os props trazem marcas ou textos de empresas?
+
 Não. Placas, totens, bancas, pódio e embalagens são genéricos, sem logotipo, marca, número ou texto de empresa real.
 
-**Como sei quais quebram e em quantos pedaços?**
-No [`catalogo.json`](catalogo.json): `quebra`, `resistencia`, `pecas` e a lista `pedacos` de cada prop. Nas tabelas acima, a coluna Quebra mostra o número de pedaços e a resistência.
+### Como sei quais quebram e em quantos pedaços?
 
-**Como foram feitos?**
+No [`catalog.json`](catalog.json): `breakable`, `impact_resistance_ns`, `piece_count` e a lista `pieces` de cada prop. Nas tabelas acima, a coluna Quebra mostra o número de pedaços e a resistência.
+
+### Usei uma versão antiga do pacote. O que mudou?
+
+Desde dezembro de 2026 o pacote tem nome novo e tudo está em inglês: as pastas (`models/`, `previews/`, `textures/`), os ids e nomes de arquivo (`wooden_box.glb`), os campos do `catalog.json` e os objetos dentro dos `.glb` (`Whole`, `Piece_NN`). Os modelos são os mesmos, e cada prop do catálogo guarda o id antigo em `former_id`.
+
+### Como foram feitos?
+
 Por script, um prop por receita, com formas chanfradas, cor por vértice e texturas pequenas pintadas por material; os pedaços saem dos grupos do modelo (tábuas, caixas de uma pilha) ou de fatias do objeto inteiro.
 
 ## Licença
 
-[CC0 1.0 Universal](LICENSE): domínio público.
+[CC0 1.0 Universal](LICENSE): domínio público. O crédito a Kayque Rotondo é bem-vindo.
 
 ## Como citar
 
