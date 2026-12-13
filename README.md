@@ -4,9 +4,9 @@
 
 ![Mosaic of the 166 low poly props: cones, hay bales, tires, chevron signs, fences, crates, pallets, saplings, rocks, a jump ramp, a podium, tools, chairs, shop furniture, benches, lamp posts, hydrants, a popcorn cart and an ox cart](docs/all-props.jpg)
 
-https://github.com/user-attachments/assets/b5d738ac-eb3c-40ea-8ed1-9341df787d7e
+https://github.com/user-attachments/assets/1acf1fd9-a957-46cf-8e5d-6feb559d7a2d
 
-▶️ **[Watch the video on YouTube](https://www.youtube.com/watch?v=5mKvgGSDqMs)** · ⬇️ **[Download the zip from the pack page](https://kkyqr.itch.io/race-track-street-props-low-poly-3d)** (free, optional donation)
+▶️ **[Watch the video on YouTube](https://www.youtube.com/watch?v=m1y0fTx_uLg)** · ⬇️ **[Download the zip from the pack page](https://kkyqr.itch.io/race-track-street-props-low-poly-3d)** (free, optional donation)
 
 **Race Track & Street Props Low Poly 3D** is a free pack of 166 low poly 3D models of scenery props for racing and driving games, with the retro look of 64-bit consoles: rally stage and race track roadside, start and finish, team service park, car dealership, town street and country village. Each prop is a binary glTF 2.0 file (`.glb`) of 6.0 to 144.7 KB, with 20 to 1,408 triangles (234 on average), vertex colors and one small 64×64 px texture per material, with bilinear filtering. **85 of them break**: the same file holds the whole object and the pre-fractured pieces, and the catalog gives the mass, impact resistance, collider and pieces of each one, so your game's physics can knock over, throw and break the objects. 156 props come from a rally game in development and 10 were made just for this pack; everything is generic, with no real company brand, logo or text.
 

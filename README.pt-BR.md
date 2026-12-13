@@ -4,9 +4,9 @@
 
 ![Mosaico com os 166 props low poly: cones, fardos de feno, pneus, placas de curva, cercas, caixas, paletes, arvoretas, pedras, rampa de salto, pódio, ferramentas, cadeiras, móveis de loja, bancos, postes, hidrantes, carrinho de pipoca e carro de boi](docs/all-props.jpg)
 
-https://github.com/user-attachments/assets/b5d738ac-eb3c-40ea-8ed1-9341df787d7e
+https://github.com/user-attachments/assets/1acf1fd9-a957-46cf-8e5d-6feb559d7a2d
 
-▶️ **[Assista ao vídeo no YouTube](https://www.youtube.com/watch?v=5mKvgGSDqMs)** · ⬇️ **[Baixe o zip na página do pacote](https://kkyqr.itch.io/race-track-street-props-low-poly-3d)** (grátis, doação opcional)
+▶️ **[Assista ao vídeo no YouTube](https://www.youtube.com/watch?v=m1y0fTx_uLg)** · ⬇️ **[Baixe o zip na página do pacote](https://kkyqr.itch.io/race-track-street-props-low-poly-3d)** (grátis, doação opcional)
 
 **Race Track & Street Props Low Poly 3D** é um pacote gratuito de 166 modelos 3D low poly de objetos de cenário para jogos de corrida e de direção, com o visual retrô dos consoles de 64 bits: beira de estágio de rali e de pista, largada e chegada, parque de apoio da equipe, concessionária, rua de cidade e vila do interior. Cada prop é um arquivo glTF 2.0 binário (`.glb`) de 6,0 a 144,7 KB, com 20 a 1.408 triângulos (234 em média), cor por vértice e uma textura pequena de 64×64 px por material, com filtro bilinear. **85 deles quebram**: o mesmo arquivo traz o objeto inteiro e os pedaços pré-fraturados, e o catálogo traz massa, resistência ao impacto, colisor e os pedaços de cada um, para a física do seu jogo derrubar, arremessar e quebrar os objetos. 156 props vêm de um jogo de rali em desenvolvimento e 10 foram feitos só para este pacote; tudo é genérico, sem marca, logotipo ou texto de empresa real.
 

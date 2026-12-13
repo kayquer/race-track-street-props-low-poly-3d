@@ -4,7 +4,7 @@
 
 ![Mosaico con los 166 props low poly del paquete](docs/all-props.jpg)
 
-**[Descarga gratuita](https://kkyqr.itch.io/race-track-street-props-low-poly-3d)** (donación opcional) · **[Video en YouTube](https://www.youtube.com/watch?v=5mKvgGSDqMs)**
+**[Descarga gratuita](https://kkyqr.itch.io/race-track-street-props-low-poly-3d)** (donación opcional) · **[Video en YouTube](https://www.youtube.com/watch?v=m1y0fTx_uLg)**
 
 **Race Track & Street Props Low Poly 3D** es un paquete gratuito de **166 objetos de escenario en 3D low poly** para juegos de carreras y de conducción, con el aspecto retro de las consolas de 64 bits: borde de tramo de rally y de pista, salida y llegada, parque de asistencia, concesionario, calle de ciudad y pueblo del interior. **85 se rompen**: el mismo archivo trae el objeto entero y las piezas prefracturadas. 156 vienen de un juego de rally en desarrollo y 10 se hicieron solo para este paquete; todo es genérico, sin marcas reales.
 
